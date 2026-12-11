@@ -1,0 +1,3868 @@
+{
+  "license": "CC-BY-4.0",
+  "source": "https://mojibakehenkan.com/",
+  "mistakes": {
+    "utf8_as_sjis": {
+      "en": "UTF-8 bytes read as Shift_JIS",
+      "ja": "UTF-8 の文章を Shift_JIS として読み込んだ"
+    },
+    "sjis_as_utf8": {
+      "en": "Shift_JIS bytes read as UTF-8",
+      "ja": "Shift_JIS の文章を UTF-8 として読み込んだ"
+    },
+    "utf8_as_euc": {
+      "en": "UTF-8 bytes read as EUC-JP",
+      "ja": "UTF-8 の文章を EUC-JP として読み込んだ"
+    },
+    "sjis_as_euc": {
+      "en": "Shift_JIS bytes read as EUC-JP",
+      "ja": "Shift_JIS の文章を EUC-JP として読み込んだ"
+    },
+    "utf8_as_1252": {
+      "en": "UTF-8 bytes read as Windows-1252",
+      "ja": "UTF-8 の文章を Windows-1252 として読み込んだ"
+    },
+    "sjis_as_1252": {
+      "en": "Shift_JIS bytes read as Windows-1252",
+      "ja": "Shift_JIS の文章を Windows-1252 として読み込んだ"
+    },
+    "euc_as_1252": {
+      "en": "EUC-JP bytes read as Windows-1252",
+      "ja": "EUC-JP の文章を Windows-1252 として読み込んだ"
+    },
+    "percent_utf8": {
+      "en": "UTF-8 percent-encoding (as in URLs)",
+      "ja": "URL などの UTF-8 パーセントエンコーディング"
+    },
+    "html_entity": {
+      "en": "HTML numeric character references",
+      "ja": "HTML の数値文字参照"
+    }
+  },
+  "cases": [
+    {
+      "id": "mail-utf8_as_sjis-01",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "縺贋ｸ冶ｩｱ縺ｫ縺ｪ縺｣縺ｦ縺翫ｊ縺ｾ縺吶�よｷｻ莉倥�雉�侭繧偵＃遒ｺ隱阪￥縺�縺輔＞縲�",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-01",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�����b�ɂȂ��Ă���܂��B�Y�t�̎��������m�F���������B",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-01",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "�筝荅宴��ｃ���障�羞私�������腆肴��������",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-01",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "ãŠä¸–è©±ã«ãªã£ã¦ãŠã‚Šã¾ã™ã€‚æ·»ä»˜ã®è³‡æ–™ã‚’ã”ç¢ºèªãã ã•ã„ã€‚",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-01",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "‚¨¢˜b‚É‚È‚Á‚Ä‚¨‚è‚Ü‚·B“Y•t‚ÌŽ‘—¿‚ð‚²Šm”F‚­‚¾‚³‚¢B",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-01",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "¤ªÀ¤ÏÃ¤Ë¤Ê¤Ã¤Æ¤ª¤ê¤Þ¤¹¡£ÅºÉÕ¤Î»ñÎÁ¤ò¤´³ÎÇ§¤¯¤À¤µ¤¤¡£",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-01",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "��b��������BYt�����mF����B",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-01",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E6%B7%BB%E4%BB%98%E3%81%AE%E8%B3%87%E6%96%99%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-01",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#12362;&#19990;&#35441;&#12395;&#12394;&#12387;&#12390;&#12362;&#12426;&#12414;&#12377;&#12290;&#28155;&#20184;&#12398;&#36039;&#26009;&#12434;&#12372;&#30906;&#35469;&#12367;&#12384;&#12373;&#12356;&#12290;",
+      "expected": "お世話になっております。添付の資料をご確認ください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-02",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "縺雁撫縺�粋繧上○縺ゅｊ縺後→縺�＃縺悶＞縺ｾ縺吶�よ球蠖楢��ｈ繧頑釜繧願ｿ斐＠縺秘�｣邨｡縺�◆縺励∪縺吶��",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-02",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "���₢���킹���肪�Ƃ��������܂��B�S���҂��܂�Ԃ����A���������܂��B",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-02",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "�����������������障��綵�����菴���ｇ機����障�",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-02",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "ãŠå•ã„åˆã‚ã›ã‚ã‚ŠãŒã¨ã†ã”ã–ã„ã¾ã™ã€‚æ‹…å½“è€…ã‚ˆã‚ŠæŠ˜ã‚Šè¿”ã—ã”é€£çµ¡ã„ãŸã—ã¾ã™ã€‚",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-02",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "‚¨–â‚¢‡‚í‚¹‚ ‚è‚ª‚Æ‚¤‚²‚´‚¢‚Ü‚·B’S“–ŽÒ‚æ‚èÜ‚è•Ô‚µ‚²˜A—‚¢‚½‚µ‚Ü‚·B",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-02",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "¤ªÌä¤¤¹ç¤ï¤»¤¢¤ê¤¬¤È¤¦¤´¤¶¤¤¤Þ¤¹¡£Ã´Åö¼Ô¤è¤êÀÞ¤êÊÖ¤·¤´Ï¢Íí¤¤¤¿¤·¤Þ¤¹¡£",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-02",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "���������������BSﾒ�������A�����B",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-02",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E6%8B%85%E5%BD%93%E8%80%85%E3%82%88%E3%82%8A%E6%8A%98%E3%82%8A%E8%BF%94%E3%81%97%E3%81%94%E9%80%A3%E7%B5%A1%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-02",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#12362;&#21839;&#12356;&#21512;&#12431;&#12379;&#12354;&#12426;&#12364;&#12392;&#12358;&#12372;&#12374;&#12356;&#12414;&#12377;&#12290;&#25285;&#24403;&#32773;&#12424;&#12426;&#25240;&#12426;&#36820;&#12375;&#12372;&#36899;&#32097;&#12356;&#12383;&#12375;&#12414;&#12377;&#12290;",
+      "expected": "お問い合わせありがとうございます。担当者より折り返しご連絡いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-03",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "譏取律縺ｮ莨夊ｭｰ縺ｯ蜊∵凾縺九ｉ縺ｧ縺�",
+      "expected": "明日の会議は十時からです",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-03",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�����̉�c�͏\\������ł�",
+      "expected": "明日の会議は十時からです",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-03",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "���ャ��茘違�����с",
+      "expected": "明日の会議は十時からです",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-03",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "æ˜Žæ—¥ã®ä¼šè­°ã¯åæ™‚ã‹ã‚‰ã§ã™",
+      "expected": "明日の会議は十時からです",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-03",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "–¾“ú‚Ì‰ï‹c‚Í\\Žž‚©‚ç‚Å‚·",
+      "expected": "明日の会議は十時からです",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-03",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "ÌÀÆü¤Î²ñµÄ¤Ï½½»þ¤«¤é¤Ç¤¹",
+      "expected": "明日の会議は十時からです",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-03",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "����c��\\�����",
+      "expected": "明日の会議は十時からです",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-03",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E6%98%8E%E6%97%A5%E3%81%AE%E4%BC%9A%E8%AD%B0%E3%81%AF%E5%8D%81%E6%99%82%E3%81%8B%E3%82%89%E3%81%A7%E3%81%99",
+      "expected": "明日の会議は十時からです",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-03",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#26126;&#26085;&#12398;&#20250;&#35696;&#12399;&#21313;&#26178;&#12363;&#12425;&#12391;&#12377;",
+      "expected": "明日の会議は十時からです",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-04",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "隲区ｱよ嶌繧帝�∽ｻ倥＞縺溘＠縺ｾ縺励◆縺ｮ縺ｧ縺皮｢ｺ隱阪ｒ縺企｡倥＞縺励∪縺吶��",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-04",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�������𑗕t�������܂����̂ł��m�F�����肢���܂��B",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-04",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "茫羆�吾�篁����障���с腆肴���蕁���障�",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-04",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "è«‹æ±‚æ›¸ã‚’é€ä»˜ã„ãŸã—ã¾ã—ãŸã®ã§ã”ç¢ºèªã‚’ãŠé¡˜ã„ã—ã¾ã™ã€‚",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-04",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "¿‹‘‚ð‘—•t‚¢‚½‚µ‚Ü‚µ‚½‚Ì‚Å‚²Šm”F‚ð‚¨Šè‚¢‚µ‚Ü‚·B",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-04",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "ÀÁµá½ñ¤òÁ÷ÉÕ¤¤¤¿¤·¤Þ¤·¤¿¤Î¤Ç¤´³ÎÇ§¤ò¤ª´ê¤¤¤·¤Þ¤¹¡£",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-04",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "���t���������mF�������B",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-04",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%82%92%E9%80%81%E4%BB%98%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%94%E7%A2%BA%E8%AA%8D%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-04",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#35531;&#27714;&#26360;&#12434;&#36865;&#20184;&#12356;&#12383;&#12375;&#12414;&#12375;&#12383;&#12398;&#12391;&#12372;&#30906;&#35469;&#12434;&#12362;&#39000;&#12356;&#12375;&#12414;&#12377;&#12290;",
+      "expected": "請求書を送付いたしましたのでご確認をお願いします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-05",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "縺疲ｳｨ譁�＞縺溘□縺�◆蝠�刀縺ｯ譛ｬ譌･逋ｺ騾√＞縺溘＠縺ｾ縺励◆縲�",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-05",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�������������������i�͖{�������������܂����B",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-05",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "�羈������������ョ咲����障��",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-05",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "ã”æ³¨æ–‡ã„ãŸã ã„ãŸå•†å“ã¯æœ¬æ—¥ç™ºé€ã„ãŸã—ã¾ã—ãŸã€‚",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-05",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "‚²’•¶‚¢‚½‚¾‚¢‚½¤•i‚Í–{“ú”­‘—‚¢‚½‚µ‚Ü‚µ‚½B",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-05",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "¤´ÃíÊ¸¤¤¤¿¤À¤¤¤¿¾¦ÉÊ¤ÏËÜÆüÈ¯Á÷¤¤¤¿¤·¤Þ¤·¤¿¡£",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-05",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "���������i�{��������B",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-05",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E3%81%94%E6%B3%A8%E6%96%87%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E5%95%86%E5%93%81%E3%81%AF%E6%9C%AC%E6%97%A5%E7%99%BA%E9%80%81%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-05",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#12372;&#27880;&#25991;&#12356;&#12383;&#12384;&#12356;&#12383;&#21830;&#21697;&#12399;&#26412;&#26085;&#30330;&#36865;&#12356;&#12383;&#12375;&#12414;&#12375;&#12383;&#12290;",
+      "expected": "ご注文いただいた商品は本日発送いたしました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-06",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "譚･騾ｱ縺ｮ謇薙■蜷医ｏ縺帙�譌･遞九ｒ隱ｿ謨ｴ縺輔○縺ｦ縺上□縺輔＞縲�",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-06",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "���T�̑ł����킹�̓����𒲐������Ă��������B",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-06",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "�ラ宴��≦�����ョ��茯炊眼���������",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-06",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "æ¥é€±ã®æ‰“ã¡åˆã‚ã›ã®æ—¥ç¨‹ã‚’èª¿æ•´ã•ã›ã¦ãã ã•ã„ã€‚",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-06",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "—ˆT‚Ì‘Å‚¿‡‚í‚¹‚Ì“ú’ö‚ð’²®‚³‚¹‚Ä‚­‚¾‚³‚¢B",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-06",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "Íè½µ¤ÎÂÇ¤Á¹ç¤ï¤»¤ÎÆüÄø¤òÄ´À°¤µ¤»¤Æ¤¯¤À¤µ¤¤¡£",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-06",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "�T������������������B",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-06",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E6%9D%A5%E9%80%B1%E3%81%AE%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E6%97%A5%E7%A8%8B%E3%82%92%E8%AA%BF%E6%95%B4%E3%81%95%E3%81%9B%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-06",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#26469;&#36913;&#12398;&#25171;&#12385;&#21512;&#12431;&#12379;&#12398;&#26085;&#31243;&#12434;&#35519;&#25972;&#12373;&#12379;&#12390;&#12367;&#12384;&#12373;&#12356;&#12290;",
+      "expected": "来週の打ち合わせの日程を調整させてください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-07",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "繝代せ繝ｯ繝ｼ繝峨�蜀崎ｨｭ螳壹′螳御ｺ�＠縺ｾ縺励◆縲�",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-07",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�p�X���[�h�̍Đݒ肪�������܂����B",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-07",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "��鴻�若��荐㊤��絎篋��障��",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-07",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "ãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ã®å†è¨­å®šãŒå®Œäº†ã—ã¾ã—ãŸã€‚",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-07",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "ƒpƒXƒ[ƒh‚ÌÄÝ’è‚ªŠ®—¹‚µ‚Ü‚µ‚½B",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-07",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "¥Ñ¥¹¥ï¡¼¥É¤ÎºÆÀßÄê¤¬´°Î»¤·¤Þ¤·¤¿¡£",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-07",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "pX�[h�����������B",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-07",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E5%86%8D%E8%A8%AD%E5%AE%9A%E3%81%8C%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-07",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#12497;&#12473;&#12527;&#12540;&#12489;&#12398;&#20877;&#35373;&#23450;&#12364;&#23436;&#20102;&#12375;&#12414;&#12375;&#12383;&#12290;",
+      "expected": "パスワードの再設定が完了しました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-08",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "蜈域律縺ｯ縺頑凾髢薙ｒ縺�◆縺�縺阪≠繧翫′縺ｨ縺�＃縺悶＞縺ｾ縺励◆縲�",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-08",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "����͂����Ԃ������������肪�Ƃ��������܂����B",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-08",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "��ャ������������������障��",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-08",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "å…ˆæ—¥ã¯ãŠæ™‚é–“ã‚’ã„ãŸã ãã‚ã‚ŠãŒã¨ã†ã”ã–ã„ã¾ã—ãŸã€‚",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-08",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "æ“ú‚Í‚¨ŽžŠÔ‚ð‚¢‚½‚¾‚«‚ ‚è‚ª‚Æ‚¤‚²‚´‚¢‚Ü‚µ‚½B",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-08",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "ÀèÆü¤Ï¤ª»þ´Ö¤ò¤¤¤¿¤À¤­¤¢¤ê¤¬¤È¤¦¤´¤¶¤¤¤Þ¤·¤¿¡£",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-08",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "����������������������B",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-08",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E5%85%88%E6%97%A5%E3%81%AF%E3%81%8A%E6%99%82%E9%96%93%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-08",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#20808;&#26085;&#12399;&#12362;&#26178;&#38291;&#12434;&#12356;&#12383;&#12384;&#12365;&#12354;&#12426;&#12364;&#12392;&#12358;&#12372;&#12374;&#12356;&#12414;&#12375;&#12383;&#12290;",
+      "expected": "先日はお時間をいただきありがとうございました。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-09",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "諱舌ｌ蜈･繧翫∪縺吶′縲√＃霑比ｿ｡繧偵♀蠕�■縺励※縺翫ｊ縺ｾ縺吶��",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-09",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�������܂����A���ԐM�����҂����Ă���܂��B",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-09",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "���ャ�障���菴篆＜�緇�＜����障�",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-09",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "æã‚Œå…¥ã‚Šã¾ã™ãŒã€ã”è¿”ä¿¡ã‚’ãŠå¾…ã¡ã—ã¦ãŠã‚Šã¾ã™ã€‚",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-09",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "‹°‚ê“ü‚è‚Ü‚·‚ªA‚²•ÔM‚ð‚¨‘Ò‚¿‚µ‚Ä‚¨‚è‚Ü‚·B",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-09",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "¶²¤ìÆþ¤ê¤Þ¤¹¤¬¡¢¤´ÊÖ¿®¤ò¤ªÂÔ¤Á¤·¤Æ¤ª¤ê¤Þ¤¹¡£",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-09",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "�������A��M����������B",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-09",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E6%81%90%E3%82%8C%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C%E3%80%81%E3%81%94%E8%BF%94%E4%BF%A1%E3%82%92%E3%81%8A%E5%BE%85%E3%81%A1%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-09",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#24656;&#12428;&#20837;&#12426;&#12414;&#12377;&#12364;&#12289;&#12372;&#36820;&#20449;&#12434;&#12362;&#24453;&#12385;&#12375;&#12390;&#12362;&#12426;&#12414;&#12377;&#12290;",
+      "expected": "恐れ入りますが、ご返信をお待ちしております。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-10",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "莨壼藤逋ｻ骭ｲ縺ゅｊ縺後→縺�＃縺悶＞縺ｾ縺吶�ゆｻ･荳九�URL縺九ｉ隱崎ｨｼ縺励※縺上□縺輔＞縲�",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-10",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "����o�^���肪�Ƃ��������܂��B�ȉ���URL����F�؂��Ă��������B",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-10",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "篌�∞脂蚊��������障�篁ヤ���URL��茯荐若��������",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-10",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "ä¼šå“¡ç™»éŒ²ã‚ã‚ŠãŒã¨ã†ã”ã–ã„ã¾ã™ã€‚ä»¥ä¸‹ã®URLã‹ã‚‰èªè¨¼ã—ã¦ãã ã•ã„ã€‚",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-10",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "‰ïˆõ“o˜^‚ ‚è‚ª‚Æ‚¤‚²‚´‚¢‚Ü‚·BˆÈ‰º‚ÌURL‚©‚ç”FØ‚µ‚Ä‚­‚¾‚³‚¢B",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-10",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "²ñ°÷ÅÐÏ¿¤¢¤ê¤¬¤È¤¦¤´¤¶¤¤¤Þ¤¹¡£°Ê²¼¤ÎURL¤«¤éÇ§¾Ú¤·¤Æ¤¯¤À¤µ¤¤¡£",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-10",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "��o^����������B���URL��F��������B",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-10",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E4%BC%9A%E5%93%A1%E7%99%BB%E9%8C%B2%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E4%BB%A5%E4%B8%8B%E3%81%AEURL%E3%81%8B%E3%82%89%E8%AA%8D%E8%A8%BC%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-10",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#20250;&#21729;&#30331;&#37682;&#12354;&#12426;&#12364;&#12392;&#12358;&#12372;&#12374;&#12356;&#12414;&#12377;&#12290;&#20197;&#19979;&#12398;URL&#12363;&#12425;&#35469;&#35388;&#12375;&#12390;&#12367;&#12384;&#12373;&#12356;&#12290;",
+      "expected": "会員登録ありがとうございます。以下のURLから認証してください。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-11",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "縺願ｦ狗ｩ阪ｊ縺ｮ莉ｶ縲∫､ｾ蜀�〒讀懆ｨ弱＞縺溘＠縺ｾ縺吶��",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-11",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�����ς�̌��A�Г��Ō����������܂��B",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-11",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "�荀腥���散�腓上�ф�荐����障�",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-11",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "ãŠè¦‹ç©ã‚Šã®ä»¶ã€ç¤¾å†…ã§æ¤œè¨Žã„ãŸã—ã¾ã™ã€‚",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-11",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "‚¨Œ©Ï‚è‚ÌŒAŽÐ“à‚ÅŒŸ“¢‚¢‚½‚µ‚Ü‚·B",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-11",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "¤ª¸«ÀÑ¤ê¤Î·ï¡¢¼ÒÆâ¤Ç¸¡Æ¤¤¤¤¿¤·¤Þ¤¹¡£",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-11",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "������Aﾐ��������B",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-11",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E4%BB%B6%E3%80%81%E7%A4%BE%E5%86%85%E3%81%A7%E6%A4%9C%E8%A8%8E%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-11",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#12362;&#35211;&#31309;&#12426;&#12398;&#20214;&#12289;&#31038;&#20869;&#12391;&#26908;&#35342;&#12356;&#12383;&#12375;&#12414;&#12377;&#12290;",
+      "expected": "お見積りの件、社内で検討いたします。",
+      "lossy": false
+    },
+    {
+      "id": "mail-utf8_as_sjis-12",
+      "category": "mail",
+      "mistake": "utf8_as_sjis",
+      "input": "譛ｬ繝｡繝ｼ繝ｫ縺ｯ騾∽ｿ｡蟆ら畑縺ｮ縺溘ａ縲√＃霑比ｿ｡縺�◆縺�縺代∪縺帙ｓ縲�",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": true
+    },
+    {
+      "id": "mail-sjis_as_utf8-12",
+      "category": "mail",
+      "mistake": "sjis_as_utf8",
+      "input": "�{���[���͑��M��p�̂��߁A���ԐM���������܂���B",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_euc-12",
+      "category": "mail",
+      "mistake": "utf8_as_euc",
+      "input": "��＜若��篆≦�������菴篆＜�����障��",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": true
+    },
+    {
+      "id": "mail-utf8_as_1252-12",
+      "category": "mail",
+      "mistake": "utf8_as_1252",
+      "input": "æœ¬ãƒ¡ãƒ¼ãƒ«ã¯é€ä¿¡å°‚ç”¨ã®ãŸã‚ã€ã”è¿”ä¿¡ã„ãŸã ã‘ã¾ã›ã‚“ã€‚",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_1252-12",
+      "category": "mail",
+      "mistake": "sjis_as_1252",
+      "input": "–{ƒ[ƒ‹‚Í‘—Mê—p‚Ì‚½‚ßA‚²•ÔM‚¢‚½‚¾‚¯‚Ü‚¹‚ñB",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": false
+    },
+    {
+      "id": "mail-euc_as_1252-12",
+      "category": "mail",
+      "mistake": "euc_as_1252",
+      "input": "ËÜ¥á¡¼¥ë¤ÏÁ÷¿®ÀìÍÑ¤Î¤¿¤á¡¢¤´ÊÖ¿®¤¤¤¿¤À¤±¤Þ¤»¤ó¡£",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": false
+    },
+    {
+      "id": "mail-sjis_as_euc-12",
+      "category": "mail",
+      "mistake": "sjis_as_euc",
+      "input": "{[�M�p���A��M�������B",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": true
+    },
+    {
+      "id": "mail-percent_utf8-12",
+      "category": "mail",
+      "mistake": "percent_utf8",
+      "input": "%E6%9C%AC%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AF%E9%80%81%E4%BF%A1%E5%B0%82%E7%94%A8%E3%81%AE%E3%81%9F%E3%82%81%E3%80%81%E3%81%94%E8%BF%94%E4%BF%A1%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%BE%E3%81%9B%E3%82%93%E3%80%82",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": false
+    },
+    {
+      "id": "mail-html_entity-12",
+      "category": "mail",
+      "mistake": "html_entity",
+      "input": "&#26412;&#12513;&#12540;&#12523;&#12399;&#36865;&#20449;&#23554;&#29992;&#12398;&#12383;&#12417;&#12289;&#12372;&#36820;&#20449;&#12356;&#12383;&#12384;&#12369;&#12414;&#12379;&#12435;&#12290;",
+      "expected": "本メールは送信専用のため、ご返信いただけません。",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-01",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "豌丞錐,菴乗園,髮ｻ隧ｱ逡ｪ蜿ｷ",
+      "expected": "氏名,住所,電話番号",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_utf8-01",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "����,�Z��,�d�b�ԍ�",
+      "expected": "氏名,住所,電話番号",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-01",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "羂��,篏��,�肢����",
+      "expected": "氏名,住所,電話番号",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-01",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "æ°å,ä½æ‰€,é›»è©±ç•ªå·",
+      "expected": "氏名,住所,電話番号",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-01",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "Ž–¼,ZŠ,“d˜b”Ô†",
+      "expected": "氏名,住所,電話番号",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-01",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "»áÌ¾,½»½ê,ÅÅÏÃÈÖ¹æ",
+      "expected": "氏名,住所,電話番号",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-01",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "��,�Z�,db�",
+      "expected": "氏名,住所,電話番号",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-01",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E6%B0%8F%E5%90%8D,%E4%BD%8F%E6%89%80,%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7",
+      "expected": "氏名,住所,電話番号",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-01",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#27663;&#21517;,&#20303;&#25152;,&#38651;&#35441;&#30058;&#21495;",
+      "expected": "氏名,住所,電話番号",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-02",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "螻ｱ逕ｰ螟ｪ驛�,譚ｱ莠ｬ驛ｽ蜊�ｻ｣逕ｰ蛹ｺ荳ｸ縺ｮ蜀�1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": true
+    },
+    {
+      "id": "csv-sjis_as_utf8-02",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "�R�c���Y,�����s���c��ۂ̓�1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-02",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "絮援医お��,�延根�遵篁ｇ医坂幻��1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-02",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "å±±ç”°å¤ªéƒŽ,æ±äº¬éƒ½åƒä»£ç”°åŒºä¸¸ã®å†…1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-02",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "ŽR“c‘¾˜Y,“Œ‹ž“sç‘ã“c‹æŠÛ‚Ì“à1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-02",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "»³ÅÄÂÀÏº,ÅìµþÅÔÀéÂåÅÄ¶è´Ý¤ÎÆâ1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-02",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "�Rc�Y,s��c����1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-02",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E5%B1%B1%E7%94%B0%E5%A4%AA%E9%83%8E,%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%851-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-02",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#23665;&#30000;&#22826;&#37070;,&#26481;&#20140;&#37117;&#21315;&#20195;&#30000;&#21306;&#20024;&#12398;&#20869;1-1,03-0000-0000",
+      "expected": "山田太郎,東京都千代田区丸の内1-1,03-0000-0000",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-03",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "蝠�刀蜷�,謨ｰ驥�,蜊倅ｾ｡,蜷郁ｨ�",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": true
+    },
+    {
+      "id": "csv-sjis_as_utf8-03",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "���i��,����,�P��,���v",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-03",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "���,�育�,�箴�,�荐",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-03",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "å•†å“å,æ•°é‡,å˜ä¾¡,åˆè¨ˆ",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-03",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "¤•i–¼,”—Ê,’P‰¿,‡Œv",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-03",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "¾¦ÉÊÌ¾,¿ôÎÌ,Ã±²Á,¹ç·×",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-03",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "��i�,�,P�,v",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-03",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E5%95%86%E5%93%81%E5%90%8D,%E6%95%B0%E9%87%8F,%E5%8D%98%E4%BE%A1,%E5%90%88%E8%A8%88",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-03",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#21830;&#21697;&#21517;,&#25968;&#37327;,&#21336;&#20385;,&#21512;&#35336;",
+      "expected": "商品名,数量,単価,合計",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-04",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "繧翫ｓ縺�,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": true
+    },
+    {
+      "id": "csv-sjis_as_utf8-04",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "���,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-04",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "���,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-04",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "ã‚Šã‚“ã”,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-04",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "‚è‚ñ‚²,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-04",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "¤ê¤ó¤´,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-04",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "���,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-04",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E3%82%8A%E3%82%93%E3%81%94,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-04",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#12426;&#12435;&#12372;,3,120,360",
+      "expected": "りんご,3,120,360",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-05",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "譌･莉�,鞫倩ｦ�,蜈･驥�,蜃ｺ驥�,谿矩ｫ�",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": true
+    },
+    {
+      "id": "csv-sjis_as_utf8-05",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "���t,�E�v,����,�o��,�c��",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-05",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "�ヤ�,�荀,�ラ,�咲,罧蕭",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-05",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "æ—¥ä»˜,æ‘˜è¦,å…¥é‡‘,å‡ºé‡‘,æ®‹é«˜",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-05",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "“ú•t,“E—v,“ü‹à,o‹à,Žc‚",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-05",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "ÆüÉÕ,Å¦Í×,Æþ¶â,½Ð¶â,»Ä¹â",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-05",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "�t,Ev,��,�o�,�c",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-05",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E6%97%A5%E4%BB%98,%E6%91%98%E8%A6%81,%E5%85%A5%E9%87%91,%E5%87%BA%E9%87%91,%E6%AE%8B%E9%AB%98",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-05",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#26085;&#20184;,&#25688;&#35201;,&#20837;&#37329;,&#20986;&#37329;,&#27531;&#39640;",
+      "expected": "日付,摘要,入金,出金,残高",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-06",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "遉ｾ蜩｡逡ｪ蜿ｷ,驛ｨ鄂ｲ,蠖ｹ閨ｷ",
+      "expected": "社員番号,部署,役職",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_utf8-06",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "�Ј��ԍ�,����,��E",
+      "expected": "社員番号,部署,役職",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-06",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "腓上∞���,��讐,綵壕�",
+      "expected": "社員番号,部署,役職",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-06",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "ç¤¾å“¡ç•ªå·,éƒ¨ç½²,å½¹è·",
+      "expected": "社員番号,部署,役職",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-06",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "ŽÐˆõ”Ô†,•”,–ðE",
+      "expected": "社員番号,部署,役職",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-06",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "¼Ò°÷ÈÖ¹æ,Éô½ð,Ìò¿¦",
+      "expected": "社員番号,部署,役職",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-06",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "ﾐ��,�,�E",
+      "expected": "社員番号,部署,役職",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-06",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E7%A4%BE%E5%93%A1%E7%95%AA%E5%8F%B7,%E9%83%A8%E7%BD%B2,%E5%BD%B9%E8%81%B7",
+      "expected": "社員番号,部署,役職",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-06",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#31038;&#21729;&#30058;&#21495;,&#37096;&#32626;,&#24441;&#32887;",
+      "expected": "社員番号,部署,役職",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-07",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "驤ｴ譛ｨ闃ｱ蟄�,蝟ｶ讌ｭ驛ｨ,隱ｲ髟ｷ",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": true
+    },
+    {
+      "id": "csv-sjis_as_utf8-07",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "��؉Ԏq,�c�ƕ�,�ے�",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-07",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "�贋�怨�,�倶キ��,茯臥�",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-07",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "éˆ´æœ¨èŠ±å­,å–¶æ¥­éƒ¨,èª²é•·",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-07",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "—é–Ø‰ÔŽq,‰c‹Æ•”,‰Û’·",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-07",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "ÎëÌÚ²Ö»Ò,±Ä¶ÈÉô,²ÝÄ¹",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-07",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "����q,c�,��",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-07",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E9%88%B4%E6%9C%A8%E8%8A%B1%E5%AD%90,%E5%96%B6%E6%A5%AD%E9%83%A8,%E8%AA%B2%E9%95%B7",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-07",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#37428;&#26408;&#33457;&#23376;,&#21942;&#26989;&#37096;,&#35506;&#38263;",
+      "expected": "鈴木花子,営業部,課長",
+      "lossy": false
+    },
+    {
+      "id": "csv-utf8_as_sjis-08",
+      "category": "csv",
+      "mistake": "utf8_as_sjis",
+      "input": "鬘ｧ螳｢ID,莨夂､ｾ蜷�,諡�ｽ楢��",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": true
+    },
+    {
+      "id": "csv-sjis_as_utf8-08",
+      "category": "csv",
+      "mistake": "sjis_as_utf8",
+      "input": "�ڋqID,��Ж�,�S����",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_euc-08",
+      "category": "csv",
+      "mistake": "utf8_as_euc",
+      "input": "蕁у�ID,篌腓上,�綵�",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": true
+    },
+    {
+      "id": "csv-utf8_as_1252-08",
+      "category": "csv",
+      "mistake": "utf8_as_1252",
+      "input": "é¡§å®¢ID,ä¼šç¤¾å,æ‹…å½“è€…",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_1252-08",
+      "category": "csv",
+      "mistake": "sjis_as_1252",
+      "input": "ŒÚ‹qID,‰ïŽÐ–¼,’S“–ŽÒ",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": false
+    },
+    {
+      "id": "csv-euc_as_1252-08",
+      "category": "csv",
+      "mistake": "euc_as_1252",
+      "input": "¸ÜµÒID,²ñ¼ÒÌ¾,Ã´Åö¼Ô",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": false
+    },
+    {
+      "id": "csv-sjis_as_euc-08",
+      "category": "csv",
+      "mistake": "sjis_as_euc",
+      "input": "�qID,�ﾐ�,Sﾒ",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": true
+    },
+    {
+      "id": "csv-percent_utf8-08",
+      "category": "csv",
+      "mistake": "percent_utf8",
+      "input": "%E9%A1%A7%E5%AE%A2ID,%E4%BC%9A%E7%A4%BE%E5%90%8D,%E6%8B%85%E5%BD%93%E8%80%85",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": false
+    },
+    {
+      "id": "csv-html_entity-08",
+      "category": "csv",
+      "mistake": "html_entity",
+      "input": "&#39015;&#23458;ID,&#20250;&#31038;&#21517;,&#25285;&#24403;&#32773;",
+      "expected": "顧客ID,会社名,担当者",
+      "lossy": false
+    },
+    {
+      "id": "address-utf8_as_sjis-01",
+      "category": "address",
+      "mistake": "utf8_as_sjis",
+      "input": "譚ｱ莠ｬ驛ｽ蜊�ｻ｣逕ｰ蛹ｺ荳ｸ縺ｮ蜀�",
+      "expected": "東京都千代田区丸の内",
+      "lossy": true
+    },
+    {
+      "id": "address-sjis_as_utf8-01",
+      "category": "address",
+      "mistake": "sjis_as_utf8",
+      "input": "�����s���c��ۂ̓�",
+      "expected": "東京都千代田区丸の内",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_euc-01",
+      "category": "address",
+      "mistake": "utf8_as_euc",
+      "input": "�延根�遵篁ｇ医坂幻��",
+      "expected": "東京都千代田区丸の内",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_1252-01",
+      "category": "address",
+      "mistake": "utf8_as_1252",
+      "input": "æ±äº¬éƒ½åƒä»£ç”°åŒºä¸¸ã®å†…",
+      "expected": "東京都千代田区丸の内",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_1252-01",
+      "category": "address",
+      "mistake": "sjis_as_1252",
+      "input": "“Œ‹ž“sç‘ã“c‹æŠÛ‚Ì“à",
+      "expected": "東京都千代田区丸の内",
+      "lossy": false
+    },
+    {
+      "id": "address-euc_as_1252-01",
+      "category": "address",
+      "mistake": "euc_as_1252",
+      "input": "ÅìµþÅÔÀéÂåÅÄ¶è´Ý¤ÎÆâ",
+      "expected": "東京都千代田区丸の内",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_euc-01",
+      "category": "address",
+      "mistake": "sjis_as_euc",
+      "input": "s��c����",
+      "expected": "東京都千代田区丸の内",
+      "lossy": true
+    },
+    {
+      "id": "address-percent_utf8-01",
+      "category": "address",
+      "mistake": "percent_utf8",
+      "input": "%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%85",
+      "expected": "東京都千代田区丸の内",
+      "lossy": false
+    },
+    {
+      "id": "address-html_entity-01",
+      "category": "address",
+      "mistake": "html_entity",
+      "input": "&#26481;&#20140;&#37117;&#21315;&#20195;&#30000;&#21306;&#20024;&#12398;&#20869;",
+      "expected": "東京都千代田区丸の内",
+      "lossy": false
+    },
+    {
+      "id": "address-utf8_as_sjis-02",
+      "category": "address",
+      "mistake": "utf8_as_sjis",
+      "input": "螟ｧ髦ｪ蠎懷､ｧ髦ｪ蟶ょ圏蛹ｺ譴�伐荳我ｸ∫岼",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-sjis_as_utf8-02",
+      "category": "address",
+      "mistake": "sjis_as_utf8",
+      "input": "���{���s�k��~�c�O����",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_euc-02",
+      "category": "address",
+      "mistake": "utf8_as_euc",
+      "input": "紊ч��紊ч����堺��遺�筝��",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_1252-02",
+      "category": "address",
+      "mistake": "utf8_as_1252",
+      "input": "å¤§é˜ªåºœå¤§é˜ªå¸‚åŒ—åŒºæ¢…ç”°ä¸‰ä¸ç›®",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_1252-02",
+      "category": "address",
+      "mistake": "sjis_as_1252",
+      "input": "‘åã•{‘åãŽs–k‹æ”~“cŽO’š–Ú",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-euc_as_1252-02",
+      "category": "address",
+      "mistake": "euc_as_1252",
+      "input": "ÂçºåÉÜÂçºå»ÔËÌ¶èÇßÅÄ»°ÃúÌÜ",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_euc-02",
+      "category": "address",
+      "mistake": "sjis_as_euc",
+      "input": "��{���sk�~c�O�",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-percent_utf8-02",
+      "category": "address",
+      "mistake": "percent_utf8",
+      "input": "%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B0%E4%B8%89%E4%B8%81%E7%9B%AE",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-html_entity-02",
+      "category": "address",
+      "mistake": "html_entity",
+      "input": "&#22823;&#38442;&#24220;&#22823;&#38442;&#24066;&#21271;&#21306;&#26757;&#30000;&#19977;&#19969;&#30446;",
+      "expected": "大阪府大阪市北区梅田三丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-utf8_as_sjis-03",
+      "category": "address",
+      "mistake": "utf8_as_sjis",
+      "input": "蛹玲ｵｷ驕捺惆蟷悟ｸゆｸｭ螟ｮ蛹ｺ蛹嶺ｸ�譚｡隘ｿ",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": true
+    },
+    {
+      "id": "address-sjis_as_utf8-03",
+      "category": "address",
+      "mistake": "sjis_as_utf8",
+      "input": "�k�C���D�y�s������k���",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_euc-03",
+      "category": "address",
+      "mistake": "utf8_as_euc",
+      "input": "�羌潔�㊤�絽筝㊤ぎ�阪筝�∴タ",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_1252-03",
+      "category": "address",
+      "mistake": "utf8_as_1252",
+      "input": "åŒ—æµ·é“æœ­å¹Œå¸‚ä¸­å¤®åŒºåŒ—ä¸€æ¡è¥¿",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_1252-03",
+      "category": "address",
+      "mistake": "sjis_as_1252",
+      "input": "–kŠC“¹ŽD–yŽs’†‰›‹æ–kˆêð¼",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": false
+    },
+    {
+      "id": "address-euc_as_1252-03",
+      "category": "address",
+      "mistake": "euc_as_1252",
+      "input": "ËÌ³¤Æ»»¥ËÚ»ÔÃæ±û¶èËÌ°ì¾òÀ¾",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_euc-03",
+      "category": "address",
+      "mistake": "sjis_as_euc",
+      "input": "kC��Dy�s�k����",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": true
+    },
+    {
+      "id": "address-percent_utf8-03",
+      "category": "address",
+      "mistake": "percent_utf8",
+      "input": "%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%97%E4%B8%80%E6%9D%A1%E8%A5%BF",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": false
+    },
+    {
+      "id": "address-html_entity-03",
+      "category": "address",
+      "mistake": "html_entity",
+      "input": "&#21271;&#28023;&#36947;&#26413;&#24140;&#24066;&#20013;&#22830;&#21306;&#21271;&#19968;&#26465;&#35199;",
+      "expected": "北海道札幌市中央区北一条西",
+      "lossy": false
+    },
+    {
+      "id": "address-utf8_as_sjis-04",
+      "category": "address",
+      "mistake": "utf8_as_sjis",
+      "input": "縲�100-0005 譚ｱ莠ｬ驛ｽ蜊�ｻ｣逕ｰ蛹ｺ荳ｸ縺ｮ蜀�ｺ御ｸ∫岼",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-sjis_as_utf8-04",
+      "category": "address",
+      "mistake": "sjis_as_utf8",
+      "input": "��100-0005 �����s���c��ۂ̓��񒚖�",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_euc-04",
+      "category": "address",
+      "mistake": "utf8_as_euc",
+      "input": "�100-0005 �延根�遵篁ｇ医坂幻��篋筝��",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_1252-04",
+      "category": "address",
+      "mistake": "utf8_as_1252",
+      "input": "ã€’100-0005 æ±äº¬éƒ½åƒä»£ç”°åŒºä¸¸ã®å†…äºŒä¸ç›®",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_1252-04",
+      "category": "address",
+      "mistake": "sjis_as_1252",
+      "input": "§100-0005 “Œ‹ž“sç‘ã“c‹æŠÛ‚Ì“à“ñ’š–Ú",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-euc_as_1252-04",
+      "category": "address",
+      "mistake": "euc_as_1252",
+      "input": "¢©100-0005 ÅìµþÅÔÀéÂåÅÄ¶è´Ý¤ÎÆâÆóÃúÌÜ",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_euc-04",
+      "category": "address",
+      "mistake": "sjis_as_euc",
+      "input": "�100-0005 s��c������",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": true
+    },
+    {
+      "id": "address-percent_utf8-04",
+      "category": "address",
+      "mistake": "percent_utf8",
+      "input": "%E3%80%92100-0005 %E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%85%E4%BA%8C%E4%B8%81%E7%9B%AE",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-html_entity-04",
+      "category": "address",
+      "mistake": "html_entity",
+      "input": "&#12306;100-0005 &#26481;&#20140;&#37117;&#21315;&#20195;&#30000;&#21306;&#20024;&#12398;&#20869;&#20108;&#19969;&#30446;",
+      "expected": "〒100-0005 東京都千代田区丸の内二丁目",
+      "lossy": false
+    },
+    {
+      "id": "address-utf8_as_sjis-05",
+      "category": "address",
+      "mistake": "utf8_as_sjis",
+      "input": "逾槫･亥ｷ晉恁讓ｪ豬懷ｸり･ｿ蛹ｺ縺ｿ縺ｪ縺ｨ縺ｿ繧峨＞",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_utf8-05",
+      "category": "address",
+      "mistake": "sjis_as_utf8",
+      "input": "�_�ސ쌧���l�s����݂ȂƂ݂炢",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_euc-05",
+      "category": "address",
+      "mistake": "utf8_as_euc",
+      "input": "腑絅綏�罔��絽茱水冴帥��帥�",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_1252-05",
+      "category": "address",
+      "mistake": "utf8_as_1252",
+      "input": "ç¥žå¥ˆå·çœŒæ¨ªæµœå¸‚è¥¿åŒºã¿ãªã¨ã¿ã‚‰ã„",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_1252-05",
+      "category": "address",
+      "mistake": "sjis_as_1252",
+      "input": "_“ÞìŒ§‰¡•lŽs¼‹æ‚Ý‚È‚Æ‚Ý‚ç‚¢",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": false
+    },
+    {
+      "id": "address-euc_as_1252-05",
+      "category": "address",
+      "mistake": "euc_as_1252",
+      "input": "¿ÀÆàÀî¸©²£ÉÍ»ÔÀ¾¶è¤ß¤Ê¤È¤ß¤é¤¤",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_euc-05",
+      "category": "address",
+      "mistake": "sjis_as_euc",
+      "input": "_����l�s��������",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": true
+    },
+    {
+      "id": "address-percent_utf8-05",
+      "category": "address",
+      "mistake": "percent_utf8",
+      "input": "%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": false
+    },
+    {
+      "id": "address-html_entity-05",
+      "category": "address",
+      "mistake": "html_entity",
+      "input": "&#31070;&#22856;&#24029;&#30476;&#27178;&#27996;&#24066;&#35199;&#21306;&#12415;&#12394;&#12392;&#12415;&#12425;&#12356;",
+      "expected": "神奈川県横浜市西区みなとみらい",
+      "lossy": false
+    },
+    {
+      "id": "address-utf8_as_sjis-06",
+      "category": "address",
+      "mistake": "utf8_as_sjis",
+      "input": "遖丞ｲ｡逵檎ｦ丞ｲ｡蟶ょ忽螟壼玄蜊壼､夐ｧ�燕",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": true
+    },
+    {
+      "id": "address-sjis_as_utf8-06",
+      "category": "address",
+      "mistake": "sjis_as_utf8",
+      "input": "�����������s�����攎���w�O",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_euc-06",
+      "category": "address",
+      "mistake": "utf8_as_euc",
+      "input": "胼鎣∞胼鎣≦��紊�阪紊薈�",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": true
+    },
+    {
+      "id": "address-utf8_as_1252-06",
+      "category": "address",
+      "mistake": "utf8_as_1252",
+      "input": "ç¦å²¡çœŒç¦å²¡å¸‚åšå¤šåŒºåšå¤šé§…å‰",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_1252-06",
+      "category": "address",
+      "mistake": "sjis_as_1252",
+      "input": "•Ÿ‰ªŒ§•Ÿ‰ªŽs”Ž‘½‹æ”Ž‘½‰w‘O",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": false
+    },
+    {
+      "id": "address-euc_as_1252-06",
+      "category": "address",
+      "mistake": "euc_as_1252",
+      "input": "Ê¡²¬¸©Ê¡²¬»ÔÇîÂ¿¶èÇîÂ¿±ØÁ°",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": false
+    },
+    {
+      "id": "address-sjis_as_euc-06",
+      "category": "address",
+      "mistake": "sjis_as_euc",
+      "input": "����s�����wO",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": true
+    },
+    {
+      "id": "address-percent_utf8-06",
+      "category": "address",
+      "mistake": "percent_utf8",
+      "input": "%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%89%8D",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": false
+    },
+    {
+      "id": "address-html_entity-06",
+      "category": "address",
+      "mistake": "html_entity",
+      "input": "&#31119;&#23713;&#30476;&#31119;&#23713;&#24066;&#21338;&#22810;&#21306;&#21338;&#22810;&#39365;&#21069;",
+      "expected": "福岡県福岡市博多区博多駅前",
+      "lossy": false
+    },
+    {
+      "id": "bank-utf8_as_sjis-01",
+      "category": "bank",
+      "mistake": "utf8_as_sjis",
+      "input": "�鯉ｾ假ｽｺ�� �費ｾ擾ｾ��� ���幢ｽｳ",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": true
+    },
+    {
+      "id": "bank-sjis_as_utf8-01",
+      "category": "bank",
+      "mistake": "sjis_as_utf8",
+      "input": "�غ� ���� �۳",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_euc-01",
+      "category": "bank",
+      "mistake": "utf8_as_euc",
+      "input": "鐓鐓鐔削� 鐓鐓�鐓 鐓鐓鐔�",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_1252-01",
+      "category": "bank",
+      "mistake": "utf8_as_1252",
+      "input": "ï¾Œï¾˜ï½ºï¾ ï¾”ï¾ï¾€ï¾ž ï¾€ï¾›ï½³",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_1252-01",
+      "category": "bank",
+      "mistake": "sjis_as_1252",
+      "input": "ÌØºÐ ÔÏÀÞ ÀÛ³",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": false
+    },
+    {
+      "id": "bank-euc_as_1252-01",
+      "category": "bank",
+      "mistake": "euc_as_1252",
+      "input": "ŽÌŽØŽºŽÐ ŽÔŽÏŽÀŽÞ ŽÀŽÛŽ³",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_euc-01",
+      "category": "bank",
+      "mistake": "sjis_as_euc",
+      "input": "蒙歳 塹折 拙�",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": true
+    },
+    {
+      "id": "bank-percent_utf8-01",
+      "category": "bank",
+      "mistake": "percent_utf8",
+      "input": "%EF%BE%8C%EF%BE%98%EF%BD%BA%EF%BE%90 %EF%BE%94%EF%BE%8F%EF%BE%80%EF%BE%9E %EF%BE%80%EF%BE%9B%EF%BD%B3",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": false
+    },
+    {
+      "id": "bank-html_entity-01",
+      "category": "bank",
+      "mistake": "html_entity",
+      "input": "&#65420;&#65432;&#65402;&#65424; &#65428;&#65423;&#65408;&#65438; &#65408;&#65435;&#65395;",
+      "expected": "ﾌﾘｺﾐ ﾔﾏﾀﾞ ﾀﾛｳ",
+      "lossy": false
+    },
+    {
+      "id": "bank-utf8_as_sjis-02",
+      "category": "bank",
+      "mistake": "utf8_as_sjis",
+      "input": "�ｶ)�ｻ�晢ｾ鯉ｾ滂ｾ呻ｽｼ�ｮ�ｳ�ｼ��",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": true
+    },
+    {
+      "id": "bank-sjis_as_utf8-02",
+      "category": "bank",
+      "mistake": "sjis_as_utf8",
+      "input": "�)����ټ����",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_euc-02",
+      "category": "bank",
+      "mistake": "utf8_as_euc",
+      "input": "鐔�)鐔誌�鐓鐓鐓鐔種舟鐔鰹充鐓",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_1252-02",
+      "category": "bank",
+      "mistake": "utf8_as_1252",
+      "input": "ï½¶)ï½»ï¾ï¾Œï¾Ÿï¾™ï½¼ï½®ï½³ï½¼ï¾ž",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_1252-02",
+      "category": "bank",
+      "mistake": "sjis_as_1252",
+      "input": "¶)»ÝÌßÙ¼®³¼Þ",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": false
+    },
+    {
+      "id": "bank-euc_as_1252-02",
+      "category": "bank",
+      "mistake": "euc_as_1252",
+      "input": "Ž¶)Ž»ŽÝŽÌŽßŽÙŽ¼Ž®Ž³Ž¼ŽÞ",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_euc-02",
+      "category": "bank",
+      "mistake": "sjis_as_euc",
+      "input": "�)旨餅拏�灼",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": true
+    },
+    {
+      "id": "bank-percent_utf8-02",
+      "category": "bank",
+      "mistake": "percent_utf8",
+      "input": "%EF%BD%B6)%EF%BD%BB%EF%BE%9D%EF%BE%8C%EF%BE%9F%EF%BE%99%EF%BD%BC%EF%BD%AE%EF%BD%B3%EF%BD%BC%EF%BE%9E",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": false
+    },
+    {
+      "id": "bank-html_entity-02",
+      "category": "bank",
+      "mistake": "html_entity",
+      "input": "&#65398;)&#65403;&#65437;&#65420;&#65439;&#65433;&#65404;&#65390;&#65395;&#65404;&#65438;",
+      "expected": "ｶ)ｻﾝﾌﾟﾙｼｮｳｼﾞ",
+      "lossy": false
+    },
+    {
+      "id": "bank-utf8_as_sjis-03",
+      "category": "bank",
+      "mistake": "utf8_as_sjis",
+      "input": "��ｽｽ�� �奇ｾ�ｽｺ",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": true
+    },
+    {
+      "id": "bank-sjis_as_utf8-03",
+      "category": "bank",
+      "mistake": "sjis_as_utf8",
+      "input": "ý� �ź",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_euc-03",
+      "category": "bank",
+      "mistake": "utf8_as_euc",
+      "input": "鐓鐔緒� 鐓鐓鐔�",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_1252-03",
+      "category": "bank",
+      "mistake": "utf8_as_1252",
+      "input": "ï¾ƒï½½ï¾„ ï¾Šï¾…ï½º",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_1252-03",
+      "category": "bank",
+      "mistake": "sjis_as_1252",
+      "input": "Ã½Ä ÊÅº",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": false
+    },
+    {
+      "id": "bank-euc_as_1252-03",
+      "category": "bank",
+      "mistake": "euc_as_1252",
+      "input": "ŽÃŽ½ŽÄ ŽÊŽÅŽº",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_euc-03",
+      "category": "bank",
+      "mistake": "sjis_as_euc",
+      "input": "箪� 陛�",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": true
+    },
+    {
+      "id": "bank-percent_utf8-03",
+      "category": "bank",
+      "mistake": "percent_utf8",
+      "input": "%EF%BE%83%EF%BD%BD%EF%BE%84 %EF%BE%8A%EF%BE%85%EF%BD%BA",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": false
+    },
+    {
+      "id": "bank-html_entity-03",
+      "category": "bank",
+      "mistake": "html_entity",
+      "input": "&#65411;&#65405;&#65412; &#65418;&#65413;&#65402;",
+      "expected": "ﾃｽﾄ ﾊﾅｺ",
+      "lossy": false
+    },
+    {
+      "id": "bank-utf8_as_sjis-04",
+      "category": "bank",
+      "mistake": "utf8_as_sjis",
+      "input": "�ｷ�ｭ�ｳ�� �ｶ�鯉ｾ橸ｽｼ�ｷ�ｶ�橸ｽｲ�ｼ�ｬ",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": true
+    },
+    {
+      "id": "bank-sjis_as_utf8-04",
+      "category": "bank",
+      "mistake": "sjis_as_utf8",
+      "input": "���� ��޼��޲��",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_euc-04",
+      "category": "bank",
+      "mistake": "utf8_as_euc",
+      "input": "鐔件臭鐔鰹� 鐔駈�鐓鐔種酬鐔駈�鐔駕充鐔�",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_1252-04",
+      "category": "bank",
+      "mistake": "utf8_as_1252",
+      "input": "ï½·ï½­ï½³ï¾– ï½¶ï¾Œï¾žï½¼ï½·ï½¶ï¾žï½²ï½¼ï½¬",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_1252-04",
+      "category": "bank",
+      "mistake": "sjis_as_1252",
+      "input": "·­³Ö ¶ÌÞ¼·¶Þ²¼¬",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": false
+    },
+    {
+      "id": "bank-euc_as_1252-04",
+      "category": "bank",
+      "mistake": "euc_as_1252",
+      "input": "Ž·Ž­Ž³ŽÖ Ž¶ŽÌŽÞŽ¼Ž·Ž¶ŽÞŽ²Ž¼Ž¬",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_euc-04",
+      "category": "bank",
+      "mistake": "sjis_as_euc",
+      "input": "鍬隔 玉渕袈涓蒔",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": false
+    },
+    {
+      "id": "bank-percent_utf8-04",
+      "category": "bank",
+      "mistake": "percent_utf8",
+      "input": "%EF%BD%B7%EF%BD%AD%EF%BD%B3%EF%BE%96 %EF%BD%B6%EF%BE%8C%EF%BE%9E%EF%BD%BC%EF%BD%B7%EF%BD%B6%EF%BE%9E%EF%BD%B2%EF%BD%BC%EF%BD%AC",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": false
+    },
+    {
+      "id": "bank-html_entity-04",
+      "category": "bank",
+      "mistake": "html_entity",
+      "input": "&#65399;&#65389;&#65395;&#65430; &#65398;&#65420;&#65438;&#65404;&#65399;&#65398;&#65438;&#65394;&#65404;&#65388;",
+      "expected": "ｷｭｳﾖ ｶﾌﾞｼｷｶﾞｲｼｬ",
+      "lossy": false
+    },
+    {
+      "id": "bank-utf8_as_sjis-05",
+      "category": "bank",
+      "mistake": "utf8_as_sjis",
+      "input": "ATM �具ｽｷ���橸ｽｼ",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": true
+    },
+    {
+      "id": "bank-sjis_as_utf8-05",
+      "category": "bank",
+      "mistake": "sjis_as_utf8",
+      "input": "ATM ˷�޼",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_euc-05",
+      "category": "bank",
+      "mistake": "utf8_as_euc",
+      "input": "ATM 鐓鐔件�鐓鐔�",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_1252-05",
+      "category": "bank",
+      "mistake": "utf8_as_1252",
+      "input": "ATM ï¾‹ï½·ï¾€ï¾žï½¼",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_1252-05",
+      "category": "bank",
+      "mistake": "sjis_as_1252",
+      "input": "ATM Ë·ÀÞ¼",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": false
+    },
+    {
+      "id": "bank-euc_as_1252-05",
+      "category": "bank",
+      "mistake": "euc_as_1252",
+      "input": "ATM ŽËŽ·ŽÀŽÞŽ¼",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_euc-05",
+      "category": "bank",
+      "mistake": "sjis_as_euc",
+      "input": "ATM 坊折�",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": true
+    },
+    {
+      "id": "bank-percent_utf8-05",
+      "category": "bank",
+      "mistake": "percent_utf8",
+      "input": "ATM %EF%BE%8B%EF%BD%B7%EF%BE%80%EF%BE%9E%EF%BD%BC",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": false
+    },
+    {
+      "id": "bank-html_entity-05",
+      "category": "bank",
+      "mistake": "html_entity",
+      "input": "ATM &#65419;&#65399;&#65408;&#65438;&#65404;",
+      "expected": "ATM ﾋｷﾀﾞｼ",
+      "lossy": false
+    },
+    {
+      "id": "bank-utf8_as_sjis-06",
+      "category": "bank",
+      "mistake": "utf8_as_sjis",
+      "input": "��ｾ橸ｾ晢ｽｷ�假ｽｮ�ｳ�ｷ��",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": true
+    },
+    {
+      "id": "bank-sjis_as_utf8-06",
+      "category": "bank",
+      "mistake": "sjis_as_utf8",
+      "input": "��ݷخ���",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_euc-06",
+      "category": "bank",
+      "mistake": "utf8_as_euc",
+      "input": "鐓鐓鐓鐔件�鐔�蹴鐔件�",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": true
+    },
+    {
+      "id": "bank-utf8_as_1252-06",
+      "category": "bank",
+      "mistake": "utf8_as_1252",
+      "input": "ï¾ƒï¾žï¾ï½·ï¾˜ï½®ï½³ï½·ï¾",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_1252-06",
+      "category": "bank",
+      "mistake": "sjis_as_1252",
+      "input": "ÃÞÝ·Ø®³·Ý",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": false
+    },
+    {
+      "id": "bank-euc_as_1252-06",
+      "category": "bank",
+      "mistake": "euc_as_1252",
+      "input": "ŽÃŽÞŽÝŽ·ŽØŽ®Ž³Ž·ŽÝ",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": false
+    },
+    {
+      "id": "bank-sjis_as_euc-06",
+      "category": "bank",
+      "mistake": "sjis_as_euc",
+      "input": "筑欸悽碍�",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": true
+    },
+    {
+      "id": "bank-percent_utf8-06",
+      "category": "bank",
+      "mistake": "percent_utf8",
+      "input": "%EF%BE%83%EF%BE%9E%EF%BE%9D%EF%BD%B7%EF%BE%98%EF%BD%AE%EF%BD%B3%EF%BD%B7%EF%BE%9D",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": false
+    },
+    {
+      "id": "bank-html_entity-06",
+      "category": "bank",
+      "mistake": "html_entity",
+      "input": "&#65411;&#65438;&#65437;&#65399;&#65432;&#65390;&#65395;&#65399;&#65437;",
+      "expected": "ﾃﾞﾝｷﾘｮｳｷﾝ",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-01",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "繝ｭ繧ｰ繧､繝ｳ縺ｫ螟ｱ謨励＠縺ｾ縺励◆",
+      "expected": "ログインに失敗しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_utf8-01",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "���O�C���Ɏ��s���܂���",
+      "expected": "ログインに失敗しました",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-01",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "�㏍違ゃ潟�け���障�",
+      "expected": "ログインに失敗しました",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-01",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "ãƒ­ã‚°ã‚¤ãƒ³ã«å¤±æ•—ã—ã¾ã—ãŸ",
+      "expected": "ログインに失敗しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-01",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "ƒƒOƒCƒ“‚ÉŽ¸”s‚µ‚Ü‚µ‚½",
+      "expected": "ログインに失敗しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-01",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "¥í¥°¥¤¥ó¤Ë¼ºÇÔ¤·¤Þ¤·¤¿",
+      "expected": "ログインに失敗しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-01",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "OC�ｸs����",
+      "expected": "ログインに失敗しました",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-01",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AB%E5%A4%B1%E6%95%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+      "expected": "ログインに失敗しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-01",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#12525;&#12464;&#12452;&#12531;&#12395;&#22833;&#25943;&#12375;&#12414;&#12375;&#12383;",
+      "expected": "ログインに失敗しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-02",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "繝輔ぃ繧､繝ｫ縺碁幕縺代∪縺帙ｓ",
+      "expected": "ファイルが開けません",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_utf8-02",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "�t�@�C�����J���܂���",
+      "expected": "ファイルが開けません",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-02",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "��＜ゃ����障�",
+      "expected": "ファイルが開けません",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-02",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "ãƒ•ã‚¡ã‚¤ãƒ«ãŒé–‹ã‘ã¾ã›ã‚“",
+      "expected": "ファイルが開けません",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-02",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "ƒtƒ@ƒCƒ‹‚ªŠJ‚¯‚Ü‚¹‚ñ",
+      "expected": "ファイルが開けません",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-02",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "¥Õ¥¡¥¤¥ë¤¬³«¤±¤Þ¤»¤ó",
+      "expected": "ファイルが開けません",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-02",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "t@C�J����",
+      "expected": "ファイルが開けません",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-02",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8C%E9%96%8B%E3%81%91%E3%81%BE%E3%81%9B%E3%82%93",
+      "expected": "ファイルが開けません",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-02",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#12501;&#12449;&#12452;&#12523;&#12364;&#38283;&#12369;&#12414;&#12379;&#12435;",
+      "expected": "ファイルが開けません",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-03",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "譁�ｭ怜喧縺代ｒ逶ｴ縺励◆縺�",
+      "expected": "文字化けを直したい",
+      "lossy": true
+    },
+    {
+      "id": "ui-sjis_as_utf8-03",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "���������𒼂�����",
+      "expected": "文字化けを直したい",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-03",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "�絖����眼��",
+      "expected": "文字化けを直したい",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-03",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "æ–‡å­—åŒ–ã‘ã‚’ç›´ã—ãŸã„",
+      "expected": "文字化けを直したい",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-03",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "•¶Žš‰»‚¯‚ð’¼‚µ‚½‚¢",
+      "expected": "文字化けを直したい",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-03",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "Ê¸»ú²½¤±¤òÄ¾¤·¤¿¤¤",
+      "expected": "文字化けを直したい",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-03",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "���������",
+      "expected": "文字化けを直したい",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-03",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91%E3%82%92%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84",
+      "expected": "文字化けを直したい",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-03",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#25991;&#23383;&#21270;&#12369;&#12434;&#30452;&#12375;&#12383;&#12356;",
+      "expected": "文字化けを直したい",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-04",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "CSV繝輔ぃ繧､繝ｫ繧脱xcel縺ｧ髢九￥縺ｨ譁�ｭ怜喧縺代＠縺ｾ縺�",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": true
+    },
+    {
+      "id": "ui-sjis_as_utf8-04",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "CSV�t�@�C����Excel�ŊJ���ƕ����������܂�",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-04",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "CSV��＜ゃ�Excel�ч����絖����障",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-04",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "CSVãƒ•ã‚¡ã‚¤ãƒ«ã‚’Excelã§é–‹ãã¨æ–‡å­—åŒ–ã‘ã—ã¾ã™",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-04",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "CSVƒtƒ@ƒCƒ‹‚ðExcel‚ÅŠJ‚­‚Æ•¶Žš‰»‚¯‚µ‚Ü‚·",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-04",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "CSV¥Õ¥¡¥¤¥ë¤òExcel¤Ç³«¤¯¤ÈÊ¸»ú²½¤±¤·¤Þ¤¹",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-04",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "CSVt@C�Excel�J���������",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-04",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "CSV%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92Excel%E3%81%A7%E9%96%8B%E3%81%8F%E3%81%A8%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91%E3%81%97%E3%81%BE%E3%81%99",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-04",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "CSV&#12501;&#12449;&#12452;&#12523;&#12434;Excel&#12391;&#38283;&#12367;&#12392;&#25991;&#23383;&#21270;&#12369;&#12375;&#12414;&#12377;",
+      "expected": "CSVファイルをExcelで開くと文字化けします",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-05",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "菫晏ｭ倥＠縺ｾ縺吶°��",
+      "expected": "保存しますか？",
+      "lossy": true
+    },
+    {
+      "id": "ui-sjis_as_utf8-05",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "�ۑ����܂����H",
+      "expected": "保存しますか？",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-05",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "篆絖��障�鐚",
+      "expected": "保存しますか？",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-05",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "ä¿å­˜ã—ã¾ã™ã‹ï¼Ÿ",
+      "expected": "保存しますか？",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-05",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "•Û‘¶‚µ‚Ü‚·‚©H",
+      "expected": "保存しますか？",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-05",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "ÊÝÂ¸¤·¤Þ¤¹¤«¡©",
+      "expected": "保存しますか？",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-05",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "������H",
+      "expected": "保存しますか？",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-05",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E4%BF%9D%E5%AD%98%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F",
+      "expected": "保存しますか？",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-05",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#20445;&#23384;&#12375;&#12414;&#12377;&#12363;&#65311;",
+      "expected": "保存しますか？",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-06",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "險ｭ螳壹ｒ螟画峩縺励∪縺励◆",
+      "expected": "設定を変更しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_utf8-06",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "�ݒ��ύX���܂���",
+      "expected": "設定を変更しました",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-06",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "荐㊤��紊�眼�障�",
+      "expected": "設定を変更しました",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-06",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "è¨­å®šã‚’å¤‰æ›´ã—ã¾ã—ãŸ",
+      "expected": "設定を変更しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-06",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "Ý’è‚ð•ÏX‚µ‚Ü‚µ‚½",
+      "expected": "設定を変更しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-06",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "ÀßÄê¤òÊÑ¹¹¤·¤Þ¤·¤¿",
+      "expected": "設定を変更しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-06",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "����X����",
+      "expected": "設定を変更しました",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-06",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E8%A8%AD%E5%AE%9A%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+      "expected": "設定を変更しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-06",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#35373;&#23450;&#12434;&#22793;&#26356;&#12375;&#12414;&#12375;&#12383;",
+      "expected": "設定を変更しました",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-07",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "繧ｨ繝ｩ繝ｼ縺檎匱逕溘＠縺ｾ縺励◆縲ゅｂ縺�ｸ�蠎ｦ縺願ｩｦ縺励￥縺�縺輔＞縲�",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": true
+    },
+    {
+      "id": "ui-sjis_as_utf8-07",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "�G���[���������܂����B������x���������������B",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-07",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "���若�榊��障����筝綺�荅��������",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-07",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "ã‚¨ãƒ©ãƒ¼ãŒç™ºç”Ÿã—ã¾ã—ãŸã€‚ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-07",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "ƒGƒ‰[‚ª”­¶‚µ‚Ü‚µ‚½B‚à‚¤ˆê“x‚¨ŽŽ‚µ‚­‚¾‚³‚¢B",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-07",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "¥¨¥é¡¼¤¬È¯À¸¤·¤Þ¤·¤¿¡£¤â¤¦°ìÅÙ¤ª»î¤·¤¯¤À¤µ¤¤¡£",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-07",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "G[�������B���x��������B",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-07",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%8C%E7%99%BA%E7%94%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6%E3%81%8A%E8%A9%A6%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-07",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#12456;&#12521;&#12540;&#12364;&#30330;&#29983;&#12375;&#12414;&#12375;&#12383;&#12290;&#12418;&#12358;&#19968;&#24230;&#12362;&#35430;&#12375;&#12367;&#12384;&#12373;&#12356;&#12290;",
+      "expected": "エラーが発生しました。もう一度お試しください。",
+      "lossy": false
+    },
+    {
+      "id": "ui-utf8_as_sjis-08",
+      "category": "ui",
+      "mistake": "utf8_as_sjis",
+      "input": "繝｡繝ｼ繝ｫ縺ｮ莉ｶ蜷�",
+      "expected": "メールの件名",
+      "lossy": true
+    },
+    {
+      "id": "ui-sjis_as_utf8-08",
+      "category": "ui",
+      "mistake": "sjis_as_utf8",
+      "input": "���[���̌���",
+      "expected": "メールの件名",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_euc-08",
+      "category": "ui",
+      "mistake": "utf8_as_euc",
+      "input": "�＜若��散�",
+      "expected": "メールの件名",
+      "lossy": true
+    },
+    {
+      "id": "ui-utf8_as_1252-08",
+      "category": "ui",
+      "mistake": "utf8_as_1252",
+      "input": "ãƒ¡ãƒ¼ãƒ«ã®ä»¶å",
+      "expected": "メールの件名",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_1252-08",
+      "category": "ui",
+      "mistake": "sjis_as_1252",
+      "input": "ƒ[ƒ‹‚ÌŒ–¼",
+      "expected": "メールの件名",
+      "lossy": false
+    },
+    {
+      "id": "ui-euc_as_1252-08",
+      "category": "ui",
+      "mistake": "euc_as_1252",
+      "input": "¥á¡¼¥ë¤Î·ïÌ¾",
+      "expected": "メールの件名",
+      "lossy": false
+    },
+    {
+      "id": "ui-sjis_as_euc-08",
+      "category": "ui",
+      "mistake": "sjis_as_euc",
+      "input": "[���",
+      "expected": "メールの件名",
+      "lossy": true
+    },
+    {
+      "id": "ui-percent_utf8-08",
+      "category": "ui",
+      "mistake": "percent_utf8",
+      "input": "%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AE%E4%BB%B6%E5%90%8D",
+      "expected": "メールの件名",
+      "lossy": false
+    },
+    {
+      "id": "ui-html_entity-08",
+      "category": "ui",
+      "mistake": "html_entity",
+      "input": "&#12513;&#12540;&#12523;&#12398;&#20214;&#21517;",
+      "expected": "メールの件名",
+      "lossy": false
+    },
+    {
+      "id": "literature-utf8_as_sjis-01",
+      "category": "literature",
+      "mistake": "utf8_as_sjis",
+      "input": "蜷ｾ霈ｩ縺ｯ迪ｫ縺ｧ縺ゅｋ縲ょ錐蜑阪�縺ｾ縺�辟｡縺���",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": true
+    },
+    {
+      "id": "literature-sjis_as_utf8-01",
+      "category": "literature",
+      "mistake": "sjis_as_utf8",
+      "input": "��y�͔L�ł���B���O�͂܂������B",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_euc-01",
+      "category": "literature",
+      "mistake": "utf8_as_euc",
+      "input": "�乗而���с������障��＜�",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_1252-01",
+      "category": "literature",
+      "mistake": "utf8_as_1252",
+      "input": "å¾è¼©ã¯çŒ«ã§ã‚ã‚‹ã€‚åå‰ã¯ã¾ã ç„¡ã„ã€‚",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_1252-01",
+      "category": "literature",
+      "mistake": "sjis_as_1252",
+      "input": "Œá”y‚Í”L‚Å‚ ‚éB–¼‘O‚Í‚Ü‚¾–³‚¢B",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": false
+    },
+    {
+      "id": "literature-euc_as_1252-01",
+      "category": "literature",
+      "mistake": "euc_as_1252",
+      "input": "¸ãÇÚ¤ÏÇ­¤Ç¤¢¤ë¡£Ì¾Á°¤Ï¤Þ¤ÀÌµ¤¤¡£",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_euc-01",
+      "category": "literature",
+      "mistake": "sjis_as_euc",
+      "input": "�y�L���B�O�����B",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": true
+    },
+    {
+      "id": "literature-percent_utf8-01",
+      "category": "literature",
+      "mistake": "percent_utf8",
+      "input": "%E5%90%BE%E8%BC%A9%E3%81%AF%E7%8C%AB%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82%E5%90%8D%E5%89%8D%E3%81%AF%E3%81%BE%E3%81%A0%E7%84%A1%E3%81%84%E3%80%82",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": false
+    },
+    {
+      "id": "literature-html_entity-01",
+      "category": "literature",
+      "mistake": "html_entity",
+      "input": "&#21566;&#36649;&#12399;&#29483;&#12391;&#12354;&#12427;&#12290;&#21517;&#21069;&#12399;&#12414;&#12384;&#28961;&#12356;&#12290;",
+      "expected": "吾輩は猫である。名前はまだ無い。",
+      "lossy": false
+    },
+    {
+      "id": "literature-utf8_as_sjis-02",
+      "category": "literature",
+      "mistake": "utf8_as_sjis",
+      "input": "隕ｪ隴ｲ繧翫�辟｡驩��ｲ縺ｧ蟆丈ｾ帙�譎ゅ°繧画錐縺ｰ縺九ｊ縺励※縺�ｋ縲�",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": true
+    },
+    {
+      "id": "literature-sjis_as_utf8-02",
+      "category": "literature",
+      "mistake": "sjis_as_utf8",
+      "input": "�e����̖��S�C�ŏ����̎����瑹�΂��肵�Ă���B",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_euc-02",
+      "category": "literature",
+      "mistake": "utf8_as_euc",
+      "input": "荀�⑱���♂�蚊у�鋐������違������",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_1252-02",
+      "category": "literature",
+      "mistake": "utf8_as_1252",
+      "input": "è¦ªè­²ã‚Šã®ç„¡é‰„ç ²ã§å°ä¾›ã®æ™‚ã‹ã‚‰æã°ã‹ã‚Šã—ã¦ã„ã‚‹ã€‚",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_1252-02",
+      "category": "literature",
+      "mistake": "sjis_as_1252",
+      "input": "e÷‚è‚Ì–³“S–C‚Å¬‹Ÿ‚ÌŽž‚©‚ç‘¹‚Î‚©‚è‚µ‚Ä‚¢‚éB",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": false
+    },
+    {
+      "id": "literature-euc_as_1252-02",
+      "category": "literature",
+      "mistake": "euc_as_1252",
+      "input": "¿Æ¾ù¤ê¤ÎÌµÅ´Ë¤¤Ç¾®¶¡¤Î»þ¤«¤éÂ»¤Ð¤«¤ê¤·¤Æ¤¤¤ë¡£",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_euc-02",
+      "category": "literature",
+      "mistake": "sjis_as_euc",
+      "input": "e�����SC���������������B",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": true
+    },
+    {
+      "id": "literature-percent_utf8-02",
+      "category": "literature",
+      "mistake": "percent_utf8",
+      "input": "%E8%A6%AA%E8%AD%B2%E3%82%8A%E3%81%AE%E7%84%A1%E9%89%84%E7%A0%B2%E3%81%A7%E5%B0%8F%E4%BE%9B%E3%81%AE%E6%99%82%E3%81%8B%E3%82%89%E6%90%8D%E3%81%B0%E3%81%8B%E3%82%8A%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": false
+    },
+    {
+      "id": "literature-html_entity-02",
+      "category": "literature",
+      "mistake": "html_entity",
+      "input": "&#35242;&#35698;&#12426;&#12398;&#28961;&#37444;&#30770;&#12391;&#23567;&#20379;&#12398;&#26178;&#12363;&#12425;&#25613;&#12400;&#12363;&#12426;&#12375;&#12390;&#12356;&#12427;&#12290;",
+      "expected": "親譲りの無鉄砲で小供の時から損ばかりしている。",
+      "lossy": false
+    },
+    {
+      "id": "literature-utf8_as_sjis-03",
+      "category": "literature",
+      "mistake": "utf8_as_sjis",
+      "input": "縺ゅｋ譌･縺ｮ證ｮ譁ｹ縺ｮ莠九〒縺ゅｋ縲ゆｸ�莠ｺ縺ｮ荳倶ｺｺ縺後�∫ｾ�函髢�縺ｮ荳九〒髮ｨ繧�∩繧貞ｾ�▲縺ｦ縺�◆縲�",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-sjis_as_utf8-03",
+      "category": "literature",
+      "mistake": "sjis_as_utf8",
+      "input": "������̕���̎��ł���B��l�̉��l���A������̉��ŉJ��݂�҂��Ă����B",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_euc-03",
+      "category": "literature",
+      "mistake": "utf8_as_euc",
+      "input": "���ャ��鴻���с��筝篋冴��篋冴�臂������ч��帥緇�ｃ���",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_1252-03",
+      "category": "literature",
+      "mistake": "utf8_as_1252",
+      "input": "ã‚ã‚‹æ—¥ã®æš®æ–¹ã®äº‹ã§ã‚ã‚‹ã€‚ä¸€äººã®ä¸‹äººãŒã€ç¾…ç”Ÿé–€ã®ä¸‹ã§é›¨ã‚„ã¿ã‚’å¾…ã£ã¦ã„ãŸã€‚",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_1252-03",
+      "category": "literature",
+      "mistake": "sjis_as_1252",
+      "input": "‚ ‚é“ú‚Ì•é•û‚ÌŽ–‚Å‚ ‚éBˆêl‚Ì‰ºl‚ªA—…¶–å‚Ì‰º‚Å‰J‚â‚Ý‚ð‘Ò‚Á‚Ä‚¢‚½B",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-euc_as_1252-03",
+      "category": "literature",
+      "mistake": "euc_as_1252",
+      "input": "¤¢¤ëÆü¤ÎÊëÊý¤Î»ö¤Ç¤¢¤ë¡£°ì¿Í¤Î²¼¿Í¤¬¡¢ÍåÀ¸Ìç¤Î²¼¤Ç±«¤ä¤ß¤òÂÔ¤Ã¤Æ¤¤¤¿¡£",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_euc-03",
+      "category": "literature",
+      "mistake": "sjis_as_euc",
+      "input": "�����������B�l��l�A�����J��������B",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-percent_utf8-03",
+      "category": "literature",
+      "mistake": "percent_utf8",
+      "input": "%E3%81%82%E3%82%8B%E6%97%A5%E3%81%AE%E6%9A%AE%E6%96%B9%E3%81%AE%E4%BA%8B%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82%E4%B8%80%E4%BA%BA%E3%81%AE%E4%B8%8B%E4%BA%BA%E3%81%8C%E3%80%81%E7%BE%85%E7%94%9F%E9%96%80%E3%81%AE%E4%B8%8B%E3%81%A7%E9%9B%A8%E3%82%84%E3%81%BF%E3%82%92%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%80%82",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-html_entity-03",
+      "category": "literature",
+      "mistake": "html_entity",
+      "input": "&#12354;&#12427;&#26085;&#12398;&#26286;&#26041;&#12398;&#20107;&#12391;&#12354;&#12427;&#12290;&#19968;&#20154;&#12398;&#19979;&#20154;&#12364;&#12289;&#32645;&#29983;&#38272;&#12398;&#19979;&#12391;&#38632;&#12420;&#12415;&#12434;&#24453;&#12387;&#12390;&#12356;&#12383;&#12290;",
+      "expected": "ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-utf8_as_sjis-04",
+      "category": "literature",
+      "mistake": "utf8_as_sjis",
+      "input": "髮ｨ繝九Δ繝槭こ繧ｺ鬚ｨ繝九Δ繝槭こ繧ｺ",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_utf8-04",
+      "category": "literature",
+      "mistake": "sjis_as_utf8",
+      "input": "�J�j���}�P�Y���j���}�P�Y",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_euc-04",
+      "category": "literature",
+      "mistake": "utf8_as_euc",
+      "input": "���≪�宴咲※��≪�宴�",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_1252-04",
+      "category": "literature",
+      "mistake": "utf8_as_1252",
+      "input": "é›¨ãƒ‹ãƒ¢ãƒžã‚±ã‚ºé¢¨ãƒ‹ãƒ¢ãƒžã‚±ã‚º",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_1252-04",
+      "category": "literature",
+      "mistake": "sjis_as_1252",
+      "input": "‰Jƒjƒ‚ƒ}ƒPƒY•—ƒjƒ‚ƒ}ƒPƒY",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-euc_as_1252-04",
+      "category": "literature",
+      "mistake": "euc_as_1252",
+      "input": "±«¥Ë¥â¥Þ¥±¥ºÉ÷¥Ë¥â¥Þ¥±¥º",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_euc-04",
+      "category": "literature",
+      "mistake": "sjis_as_euc",
+      "input": "Jj}PYj}PY",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-percent_utf8-04",
+      "category": "literature",
+      "mistake": "percent_utf8",
+      "input": "%E9%9B%A8%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA%E9%A2%A8%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-html_entity-04",
+      "category": "literature",
+      "mistake": "html_entity",
+      "input": "&#38632;&#12491;&#12514;&#12510;&#12465;&#12474;&#39080;&#12491;&#12514;&#12510;&#12465;&#12474;",
+      "expected": "雨ニモマケズ風ニモマケズ",
+      "lossy": false
+    },
+    {
+      "id": "literature-utf8_as_sjis-05",
+      "category": "literature",
+      "mistake": "utf8_as_sjis",
+      "input": "螻ｱ霍ｯ繧堤匳繧翫↑縺後ｉ縲√％縺���∴縺溘��",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-sjis_as_utf8-05",
+      "category": "literature",
+      "mistake": "sjis_as_utf8",
+      "input": "�R�H��o��Ȃ���A�����l�����B",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_euc-05",
+      "category": "literature",
+      "mistake": "utf8_as_euc",
+      "input": "絮沿君��祉����������",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-utf8_as_1252-05",
+      "category": "literature",
+      "mistake": "utf8_as_1252",
+      "input": "å±±è·¯ã‚’ç™»ã‚ŠãªãŒã‚‰ã€ã“ã†è€ƒãˆãŸã€‚",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_1252-05",
+      "category": "literature",
+      "mistake": "sjis_as_1252",
+      "input": "ŽR˜H‚ð“o‚è‚È‚ª‚çA‚±‚¤l‚¦‚½B",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-euc_as_1252-05",
+      "category": "literature",
+      "mistake": "euc_as_1252",
+      "input": "»³Ï©¤òÅÐ¤ê¤Ê¤¬¤é¡¢¤³¤¦¹Í¤¨¤¿¡£",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-sjis_as_euc-05",
+      "category": "literature",
+      "mistake": "sjis_as_euc",
+      "input": "�RH�o����A��l��B",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": true
+    },
+    {
+      "id": "literature-percent_utf8-05",
+      "category": "literature",
+      "mistake": "percent_utf8",
+      "input": "%E5%B1%B1%E8%B7%AF%E3%82%92%E7%99%BB%E3%82%8A%E3%81%AA%E3%81%8C%E3%82%89%E3%80%81%E3%81%93%E3%81%86%E8%80%83%E3%81%88%E3%81%9F%E3%80%82",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": false
+    },
+    {
+      "id": "literature-html_entity-05",
+      "category": "literature",
+      "mistake": "html_entity",
+      "input": "&#23665;&#36335;&#12434;&#30331;&#12426;&#12394;&#12364;&#12425;&#12289;&#12371;&#12358;&#32771;&#12360;&#12383;&#12290;",
+      "expected": "山路を登りながら、こう考えた。",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-01",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "2026蟷ｴ10譛�22譌･�域惠��",
+      "expected": "2026年10月22日（木）",
+      "lossy": true
+    },
+    {
+      "id": "mixed-sjis_as_utf8-01",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "2026�N10��22���i�؁j",
+      "expected": "2026年10月22日（木）",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-01",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "2026綛�10�22�ワ����",
+      "expected": "2026年10月22日（木）",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-01",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "2026å¹´10æœˆ22æ—¥ï¼ˆæœ¨ï¼‰",
+      "expected": "2026年10月22日（木）",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-01",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "2026”N10ŒŽ22“úi–Øj",
+      "expected": "2026年10月22日（木）",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-01",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "2026Ç¯10·î22Æü¡ÊÌÚ¡Ë",
+      "expected": "2026年10月22日（木）",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-01",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "2026N10�22�i�j",
+      "expected": "2026年10月22日（木）",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-01",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "2026%E5%B9%B410%E6%9C%8822%E6%97%A5%EF%BC%88%E6%9C%A8%EF%BC%89",
+      "expected": "2026年10月22日（木）",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-01",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "2026&#24180;10&#26376;22&#26085;&#65288;&#26408;&#65289;",
+      "expected": "2026年10月22日（木）",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-02",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "蜷郁ｨ磯≡鬘阪�ﾂ･12,800縺ｧ縺�",
+      "expected": "合計金額は¥12,800です",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-02",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "�荐�蕁���12,800�с",
+      "expected": "合計金額は¥12,800です",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-02",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "åˆè¨ˆé‡‘é¡ã¯Â¥12,800ã§ã™",
+      "expected": "合計金額は¥12,800です",
+      "lossy": false
+    },
+    {
+      "id": "mixed-percent_utf8-02",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "%E5%90%88%E8%A8%88%E9%87%91%E9%A1%8D%E3%81%AF%C2%A512,800%E3%81%A7%E3%81%99",
+      "expected": "合計金額は¥12,800です",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-02",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "&#21512;&#35336;&#37329;&#38989;&#12399;&#165;12,800&#12391;&#12377;",
+      "expected": "合計金額は¥12,800です",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-03",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "隧ｳ縺励￥縺ｯ https://example.com/help 繧偵＃隕ｧ縺上□縺輔＞",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_utf8-02",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "�ڂ����� https://example.com/help ��������������",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-03",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "荅潟���� https://example.com/help ��荀с�����",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-03",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "è©³ã—ãã¯ https://example.com/help ã‚’ã”è¦§ãã ã•ã„",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-02",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "Ú‚µ‚­‚Í https://example.com/help ‚ð‚²——‚­‚¾‚³‚¢",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-02",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "¾Ü¤·¤¯¤Ï https://example.com/help ¤ò¤´Í÷¤¯¤À¤µ¤¤",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-02",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "����� https://example.com/help ������",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-03",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF https://example.com/help %E3%82%92%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-03",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "&#35443;&#12375;&#12367;&#12399; https://example.com/help &#12434;&#12372;&#35239;&#12367;&#12384;&#12373;&#12356;",
+      "expected": "詳しくは https://example.com/help をご覧ください",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-04",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "莉頑律縺ｯ縺�＞螟ｩ豌励〒縺吶��",
+      "expected": "今日はいい天気ですね😊",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-04",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "篁�ャ��紊���с�≒",
+      "expected": "今日はいい天気ですね😊",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-04",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "ä»Šæ—¥ã¯ã„ã„å¤©æ°—ã§ã™ã­ðŸ˜Š",
+      "expected": "今日はいい天気ですね😊",
+      "lossy": false
+    },
+    {
+      "id": "mixed-percent_utf8-04",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "%E4%BB%8A%E6%97%A5%E3%81%AF%E3%81%84%E3%81%84%E5%A4%A9%E6%B0%97%E3%81%A7%E3%81%99%E3%81%AD%F0%9F%98%8A",
+      "expected": "今日はいい天気ですね😊",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-04",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "&#20170;&#26085;&#12399;&#12356;&#12356;&#22825;&#27671;&#12391;&#12377;&#12397;&#128522;",
+      "expected": "今日はいい天気ですね😊",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-05",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "隨ｬ3蝗帛濠譛溘�螢ｲ荳翫�蜑榊ｹｴ豈�120%縺ｧ縺励◆",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": true
+    },
+    {
+      "id": "mixed-sjis_as_utf8-03",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "��3�l�����̔���͑O�N��120%�ł���",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-05",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "膃�3�����２筝��綛贋�120%�с�",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-05",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "ç¬¬3å››åŠæœŸã®å£²ä¸Šã¯å‰å¹´æ¯”120%ã§ã—ãŸ",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-03",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "‘æ3Žl”¼Šú‚Ì”„ã‚Í‘O”N”ä120%‚Å‚µ‚½",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-03",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "Âè3»ÍÈ¾´ü¤ÎÇä¾å¤ÏÁ°Ç¯Èæ120%¤Ç¤·¤¿",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-03",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "�3�l������ON�120%���",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-05",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "%E7%AC%AC3%E5%9B%9B%E5%8D%8A%E6%9C%9F%E3%81%AE%E5%A3%B2%E4%B8%8A%E3%81%AF%E5%89%8D%E5%B9%B4%E6%AF%94120%%E3%81%A7%E3%81%97%E3%81%9F",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-05",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "&#31532;3&#22235;&#21322;&#26399;&#12398;&#22770;&#19978;&#12399;&#21069;&#24180;&#27604;120%&#12391;&#12375;&#12383;",
+      "expected": "第3四半期の売上は前年比120%でした",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-06",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "ID: abc-123 縺ｮ縺雁ｮ｢讒�",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": true
+    },
+    {
+      "id": "mixed-sjis_as_utf8-04",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "ID: abc-123 �̂��q�l",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-06",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "ID: abc-123 ��絎∽�",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-06",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "ID: abc-123 ã®ãŠå®¢æ§˜",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-04",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "ID: abc-123 ‚Ì‚¨‹q—l",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-04",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "ID: abc-123 ¤Î¤ªµÒÍÍ",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-04",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "ID: abc-123 ��ql",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-06",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "ID: abc-123 %E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-06",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "ID: abc-123 &#12398;&#12362;&#23458;&#27096;",
+      "expected": "ID: abc-123 のお客様",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-07",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "蜷榊燕 = 繝�せ繝�",
+      "expected": "名前 = テスト",
+      "lossy": true
+    },
+    {
+      "id": "mixed-sjis_as_utf8-05",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "���O = �e�X�g",
+      "expected": "名前 = テスト",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-07",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "�� = ��鴻",
+      "expected": "名前 = テスト",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-07",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "åå‰ = ãƒ†ã‚¹ãƒˆ",
+      "expected": "名前 = テスト",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-05",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "–¼‘O = ƒeƒXƒg",
+      "expected": "名前 = テスト",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-05",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "Ì¾Á° = ¥Æ¥¹¥È",
+      "expected": "名前 = テスト",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-05",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "�O = eXg",
+      "expected": "名前 = テスト",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-07",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "%E5%90%8D%E5%89%8D = %E3%83%86%E3%82%B9%E3%83%88",
+      "expected": "名前 = テスト",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-07",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "&#21517;&#21069; = &#12486;&#12473;&#12488;",
+      "expected": "名前 = テスト",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-08",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "繧ｿ繧､繝医Ν: 莨夊ｭｰ繝｡繝｢",
+      "expected": "タイトル: 会議メモ",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_utf8-06",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "�^�C�g��: ��c����",
+      "expected": "タイトル: 会議メモ",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-08",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "�帥ゃ��: 篌茘違＜�",
+      "expected": "タイトル: 会議メモ",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-08",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "ã‚¿ã‚¤ãƒˆãƒ«: ä¼šè­°ãƒ¡ãƒ¢",
+      "expected": "タイトル: 会議メモ",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-06",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "ƒ^ƒCƒgƒ‹: ‰ï‹cƒƒ‚",
+      "expected": "タイトル: 会議メモ",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-06",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "¥¿¥¤¥È¥ë: ²ñµÄ¥á¥â",
+      "expected": "タイトル: 会議メモ",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-06",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "^Cg: �c",
+      "expected": "タイトル: 会議メモ",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-08",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB: %E4%BC%9A%E8%AD%B0%E3%83%A1%E3%83%A2",
+      "expected": "タイトル: 会議メモ",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-08",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "&#12479;&#12452;&#12488;&#12523;: &#20250;&#35696;&#12513;&#12514;",
+      "expected": "タイトル: 会議メモ",
+      "lossy": false
+    },
+    {
+      "id": "mixed-utf8_as_sjis-09",
+      "category": "mixed",
+      "mistake": "utf8_as_sjis",
+      "input": "user = 螻ｱ逕ｰ闃ｱ蟄�",
+      "expected": "user = 山田花子",
+      "lossy": true
+    },
+    {
+      "id": "mixed-sjis_as_utf8-07",
+      "category": "mixed",
+      "mistake": "sjis_as_utf8",
+      "input": "user = �R�c�Ԏq",
+      "expected": "user = 山田花子",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_euc-09",
+      "category": "mixed",
+      "mistake": "utf8_as_euc",
+      "input": "user = 絮援域怨�",
+      "expected": "user = 山田花子",
+      "lossy": true
+    },
+    {
+      "id": "mixed-utf8_as_1252-09",
+      "category": "mixed",
+      "mistake": "utf8_as_1252",
+      "input": "user = å±±ç”°èŠ±å­",
+      "expected": "user = 山田花子",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_1252-07",
+      "category": "mixed",
+      "mistake": "sjis_as_1252",
+      "input": "user = ŽR“c‰ÔŽq",
+      "expected": "user = 山田花子",
+      "lossy": false
+    },
+    {
+      "id": "mixed-euc_as_1252-07",
+      "category": "mixed",
+      "mistake": "euc_as_1252",
+      "input": "user = »³ÅÄ²Ö»Ò",
+      "expected": "user = 山田花子",
+      "lossy": false
+    },
+    {
+      "id": "mixed-sjis_as_euc-07",
+      "category": "mixed",
+      "mistake": "sjis_as_euc",
+      "input": "user = �Rc��q",
+      "expected": "user = 山田花子",
+      "lossy": true
+    },
+    {
+      "id": "mixed-percent_utf8-09",
+      "category": "mixed",
+      "mistake": "percent_utf8",
+      "input": "user = %E5%B1%B1%E7%94%B0%E8%8A%B1%E5%AD%90",
+      "expected": "user = 山田花子",
+      "lossy": false
+    },
+    {
+      "id": "mixed-html_entity-09",
+      "category": "mixed",
+      "mistake": "html_entity",
+      "input": "user = &#23665;&#30000;&#33457;&#23376;",
+      "expected": "user = 山田花子",
+      "lossy": false
+    }
+  ]
+}
