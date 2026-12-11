@@ -41,7 +41,7 @@
   },
   "cases": [
     {
-      "id": "mail-utf8_as_sjis-01",
+      "id": "mail-utf8_as_sjis-0e9872c4",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "縺贋ｸ冶ｩｱ縺ｫ縺ｪ縺｣縺ｦ縺翫ｊ縺ｾ縺吶�よｷｻ莉倥�雉�侭繧偵＃遒ｺ隱阪￥縺�縺輔＞縲�",
@@ -49,7 +49,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-01",
+      "id": "mail-sjis_as_utf8-0e9872c4",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�����b�ɂȂ��Ă���܂��B�Y�t�̎��������m�F���������B",
@@ -57,7 +57,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-01",
+      "id": "mail-utf8_as_euc-0e9872c4",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "�筝荅宴��ｃ���障�羞私�������腆肴��������",
@@ -65,7 +65,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-01",
+      "id": "mail-utf8_as_1252-0e9872c4",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "ãŠä¸–è©±ã«ãªã£ã¦ãŠã‚Šã¾ã™ã€‚æ·»ä»˜ã®è³‡æ–™ã‚’ã”ç¢ºèªãã ã•ã„ã€‚",
@@ -73,7 +73,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-01",
+      "id": "mail-sjis_as_1252-0e9872c4",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "‚¨¢˜b‚É‚È‚Á‚Ä‚¨‚è‚Ü‚·B“Y•t‚ÌŽ‘—¿‚ð‚²Šm”F‚­‚¾‚³‚¢B",
@@ -81,7 +81,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-01",
+      "id": "mail-euc_as_1252-0e9872c4",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "¤ªÀ¤ÏÃ¤Ë¤Ê¤Ã¤Æ¤ª¤ê¤Þ¤¹¡£ÅºÉÕ¤Î»ñÎÁ¤ò¤´³ÎÇ§¤¯¤À¤µ¤¤¡£",
@@ -89,7 +89,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-01",
+      "id": "mail-sjis_as_euc-0e9872c4",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "��b��������BYt�����mF����B",
@@ -97,7 +97,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-01",
+      "id": "mail-percent_utf8-0e9872c4",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E6%B7%BB%E4%BB%98%E3%81%AE%E8%B3%87%E6%96%99%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
@@ -105,7 +105,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-01",
+      "id": "mail-html_entity-0e9872c4",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#12362;&#19990;&#35441;&#12395;&#12394;&#12387;&#12390;&#12362;&#12426;&#12414;&#12377;&#12290;&#28155;&#20184;&#12398;&#36039;&#26009;&#12434;&#12372;&#30906;&#35469;&#12367;&#12384;&#12373;&#12356;&#12290;",
@@ -113,7 +113,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-02",
+      "id": "mail-utf8_as_sjis-e3cf2d82",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "縺雁撫縺�粋繧上○縺ゅｊ縺後→縺�＃縺悶＞縺ｾ縺吶�よ球蠖楢��ｈ繧頑釜繧願ｿ斐＠縺秘�｣邨｡縺�◆縺励∪縺吶��",
@@ -121,7 +121,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-02",
+      "id": "mail-sjis_as_utf8-e3cf2d82",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "���₢���킹���肪�Ƃ��������܂��B�S���҂��܂�Ԃ����A���������܂��B",
@@ -129,7 +129,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-02",
+      "id": "mail-utf8_as_euc-e3cf2d82",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "�����������������障��綵�����菴���ｇ機����障�",
@@ -137,7 +137,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-02",
+      "id": "mail-utf8_as_1252-e3cf2d82",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "ãŠå•ã„åˆã‚ã›ã‚ã‚ŠãŒã¨ã†ã”ã–ã„ã¾ã™ã€‚æ‹…å½“è€…ã‚ˆã‚ŠæŠ˜ã‚Šè¿”ã—ã”é€£çµ¡ã„ãŸã—ã¾ã™ã€‚",
@@ -145,7 +145,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-02",
+      "id": "mail-sjis_as_1252-e3cf2d82",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "‚¨–â‚¢‡‚í‚¹‚ ‚è‚ª‚Æ‚¤‚²‚´‚¢‚Ü‚·B’S“–ŽÒ‚æ‚èÜ‚è•Ô‚µ‚²˜A—‚¢‚½‚µ‚Ü‚·B",
@@ -153,7 +153,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-02",
+      "id": "mail-euc_as_1252-e3cf2d82",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "¤ªÌä¤¤¹ç¤ï¤»¤¢¤ê¤¬¤È¤¦¤´¤¶¤¤¤Þ¤¹¡£Ã´Åö¼Ô¤è¤êÀÞ¤êÊÖ¤·¤´Ï¢Íí¤¤¤¿¤·¤Þ¤¹¡£",
@@ -161,7 +161,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-02",
+      "id": "mail-sjis_as_euc-e3cf2d82",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "���������������BSﾒ�������A�����B",
@@ -169,7 +169,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-02",
+      "id": "mail-percent_utf8-e3cf2d82",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E6%8B%85%E5%BD%93%E8%80%85%E3%82%88%E3%82%8A%E6%8A%98%E3%82%8A%E8%BF%94%E3%81%97%E3%81%94%E9%80%A3%E7%B5%A1%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
@@ -177,7 +177,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-02",
+      "id": "mail-html_entity-e3cf2d82",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#12362;&#21839;&#12356;&#21512;&#12431;&#12379;&#12354;&#12426;&#12364;&#12392;&#12358;&#12372;&#12374;&#12356;&#12414;&#12377;&#12290;&#25285;&#24403;&#32773;&#12424;&#12426;&#25240;&#12426;&#36820;&#12375;&#12372;&#36899;&#32097;&#12356;&#12383;&#12375;&#12414;&#12377;&#12290;",
@@ -185,7 +185,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-03",
+      "id": "mail-utf8_as_sjis-6ee59076",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "譏取律縺ｮ莨夊ｭｰ縺ｯ蜊∵凾縺九ｉ縺ｧ縺�",
@@ -193,7 +193,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-03",
+      "id": "mail-sjis_as_utf8-6ee59076",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�����̉�c�͏\\������ł�",
@@ -201,7 +201,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-03",
+      "id": "mail-utf8_as_euc-6ee59076",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "���ャ��茘違�����с",
@@ -209,7 +209,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-03",
+      "id": "mail-utf8_as_1252-6ee59076",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "æ˜Žæ—¥ã®ä¼šè­°ã¯åæ™‚ã‹ã‚‰ã§ã™",
@@ -217,7 +217,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-03",
+      "id": "mail-sjis_as_1252-6ee59076",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "–¾“ú‚Ì‰ï‹c‚Í\\Žž‚©‚ç‚Å‚·",
@@ -225,7 +225,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-03",
+      "id": "mail-euc_as_1252-6ee59076",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "ÌÀÆü¤Î²ñµÄ¤Ï½½»þ¤«¤é¤Ç¤¹",
@@ -233,7 +233,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-03",
+      "id": "mail-sjis_as_euc-6ee59076",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "����c��\\�����",
@@ -241,7 +241,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-03",
+      "id": "mail-percent_utf8-6ee59076",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E6%98%8E%E6%97%A5%E3%81%AE%E4%BC%9A%E8%AD%B0%E3%81%AF%E5%8D%81%E6%99%82%E3%81%8B%E3%82%89%E3%81%A7%E3%81%99",
@@ -249,7 +249,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-03",
+      "id": "mail-html_entity-6ee59076",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#26126;&#26085;&#12398;&#20250;&#35696;&#12399;&#21313;&#26178;&#12363;&#12425;&#12391;&#12377;",
@@ -257,7 +257,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-04",
+      "id": "mail-utf8_as_sjis-9090f62f",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "隲区ｱよ嶌繧帝�∽ｻ倥＞縺溘＠縺ｾ縺励◆縺ｮ縺ｧ縺皮｢ｺ隱阪ｒ縺企｡倥＞縺励∪縺吶��",
@@ -265,7 +265,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-04",
+      "id": "mail-sjis_as_utf8-9090f62f",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�������𑗕t�������܂����̂ł��m�F�����肢���܂��B",
@@ -273,7 +273,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-04",
+      "id": "mail-utf8_as_euc-9090f62f",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "茫羆�吾�篁����障���с腆肴���蕁���障�",
@@ -281,7 +281,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-04",
+      "id": "mail-utf8_as_1252-9090f62f",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "è«‹æ±‚æ›¸ã‚’é€ä»˜ã„ãŸã—ã¾ã—ãŸã®ã§ã”ç¢ºèªã‚’ãŠé¡˜ã„ã—ã¾ã™ã€‚",
@@ -289,7 +289,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-04",
+      "id": "mail-sjis_as_1252-9090f62f",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "¿‹‘‚ð‘—•t‚¢‚½‚µ‚Ü‚µ‚½‚Ì‚Å‚²Šm”F‚ð‚¨Šè‚¢‚µ‚Ü‚·B",
@@ -297,7 +297,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-04",
+      "id": "mail-euc_as_1252-9090f62f",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "ÀÁµá½ñ¤òÁ÷ÉÕ¤¤¤¿¤·¤Þ¤·¤¿¤Î¤Ç¤´³ÎÇ§¤ò¤ª´ê¤¤¤·¤Þ¤¹¡£",
@@ -305,7 +305,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-04",
+      "id": "mail-sjis_as_euc-9090f62f",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "���t���������mF�������B",
@@ -313,7 +313,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-04",
+      "id": "mail-percent_utf8-9090f62f",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%82%92%E9%80%81%E4%BB%98%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%94%E7%A2%BA%E8%AA%8D%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
@@ -321,7 +321,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-04",
+      "id": "mail-html_entity-9090f62f",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#35531;&#27714;&#26360;&#12434;&#36865;&#20184;&#12356;&#12383;&#12375;&#12414;&#12375;&#12383;&#12398;&#12391;&#12372;&#30906;&#35469;&#12434;&#12362;&#39000;&#12356;&#12375;&#12414;&#12377;&#12290;",
@@ -329,7 +329,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-05",
+      "id": "mail-utf8_as_sjis-e3198450",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "縺疲ｳｨ譁�＞縺溘□縺�◆蝠�刀縺ｯ譛ｬ譌･逋ｺ騾√＞縺溘＠縺ｾ縺励◆縲�",
@@ -337,7 +337,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-05",
+      "id": "mail-sjis_as_utf8-e3198450",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�������������������i�͖{�������������܂����B",
@@ -345,7 +345,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-05",
+      "id": "mail-utf8_as_euc-e3198450",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "�羈������������ョ咲����障��",
@@ -353,7 +353,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-05",
+      "id": "mail-utf8_as_1252-e3198450",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "ã”æ³¨æ–‡ã„ãŸã ã„ãŸå•†å“ã¯æœ¬æ—¥ç™ºé€ã„ãŸã—ã¾ã—ãŸã€‚",
@@ -361,7 +361,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-05",
+      "id": "mail-sjis_as_1252-e3198450",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "‚²’•¶‚¢‚½‚¾‚¢‚½¤•i‚Í–{“ú”­‘—‚¢‚½‚µ‚Ü‚µ‚½B",
@@ -369,7 +369,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-05",
+      "id": "mail-euc_as_1252-e3198450",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "¤´ÃíÊ¸¤¤¤¿¤À¤¤¤¿¾¦ÉÊ¤ÏËÜÆüÈ¯Á÷¤¤¤¿¤·¤Þ¤·¤¿¡£",
@@ -377,7 +377,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-05",
+      "id": "mail-sjis_as_euc-e3198450",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "���������i�{��������B",
@@ -385,7 +385,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-05",
+      "id": "mail-percent_utf8-e3198450",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E3%81%94%E6%B3%A8%E6%96%87%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E5%95%86%E5%93%81%E3%81%AF%E6%9C%AC%E6%97%A5%E7%99%BA%E9%80%81%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82",
@@ -393,7 +393,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-05",
+      "id": "mail-html_entity-e3198450",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#12372;&#27880;&#25991;&#12356;&#12383;&#12384;&#12356;&#12383;&#21830;&#21697;&#12399;&#26412;&#26085;&#30330;&#36865;&#12356;&#12383;&#12375;&#12414;&#12375;&#12383;&#12290;",
@@ -401,7 +401,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-06",
+      "id": "mail-utf8_as_sjis-6e39939d",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "譚･騾ｱ縺ｮ謇薙■蜷医ｏ縺帙�譌･遞九ｒ隱ｿ謨ｴ縺輔○縺ｦ縺上□縺輔＞縲�",
@@ -409,7 +409,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-06",
+      "id": "mail-sjis_as_utf8-6e39939d",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "���T�̑ł����킹�̓����𒲐������Ă��������B",
@@ -417,7 +417,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-06",
+      "id": "mail-utf8_as_euc-6e39939d",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "�ラ宴��≦�����ョ��茯炊眼���������",
@@ -425,7 +425,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-06",
+      "id": "mail-utf8_as_1252-6e39939d",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "æ¥é€±ã®æ‰“ã¡åˆã‚ã›ã®æ—¥ç¨‹ã‚’èª¿æ•´ã•ã›ã¦ãã ã•ã„ã€‚",
@@ -433,7 +433,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-06",
+      "id": "mail-sjis_as_1252-6e39939d",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "—ˆT‚Ì‘Å‚¿‡‚í‚¹‚Ì“ú’ö‚ð’²®‚³‚¹‚Ä‚­‚¾‚³‚¢B",
@@ -441,7 +441,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-06",
+      "id": "mail-euc_as_1252-6e39939d",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "Íè½µ¤ÎÂÇ¤Á¹ç¤ï¤»¤ÎÆüÄø¤òÄ´À°¤µ¤»¤Æ¤¯¤À¤µ¤¤¡£",
@@ -449,7 +449,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-06",
+      "id": "mail-sjis_as_euc-6e39939d",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "�T������������������B",
@@ -457,7 +457,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-06",
+      "id": "mail-percent_utf8-6e39939d",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E6%9D%A5%E9%80%B1%E3%81%AE%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E6%97%A5%E7%A8%8B%E3%82%92%E8%AA%BF%E6%95%B4%E3%81%95%E3%81%9B%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
@@ -465,7 +465,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-06",
+      "id": "mail-html_entity-6e39939d",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#26469;&#36913;&#12398;&#25171;&#12385;&#21512;&#12431;&#12379;&#12398;&#26085;&#31243;&#12434;&#35519;&#25972;&#12373;&#12379;&#12390;&#12367;&#12384;&#12373;&#12356;&#12290;",
@@ -473,7 +473,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-07",
+      "id": "mail-utf8_as_sjis-090063e6",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "繝代せ繝ｯ繝ｼ繝峨�蜀崎ｨｭ螳壹′螳御ｺ�＠縺ｾ縺励◆縲�",
@@ -481,7 +481,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-07",
+      "id": "mail-sjis_as_utf8-090063e6",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�p�X���[�h�̍Đݒ肪�������܂����B",
@@ -489,7 +489,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-07",
+      "id": "mail-utf8_as_euc-090063e6",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "��鴻�若��荐㊤��絎篋��障��",
@@ -497,7 +497,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-07",
+      "id": "mail-utf8_as_1252-090063e6",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "ãƒ‘ã‚¹ãƒ¯ãƒ¼ãƒ‰ã®å†è¨­å®šãŒå®Œäº†ã—ã¾ã—ãŸã€‚",
@@ -505,7 +505,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-07",
+      "id": "mail-sjis_as_1252-090063e6",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "ƒpƒXƒ[ƒh‚ÌÄÝ’è‚ªŠ®—¹‚µ‚Ü‚µ‚½B",
@@ -513,7 +513,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-07",
+      "id": "mail-euc_as_1252-090063e6",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "¥Ñ¥¹¥ï¡¼¥É¤ÎºÆÀßÄê¤¬´°Î»¤·¤Þ¤·¤¿¡£",
@@ -521,7 +521,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-07",
+      "id": "mail-sjis_as_euc-090063e6",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "pX�[h�����������B",
@@ -529,7 +529,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-07",
+      "id": "mail-percent_utf8-090063e6",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AE%E5%86%8D%E8%A8%AD%E5%AE%9A%E3%81%8C%E5%AE%8C%E4%BA%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82",
@@ -537,7 +537,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-07",
+      "id": "mail-html_entity-090063e6",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#12497;&#12473;&#12527;&#12540;&#12489;&#12398;&#20877;&#35373;&#23450;&#12364;&#23436;&#20102;&#12375;&#12414;&#12375;&#12383;&#12290;",
@@ -545,7 +545,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-08",
+      "id": "mail-utf8_as_sjis-d6726355",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "蜈域律縺ｯ縺頑凾髢薙ｒ縺�◆縺�縺阪≠繧翫′縺ｨ縺�＃縺悶＞縺ｾ縺励◆縲�",
@@ -553,7 +553,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-08",
+      "id": "mail-sjis_as_utf8-d6726355",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "����͂����Ԃ������������肪�Ƃ��������܂����B",
@@ -561,7 +561,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-08",
+      "id": "mail-utf8_as_euc-d6726355",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "��ャ������������������障��",
@@ -569,7 +569,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-08",
+      "id": "mail-utf8_as_1252-d6726355",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "å…ˆæ—¥ã¯ãŠæ™‚é–“ã‚’ã„ãŸã ãã‚ã‚ŠãŒã¨ã†ã”ã–ã„ã¾ã—ãŸã€‚",
@@ -577,7 +577,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-08",
+      "id": "mail-sjis_as_1252-d6726355",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "æ“ú‚Í‚¨ŽžŠÔ‚ð‚¢‚½‚¾‚«‚ ‚è‚ª‚Æ‚¤‚²‚´‚¢‚Ü‚µ‚½B",
@@ -585,7 +585,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-08",
+      "id": "mail-euc_as_1252-d6726355",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "ÀèÆü¤Ï¤ª»þ´Ö¤ò¤¤¤¿¤À¤­¤¢¤ê¤¬¤È¤¦¤´¤¶¤¤¤Þ¤·¤¿¡£",
@@ -593,7 +593,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-08",
+      "id": "mail-sjis_as_euc-d6726355",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "����������������������B",
@@ -601,7 +601,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-08",
+      "id": "mail-percent_utf8-d6726355",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E5%85%88%E6%97%A5%E3%81%AF%E3%81%8A%E6%99%82%E9%96%93%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82",
@@ -609,7 +609,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-08",
+      "id": "mail-html_entity-d6726355",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#20808;&#26085;&#12399;&#12362;&#26178;&#38291;&#12434;&#12356;&#12383;&#12384;&#12365;&#12354;&#12426;&#12364;&#12392;&#12358;&#12372;&#12374;&#12356;&#12414;&#12375;&#12383;&#12290;",
@@ -617,7 +617,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-09",
+      "id": "mail-utf8_as_sjis-9f27b1ac",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "諱舌ｌ蜈･繧翫∪縺吶′縲√＃霑比ｿ｡繧偵♀蠕�■縺励※縺翫ｊ縺ｾ縺吶��",
@@ -625,7 +625,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-09",
+      "id": "mail-sjis_as_utf8-9f27b1ac",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�������܂����A���ԐM�����҂����Ă���܂��B",
@@ -633,7 +633,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-09",
+      "id": "mail-utf8_as_euc-9f27b1ac",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "���ャ�障���菴篆＜�緇�＜����障�",
@@ -641,7 +641,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-09",
+      "id": "mail-utf8_as_1252-9f27b1ac",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "æã‚Œå…¥ã‚Šã¾ã™ãŒã€ã”è¿”ä¿¡ã‚’ãŠå¾…ã¡ã—ã¦ãŠã‚Šã¾ã™ã€‚",
@@ -649,7 +649,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-09",
+      "id": "mail-sjis_as_1252-9f27b1ac",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "‹°‚ê“ü‚è‚Ü‚·‚ªA‚²•ÔM‚ð‚¨‘Ò‚¿‚µ‚Ä‚¨‚è‚Ü‚·B",
@@ -657,7 +657,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-09",
+      "id": "mail-euc_as_1252-9f27b1ac",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "¶²¤ìÆþ¤ê¤Þ¤¹¤¬¡¢¤´ÊÖ¿®¤ò¤ªÂÔ¤Á¤·¤Æ¤ª¤ê¤Þ¤¹¡£",
@@ -665,7 +665,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-09",
+      "id": "mail-sjis_as_euc-9f27b1ac",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "�������A��M����������B",
@@ -673,7 +673,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-09",
+      "id": "mail-percent_utf8-9f27b1ac",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E6%81%90%E3%82%8C%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C%E3%80%81%E3%81%94%E8%BF%94%E4%BF%A1%E3%82%92%E3%81%8A%E5%BE%85%E3%81%A1%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82",
@@ -681,7 +681,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-09",
+      "id": "mail-html_entity-9f27b1ac",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#24656;&#12428;&#20837;&#12426;&#12414;&#12377;&#12364;&#12289;&#12372;&#36820;&#20449;&#12434;&#12362;&#24453;&#12385;&#12375;&#12390;&#12362;&#12426;&#12414;&#12377;&#12290;",
@@ -689,7 +689,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-10",
+      "id": "mail-utf8_as_sjis-106f2ecc",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "莨壼藤逋ｻ骭ｲ縺ゅｊ縺後→縺�＃縺悶＞縺ｾ縺吶�ゆｻ･荳九�URL縺九ｉ隱崎ｨｼ縺励※縺上□縺輔＞縲�",
@@ -697,7 +697,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-10",
+      "id": "mail-sjis_as_utf8-106f2ecc",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "����o�^���肪�Ƃ��������܂��B�ȉ���URL����F�؂��Ă��������B",
@@ -705,7 +705,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-10",
+      "id": "mail-utf8_as_euc-106f2ecc",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "篌�∞脂蚊��������障�篁ヤ���URL��茯荐若��������",
@@ -713,7 +713,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-10",
+      "id": "mail-utf8_as_1252-106f2ecc",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "ä¼šå“¡ç™»éŒ²ã‚ã‚ŠãŒã¨ã†ã”ã–ã„ã¾ã™ã€‚ä»¥ä¸‹ã®URLã‹ã‚‰èªè¨¼ã—ã¦ãã ã•ã„ã€‚",
@@ -721,7 +721,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-10",
+      "id": "mail-sjis_as_1252-106f2ecc",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "‰ïˆõ“o˜^‚ ‚è‚ª‚Æ‚¤‚²‚´‚¢‚Ü‚·BˆÈ‰º‚ÌURL‚©‚ç”FØ‚µ‚Ä‚­‚¾‚³‚¢B",
@@ -729,7 +729,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-10",
+      "id": "mail-euc_as_1252-106f2ecc",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "²ñ°÷ÅÐÏ¿¤¢¤ê¤¬¤È¤¦¤´¤¶¤¤¤Þ¤¹¡£°Ê²¼¤ÎURL¤«¤éÇ§¾Ú¤·¤Æ¤¯¤À¤µ¤¤¡£",
@@ -737,7 +737,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-10",
+      "id": "mail-sjis_as_euc-106f2ecc",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "��o^����������B���URL��F��������B",
@@ -745,7 +745,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-10",
+      "id": "mail-percent_utf8-106f2ecc",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E4%BC%9A%E5%93%A1%E7%99%BB%E9%8C%B2%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E4%BB%A5%E4%B8%8B%E3%81%AEURL%E3%81%8B%E3%82%89%E8%AA%8D%E8%A8%BC%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
@@ -753,7 +753,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-10",
+      "id": "mail-html_entity-106f2ecc",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#20250;&#21729;&#30331;&#37682;&#12354;&#12426;&#12364;&#12392;&#12358;&#12372;&#12374;&#12356;&#12414;&#12377;&#12290;&#20197;&#19979;&#12398;URL&#12363;&#12425;&#35469;&#35388;&#12375;&#12390;&#12367;&#12384;&#12373;&#12356;&#12290;",
@@ -761,7 +761,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-11",
+      "id": "mail-utf8_as_sjis-9d45ae29",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "縺願ｦ狗ｩ阪ｊ縺ｮ莉ｶ縲∫､ｾ蜀�〒讀懆ｨ弱＞縺溘＠縺ｾ縺吶��",
@@ -769,7 +769,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-11",
+      "id": "mail-sjis_as_utf8-9d45ae29",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�����ς�̌��A�Г��Ō����������܂��B",
@@ -777,7 +777,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-11",
+      "id": "mail-utf8_as_euc-9d45ae29",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "�荀腥���散�腓上�ф�荐����障�",
@@ -785,7 +785,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-11",
+      "id": "mail-utf8_as_1252-9d45ae29",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "ãŠè¦‹ç©ã‚Šã®ä»¶ã€ç¤¾å†…ã§æ¤œè¨Žã„ãŸã—ã¾ã™ã€‚",
@@ -793,7 +793,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-11",
+      "id": "mail-sjis_as_1252-9d45ae29",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "‚¨Œ©Ï‚è‚ÌŒAŽÐ“à‚ÅŒŸ“¢‚¢‚½‚µ‚Ü‚·B",
@@ -801,7 +801,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-11",
+      "id": "mail-euc_as_1252-9d45ae29",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "¤ª¸«ÀÑ¤ê¤Î·ï¡¢¼ÒÆâ¤Ç¸¡Æ¤¤¤¤¿¤·¤Þ¤¹¡£",
@@ -809,7 +809,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-11",
+      "id": "mail-sjis_as_euc-9d45ae29",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "������Aﾐ��������B",
@@ -817,7 +817,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-11",
+      "id": "mail-percent_utf8-9d45ae29",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E4%BB%B6%E3%80%81%E7%A4%BE%E5%86%85%E3%81%A7%E6%A4%9C%E8%A8%8E%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
@@ -825,7 +825,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-11",
+      "id": "mail-html_entity-9d45ae29",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#12362;&#35211;&#31309;&#12426;&#12398;&#20214;&#12289;&#31038;&#20869;&#12391;&#26908;&#35342;&#12356;&#12383;&#12375;&#12414;&#12377;&#12290;",
@@ -833,7 +833,7 @@
       "lossy": false
     },
     {
-      "id": "mail-utf8_as_sjis-12",
+      "id": "mail-utf8_as_sjis-96d5169b",
       "category": "mail",
       "mistake": "utf8_as_sjis",
       "input": "譛ｬ繝｡繝ｼ繝ｫ縺ｯ騾∽ｿ｡蟆ら畑縺ｮ縺溘ａ縲√＃霑比ｿ｡縺�◆縺�縺代∪縺帙ｓ縲�",
@@ -841,7 +841,7 @@
       "lossy": true
     },
     {
-      "id": "mail-sjis_as_utf8-12",
+      "id": "mail-sjis_as_utf8-96d5169b",
       "category": "mail",
       "mistake": "sjis_as_utf8",
       "input": "�{���[���͑��M��p�̂��߁A���ԐM���������܂���B",
@@ -849,7 +849,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_euc-12",
+      "id": "mail-utf8_as_euc-96d5169b",
       "category": "mail",
       "mistake": "utf8_as_euc",
       "input": "��＜若��篆≦�������菴篆＜�����障��",
@@ -857,7 +857,7 @@
       "lossy": true
     },
     {
-      "id": "mail-utf8_as_1252-12",
+      "id": "mail-utf8_as_1252-96d5169b",
       "category": "mail",
       "mistake": "utf8_as_1252",
       "input": "æœ¬ãƒ¡ãƒ¼ãƒ«ã¯é€ä¿¡å°‚ç”¨ã®ãŸã‚ã€ã”è¿”ä¿¡ã„ãŸã ã‘ã¾ã›ã‚“ã€‚",
@@ -865,7 +865,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_1252-12",
+      "id": "mail-sjis_as_1252-96d5169b",
       "category": "mail",
       "mistake": "sjis_as_1252",
       "input": "–{ƒ[ƒ‹‚Í‘—Mê—p‚Ì‚½‚ßA‚²•ÔM‚¢‚½‚¾‚¯‚Ü‚¹‚ñB",
@@ -873,7 +873,7 @@
       "lossy": false
     },
     {
-      "id": "mail-euc_as_1252-12",
+      "id": "mail-euc_as_1252-96d5169b",
       "category": "mail",
       "mistake": "euc_as_1252",
       "input": "ËÜ¥á¡¼¥ë¤ÏÁ÷¿®ÀìÍÑ¤Î¤¿¤á¡¢¤´ÊÖ¿®¤¤¤¿¤À¤±¤Þ¤»¤ó¡£",
@@ -881,7 +881,7 @@
       "lossy": false
     },
     {
-      "id": "mail-sjis_as_euc-12",
+      "id": "mail-sjis_as_euc-96d5169b",
       "category": "mail",
       "mistake": "sjis_as_euc",
       "input": "{[�M�p���A��M�������B",
@@ -889,7 +889,7 @@
       "lossy": true
     },
     {
-      "id": "mail-percent_utf8-12",
+      "id": "mail-percent_utf8-96d5169b",
       "category": "mail",
       "mistake": "percent_utf8",
       "input": "%E6%9C%AC%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AF%E9%80%81%E4%BF%A1%E5%B0%82%E7%94%A8%E3%81%AE%E3%81%9F%E3%82%81%E3%80%81%E3%81%94%E8%BF%94%E4%BF%A1%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%BE%E3%81%9B%E3%82%93%E3%80%82",
@@ -897,7 +897,7 @@
       "lossy": false
     },
     {
-      "id": "mail-html_entity-12",
+      "id": "mail-html_entity-96d5169b",
       "category": "mail",
       "mistake": "html_entity",
       "input": "&#26412;&#12513;&#12540;&#12523;&#12399;&#36865;&#20449;&#23554;&#29992;&#12398;&#12383;&#12417;&#12289;&#12372;&#36820;&#20449;&#12356;&#12383;&#12384;&#12369;&#12414;&#12379;&#12435;&#12290;",
@@ -905,7 +905,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-01",
+      "id": "csv-utf8_as_sjis-3d0cde16",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "豌丞錐,菴乗園,髮ｻ隧ｱ逡ｪ蜿ｷ",
@@ -913,7 +913,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_utf8-01",
+      "id": "csv-sjis_as_utf8-3d0cde16",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "����,�Z��,�d�b�ԍ�",
@@ -921,7 +921,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-01",
+      "id": "csv-utf8_as_euc-3d0cde16",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "羂��,篏��,�肢����",
@@ -929,7 +929,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-01",
+      "id": "csv-utf8_as_1252-3d0cde16",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "æ°å,ä½æ‰€,é›»è©±ç•ªå·",
@@ -937,7 +937,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-01",
+      "id": "csv-sjis_as_1252-3d0cde16",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "Ž–¼,ZŠ,“d˜b”Ô†",
@@ -945,7 +945,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-01",
+      "id": "csv-euc_as_1252-3d0cde16",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "»áÌ¾,½»½ê,ÅÅÏÃÈÖ¹æ",
@@ -953,7 +953,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-01",
+      "id": "csv-sjis_as_euc-3d0cde16",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "��,�Z�,db�",
@@ -961,7 +961,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-01",
+      "id": "csv-percent_utf8-3d0cde16",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E6%B0%8F%E5%90%8D,%E4%BD%8F%E6%89%80,%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7",
@@ -969,7 +969,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-01",
+      "id": "csv-html_entity-3d0cde16",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#27663;&#21517;,&#20303;&#25152;,&#38651;&#35441;&#30058;&#21495;",
@@ -977,7 +977,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-02",
+      "id": "csv-utf8_as_sjis-53aae84a",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "螻ｱ逕ｰ螟ｪ驛�,譚ｱ莠ｬ驛ｽ蜊�ｻ｣逕ｰ蛹ｺ荳ｸ縺ｮ蜀�1-1,03-0000-0000",
@@ -985,7 +985,7 @@
       "lossy": true
     },
     {
-      "id": "csv-sjis_as_utf8-02",
+      "id": "csv-sjis_as_utf8-53aae84a",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "�R�c���Y,�����s���c��ۂ̓�1-1,03-0000-0000",
@@ -993,7 +993,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-02",
+      "id": "csv-utf8_as_euc-53aae84a",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "絮援医お��,�延根�遵篁ｇ医坂幻��1-1,03-0000-0000",
@@ -1001,7 +1001,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-02",
+      "id": "csv-utf8_as_1252-53aae84a",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "å±±ç”°å¤ªéƒŽ,æ±äº¬éƒ½åƒä»£ç”°åŒºä¸¸ã®å†…1-1,03-0000-0000",
@@ -1009,7 +1009,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-02",
+      "id": "csv-sjis_as_1252-53aae84a",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "ŽR“c‘¾˜Y,“Œ‹ž“sç‘ã“c‹æŠÛ‚Ì“à1-1,03-0000-0000",
@@ -1017,7 +1017,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-02",
+      "id": "csv-euc_as_1252-53aae84a",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "»³ÅÄÂÀÏº,ÅìµþÅÔÀéÂåÅÄ¶è´Ý¤ÎÆâ1-1,03-0000-0000",
@@ -1025,7 +1025,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-02",
+      "id": "csv-sjis_as_euc-53aae84a",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "�Rc�Y,s��c����1-1,03-0000-0000",
@@ -1033,7 +1033,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-02",
+      "id": "csv-percent_utf8-53aae84a",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E5%B1%B1%E7%94%B0%E5%A4%AA%E9%83%8E,%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%851-1,03-0000-0000",
@@ -1041,7 +1041,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-02",
+      "id": "csv-html_entity-53aae84a",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#23665;&#30000;&#22826;&#37070;,&#26481;&#20140;&#37117;&#21315;&#20195;&#30000;&#21306;&#20024;&#12398;&#20869;1-1,03-0000-0000",
@@ -1049,7 +1049,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-03",
+      "id": "csv-utf8_as_sjis-1f126da3",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "蝠�刀蜷�,謨ｰ驥�,蜊倅ｾ｡,蜷郁ｨ�",
@@ -1057,7 +1057,7 @@
       "lossy": true
     },
     {
-      "id": "csv-sjis_as_utf8-03",
+      "id": "csv-sjis_as_utf8-1f126da3",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "���i��,����,�P��,���v",
@@ -1065,7 +1065,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-03",
+      "id": "csv-utf8_as_euc-1f126da3",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "���,�育�,�箴�,�荐",
@@ -1073,7 +1073,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-03",
+      "id": "csv-utf8_as_1252-1f126da3",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "å•†å“å,æ•°é‡,å˜ä¾¡,åˆè¨ˆ",
@@ -1081,7 +1081,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-03",
+      "id": "csv-sjis_as_1252-1f126da3",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "¤•i–¼,”—Ê,’P‰¿,‡Œv",
@@ -1089,7 +1089,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-03",
+      "id": "csv-euc_as_1252-1f126da3",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "¾¦ÉÊÌ¾,¿ôÎÌ,Ã±²Á,¹ç·×",
@@ -1097,7 +1097,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-03",
+      "id": "csv-sjis_as_euc-1f126da3",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "��i�,�,P�,v",
@@ -1105,7 +1105,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-03",
+      "id": "csv-percent_utf8-1f126da3",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E5%95%86%E5%93%81%E5%90%8D,%E6%95%B0%E9%87%8F,%E5%8D%98%E4%BE%A1,%E5%90%88%E8%A8%88",
@@ -1113,7 +1113,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-03",
+      "id": "csv-html_entity-1f126da3",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#21830;&#21697;&#21517;,&#25968;&#37327;,&#21336;&#20385;,&#21512;&#35336;",
@@ -1121,7 +1121,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-04",
+      "id": "csv-utf8_as_sjis-3a9d50f2",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "繧翫ｓ縺�,3,120,360",
@@ -1129,7 +1129,7 @@
       "lossy": true
     },
     {
-      "id": "csv-sjis_as_utf8-04",
+      "id": "csv-sjis_as_utf8-3a9d50f2",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "���,3,120,360",
@@ -1137,7 +1137,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-04",
+      "id": "csv-utf8_as_euc-3a9d50f2",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "���,3,120,360",
@@ -1145,7 +1145,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-04",
+      "id": "csv-utf8_as_1252-3a9d50f2",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "ã‚Šã‚“ã”,3,120,360",
@@ -1153,7 +1153,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-04",
+      "id": "csv-sjis_as_1252-3a9d50f2",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "‚è‚ñ‚²,3,120,360",
@@ -1161,7 +1161,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-04",
+      "id": "csv-euc_as_1252-3a9d50f2",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "¤ê¤ó¤´,3,120,360",
@@ -1169,7 +1169,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-04",
+      "id": "csv-sjis_as_euc-3a9d50f2",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "���,3,120,360",
@@ -1177,7 +1177,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-04",
+      "id": "csv-percent_utf8-3a9d50f2",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E3%82%8A%E3%82%93%E3%81%94,3,120,360",
@@ -1185,7 +1185,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-04",
+      "id": "csv-html_entity-3a9d50f2",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#12426;&#12435;&#12372;,3,120,360",
@@ -1193,7 +1193,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-05",
+      "id": "csv-utf8_as_sjis-4939996d",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "譌･莉�,鞫倩ｦ�,蜈･驥�,蜃ｺ驥�,谿矩ｫ�",
@@ -1201,7 +1201,7 @@
       "lossy": true
     },
     {
-      "id": "csv-sjis_as_utf8-05",
+      "id": "csv-sjis_as_utf8-4939996d",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "���t,�E�v,����,�o��,�c��",
@@ -1209,7 +1209,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-05",
+      "id": "csv-utf8_as_euc-4939996d",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "�ヤ�,�荀,�ラ,�咲,罧蕭",
@@ -1217,7 +1217,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-05",
+      "id": "csv-utf8_as_1252-4939996d",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "æ—¥ä»˜,æ‘˜è¦,å…¥é‡‘,å‡ºé‡‘,æ®‹é«˜",
@@ -1225,7 +1225,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-05",
+      "id": "csv-sjis_as_1252-4939996d",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "“ú•t,“E—v,“ü‹à,o‹à,Žc‚",
@@ -1233,7 +1233,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-05",
+      "id": "csv-euc_as_1252-4939996d",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "ÆüÉÕ,Å¦Í×,Æþ¶â,½Ð¶â,»Ä¹â",
@@ -1241,7 +1241,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-05",
+      "id": "csv-sjis_as_euc-4939996d",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "�t,Ev,��,�o�,�c",
@@ -1249,7 +1249,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-05",
+      "id": "csv-percent_utf8-4939996d",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E6%97%A5%E4%BB%98,%E6%91%98%E8%A6%81,%E5%85%A5%E9%87%91,%E5%87%BA%E9%87%91,%E6%AE%8B%E9%AB%98",
@@ -1257,7 +1257,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-05",
+      "id": "csv-html_entity-4939996d",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#26085;&#20184;,&#25688;&#35201;,&#20837;&#37329;,&#20986;&#37329;,&#27531;&#39640;",
@@ -1265,7 +1265,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-06",
+      "id": "csv-utf8_as_sjis-ed2b7872",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "遉ｾ蜩｡逡ｪ蜿ｷ,驛ｨ鄂ｲ,蠖ｹ閨ｷ",
@@ -1273,7 +1273,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_utf8-06",
+      "id": "csv-sjis_as_utf8-ed2b7872",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "�Ј��ԍ�,����,��E",
@@ -1281,7 +1281,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-06",
+      "id": "csv-utf8_as_euc-ed2b7872",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "腓上∞���,��讐,綵壕�",
@@ -1289,7 +1289,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-06",
+      "id": "csv-utf8_as_1252-ed2b7872",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "ç¤¾å“¡ç•ªå·,éƒ¨ç½²,å½¹è·",
@@ -1297,7 +1297,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-06",
+      "id": "csv-sjis_as_1252-ed2b7872",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "ŽÐˆõ”Ô†,•”,–ðE",
@@ -1305,7 +1305,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-06",
+      "id": "csv-euc_as_1252-ed2b7872",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "¼Ò°÷ÈÖ¹æ,Éô½ð,Ìò¿¦",
@@ -1313,7 +1313,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-06",
+      "id": "csv-sjis_as_euc-ed2b7872",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "ﾐ��,�,�E",
@@ -1321,7 +1321,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-06",
+      "id": "csv-percent_utf8-ed2b7872",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E7%A4%BE%E5%93%A1%E7%95%AA%E5%8F%B7,%E9%83%A8%E7%BD%B2,%E5%BD%B9%E8%81%B7",
@@ -1329,7 +1329,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-06",
+      "id": "csv-html_entity-ed2b7872",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#31038;&#21729;&#30058;&#21495;,&#37096;&#32626;,&#24441;&#32887;",
@@ -1337,7 +1337,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-07",
+      "id": "csv-utf8_as_sjis-0cee6c7c",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "驤ｴ譛ｨ闃ｱ蟄�,蝟ｶ讌ｭ驛ｨ,隱ｲ髟ｷ",
@@ -1345,7 +1345,7 @@
       "lossy": true
     },
     {
-      "id": "csv-sjis_as_utf8-07",
+      "id": "csv-sjis_as_utf8-0cee6c7c",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "��؉Ԏq,�c�ƕ�,�ے�",
@@ -1353,7 +1353,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-07",
+      "id": "csv-utf8_as_euc-0cee6c7c",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "�贋�怨�,�倶キ��,茯臥�",
@@ -1361,7 +1361,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-07",
+      "id": "csv-utf8_as_1252-0cee6c7c",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "éˆ´æœ¨èŠ±å­,å–¶æ¥­éƒ¨,èª²é•·",
@@ -1369,7 +1369,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-07",
+      "id": "csv-sjis_as_1252-0cee6c7c",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "—é–Ø‰ÔŽq,‰c‹Æ•”,‰Û’·",
@@ -1377,7 +1377,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-07",
+      "id": "csv-euc_as_1252-0cee6c7c",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "ÎëÌÚ²Ö»Ò,±Ä¶ÈÉô,²ÝÄ¹",
@@ -1385,7 +1385,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-07",
+      "id": "csv-sjis_as_euc-0cee6c7c",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "����q,c�,��",
@@ -1393,7 +1393,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-07",
+      "id": "csv-percent_utf8-0cee6c7c",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E9%88%B4%E6%9C%A8%E8%8A%B1%E5%AD%90,%E5%96%B6%E6%A5%AD%E9%83%A8,%E8%AA%B2%E9%95%B7",
@@ -1401,7 +1401,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-07",
+      "id": "csv-html_entity-0cee6c7c",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#37428;&#26408;&#33457;&#23376;,&#21942;&#26989;&#37096;,&#35506;&#38263;",
@@ -1409,7 +1409,7 @@
       "lossy": false
     },
     {
-      "id": "csv-utf8_as_sjis-08",
+      "id": "csv-utf8_as_sjis-340e3ca8",
       "category": "csv",
       "mistake": "utf8_as_sjis",
       "input": "鬘ｧ螳｢ID,莨夂､ｾ蜷�,諡�ｽ楢��",
@@ -1417,7 +1417,7 @@
       "lossy": true
     },
     {
-      "id": "csv-sjis_as_utf8-08",
+      "id": "csv-sjis_as_utf8-340e3ca8",
       "category": "csv",
       "mistake": "sjis_as_utf8",
       "input": "�ڋqID,��Ж�,�S����",
@@ -1425,7 +1425,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_euc-08",
+      "id": "csv-utf8_as_euc-340e3ca8",
       "category": "csv",
       "mistake": "utf8_as_euc",
       "input": "蕁у�ID,篌腓上,�綵�",
@@ -1433,7 +1433,7 @@
       "lossy": true
     },
     {
-      "id": "csv-utf8_as_1252-08",
+      "id": "csv-utf8_as_1252-340e3ca8",
       "category": "csv",
       "mistake": "utf8_as_1252",
       "input": "é¡§å®¢ID,ä¼šç¤¾å,æ‹…å½“è€…",
@@ -1441,7 +1441,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_1252-08",
+      "id": "csv-sjis_as_1252-340e3ca8",
       "category": "csv",
       "mistake": "sjis_as_1252",
       "input": "ŒÚ‹qID,‰ïŽÐ–¼,’S“–ŽÒ",
@@ -1449,7 +1449,7 @@
       "lossy": false
     },
     {
-      "id": "csv-euc_as_1252-08",
+      "id": "csv-euc_as_1252-340e3ca8",
       "category": "csv",
       "mistake": "euc_as_1252",
       "input": "¸ÜµÒID,²ñ¼ÒÌ¾,Ã´Åö¼Ô",
@@ -1457,7 +1457,7 @@
       "lossy": false
     },
     {
-      "id": "csv-sjis_as_euc-08",
+      "id": "csv-sjis_as_euc-340e3ca8",
       "category": "csv",
       "mistake": "sjis_as_euc",
       "input": "�qID,�ﾐ�,Sﾒ",
@@ -1465,7 +1465,7 @@
       "lossy": true
     },
     {
-      "id": "csv-percent_utf8-08",
+      "id": "csv-percent_utf8-340e3ca8",
       "category": "csv",
       "mistake": "percent_utf8",
       "input": "%E9%A1%A7%E5%AE%A2ID,%E4%BC%9A%E7%A4%BE%E5%90%8D,%E6%8B%85%E5%BD%93%E8%80%85",
@@ -1473,7 +1473,7 @@
       "lossy": false
     },
     {
-      "id": "csv-html_entity-08",
+      "id": "csv-html_entity-340e3ca8",
       "category": "csv",
       "mistake": "html_entity",
       "input": "&#39015;&#23458;ID,&#20250;&#31038;&#21517;,&#25285;&#24403;&#32773;",
@@ -1481,7 +1481,7 @@
       "lossy": false
     },
     {
-      "id": "address-utf8_as_sjis-01",
+      "id": "address-utf8_as_sjis-eb7bd96a",
       "category": "address",
       "mistake": "utf8_as_sjis",
       "input": "譚ｱ莠ｬ驛ｽ蜊�ｻ｣逕ｰ蛹ｺ荳ｸ縺ｮ蜀�",
@@ -1489,7 +1489,7 @@
       "lossy": true
     },
     {
-      "id": "address-sjis_as_utf8-01",
+      "id": "address-sjis_as_utf8-eb7bd96a",
       "category": "address",
       "mistake": "sjis_as_utf8",
       "input": "�����s���c��ۂ̓�",
@@ -1497,7 +1497,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_euc-01",
+      "id": "address-utf8_as_euc-eb7bd96a",
       "category": "address",
       "mistake": "utf8_as_euc",
       "input": "�延根�遵篁ｇ医坂幻��",
@@ -1505,7 +1505,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_1252-01",
+      "id": "address-utf8_as_1252-eb7bd96a",
       "category": "address",
       "mistake": "utf8_as_1252",
       "input": "æ±äº¬éƒ½åƒä»£ç”°åŒºä¸¸ã®å†…",
@@ -1513,7 +1513,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_1252-01",
+      "id": "address-sjis_as_1252-eb7bd96a",
       "category": "address",
       "mistake": "sjis_as_1252",
       "input": "“Œ‹ž“sç‘ã“c‹æŠÛ‚Ì“à",
@@ -1521,7 +1521,7 @@
       "lossy": false
     },
     {
-      "id": "address-euc_as_1252-01",
+      "id": "address-euc_as_1252-eb7bd96a",
       "category": "address",
       "mistake": "euc_as_1252",
       "input": "ÅìµþÅÔÀéÂåÅÄ¶è´Ý¤ÎÆâ",
@@ -1529,7 +1529,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_euc-01",
+      "id": "address-sjis_as_euc-eb7bd96a",
       "category": "address",
       "mistake": "sjis_as_euc",
       "input": "s��c����",
@@ -1537,7 +1537,7 @@
       "lossy": true
     },
     {
-      "id": "address-percent_utf8-01",
+      "id": "address-percent_utf8-eb7bd96a",
       "category": "address",
       "mistake": "percent_utf8",
       "input": "%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%85",
@@ -1545,7 +1545,7 @@
       "lossy": false
     },
     {
-      "id": "address-html_entity-01",
+      "id": "address-html_entity-eb7bd96a",
       "category": "address",
       "mistake": "html_entity",
       "input": "&#26481;&#20140;&#37117;&#21315;&#20195;&#30000;&#21306;&#20024;&#12398;&#20869;",
@@ -1553,7 +1553,7 @@
       "lossy": false
     },
     {
-      "id": "address-utf8_as_sjis-02",
+      "id": "address-utf8_as_sjis-cd3e4c0e",
       "category": "address",
       "mistake": "utf8_as_sjis",
       "input": "螟ｧ髦ｪ蠎懷､ｧ髦ｪ蟶ょ圏蛹ｺ譴�伐荳我ｸ∫岼",
@@ -1561,7 +1561,7 @@
       "lossy": true
     },
     {
-      "id": "address-sjis_as_utf8-02",
+      "id": "address-sjis_as_utf8-cd3e4c0e",
       "category": "address",
       "mistake": "sjis_as_utf8",
       "input": "���{���s�k��~�c�O����",
@@ -1569,7 +1569,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_euc-02",
+      "id": "address-utf8_as_euc-cd3e4c0e",
       "category": "address",
       "mistake": "utf8_as_euc",
       "input": "紊ч��紊ч����堺��遺�筝��",
@@ -1577,7 +1577,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_1252-02",
+      "id": "address-utf8_as_1252-cd3e4c0e",
       "category": "address",
       "mistake": "utf8_as_1252",
       "input": "å¤§é˜ªåºœå¤§é˜ªå¸‚åŒ—åŒºæ¢…ç”°ä¸‰ä¸ç›®",
@@ -1585,7 +1585,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_1252-02",
+      "id": "address-sjis_as_1252-cd3e4c0e",
       "category": "address",
       "mistake": "sjis_as_1252",
       "input": "‘åã•{‘åãŽs–k‹æ”~“cŽO’š–Ú",
@@ -1593,7 +1593,7 @@
       "lossy": false
     },
     {
-      "id": "address-euc_as_1252-02",
+      "id": "address-euc_as_1252-cd3e4c0e",
       "category": "address",
       "mistake": "euc_as_1252",
       "input": "ÂçºåÉÜÂçºå»ÔËÌ¶èÇßÅÄ»°ÃúÌÜ",
@@ -1601,7 +1601,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_euc-02",
+      "id": "address-sjis_as_euc-cd3e4c0e",
       "category": "address",
       "mistake": "sjis_as_euc",
       "input": "��{���sk�~c�O�",
@@ -1609,7 +1609,7 @@
       "lossy": true
     },
     {
-      "id": "address-percent_utf8-02",
+      "id": "address-percent_utf8-cd3e4c0e",
       "category": "address",
       "mistake": "percent_utf8",
       "input": "%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B0%E4%B8%89%E4%B8%81%E7%9B%AE",
@@ -1617,7 +1617,7 @@
       "lossy": false
     },
     {
-      "id": "address-html_entity-02",
+      "id": "address-html_entity-cd3e4c0e",
       "category": "address",
       "mistake": "html_entity",
       "input": "&#22823;&#38442;&#24220;&#22823;&#38442;&#24066;&#21271;&#21306;&#26757;&#30000;&#19977;&#19969;&#30446;",
@@ -1625,7 +1625,7 @@
       "lossy": false
     },
     {
-      "id": "address-utf8_as_sjis-03",
+      "id": "address-utf8_as_sjis-bf51b01b",
       "category": "address",
       "mistake": "utf8_as_sjis",
       "input": "蛹玲ｵｷ驕捺惆蟷悟ｸゆｸｭ螟ｮ蛹ｺ蛹嶺ｸ�譚｡隘ｿ",
@@ -1633,7 +1633,7 @@
       "lossy": true
     },
     {
-      "id": "address-sjis_as_utf8-03",
+      "id": "address-sjis_as_utf8-bf51b01b",
       "category": "address",
       "mistake": "sjis_as_utf8",
       "input": "�k�C���D�y�s������k���",
@@ -1641,7 +1641,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_euc-03",
+      "id": "address-utf8_as_euc-bf51b01b",
       "category": "address",
       "mistake": "utf8_as_euc",
       "input": "�羌潔�㊤�絽筝㊤ぎ�阪筝�∴タ",
@@ -1649,7 +1649,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_1252-03",
+      "id": "address-utf8_as_1252-bf51b01b",
       "category": "address",
       "mistake": "utf8_as_1252",
       "input": "åŒ—æµ·é“æœ­å¹Œå¸‚ä¸­å¤®åŒºåŒ—ä¸€æ¡è¥¿",
@@ -1657,7 +1657,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_1252-03",
+      "id": "address-sjis_as_1252-bf51b01b",
       "category": "address",
       "mistake": "sjis_as_1252",
       "input": "–kŠC“¹ŽD–yŽs’†‰›‹æ–kˆêð¼",
@@ -1665,7 +1665,7 @@
       "lossy": false
     },
     {
-      "id": "address-euc_as_1252-03",
+      "id": "address-euc_as_1252-bf51b01b",
       "category": "address",
       "mistake": "euc_as_1252",
       "input": "ËÌ³¤Æ»»¥ËÚ»ÔÃæ±û¶èËÌ°ì¾òÀ¾",
@@ -1673,7 +1673,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_euc-03",
+      "id": "address-sjis_as_euc-bf51b01b",
       "category": "address",
       "mistake": "sjis_as_euc",
       "input": "kC��Dy�s�k����",
@@ -1681,7 +1681,7 @@
       "lossy": true
     },
     {
-      "id": "address-percent_utf8-03",
+      "id": "address-percent_utf8-bf51b01b",
       "category": "address",
       "mistake": "percent_utf8",
       "input": "%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%97%E4%B8%80%E6%9D%A1%E8%A5%BF",
@@ -1689,7 +1689,7 @@
       "lossy": false
     },
     {
-      "id": "address-html_entity-03",
+      "id": "address-html_entity-bf51b01b",
       "category": "address",
       "mistake": "html_entity",
       "input": "&#21271;&#28023;&#36947;&#26413;&#24140;&#24066;&#20013;&#22830;&#21306;&#21271;&#19968;&#26465;&#35199;",
@@ -1697,7 +1697,7 @@
       "lossy": false
     },
     {
-      "id": "address-utf8_as_sjis-04",
+      "id": "address-utf8_as_sjis-0bd4f115",
       "category": "address",
       "mistake": "utf8_as_sjis",
       "input": "縲�100-0005 譚ｱ莠ｬ驛ｽ蜊�ｻ｣逕ｰ蛹ｺ荳ｸ縺ｮ蜀�ｺ御ｸ∫岼",
@@ -1705,7 +1705,7 @@
       "lossy": true
     },
     {
-      "id": "address-sjis_as_utf8-04",
+      "id": "address-sjis_as_utf8-0bd4f115",
       "category": "address",
       "mistake": "sjis_as_utf8",
       "input": "��100-0005 �����s���c��ۂ̓��񒚖�",
@@ -1713,7 +1713,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_euc-04",
+      "id": "address-utf8_as_euc-0bd4f115",
       "category": "address",
       "mistake": "utf8_as_euc",
       "input": "�100-0005 �延根�遵篁ｇ医坂幻��篋筝��",
@@ -1721,7 +1721,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_1252-04",
+      "id": "address-utf8_as_1252-0bd4f115",
       "category": "address",
       "mistake": "utf8_as_1252",
       "input": "ã€’100-0005 æ±äº¬éƒ½åƒä»£ç”°åŒºä¸¸ã®å†…äºŒä¸ç›®",
@@ -1729,7 +1729,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_1252-04",
+      "id": "address-sjis_as_1252-0bd4f115",
       "category": "address",
       "mistake": "sjis_as_1252",
       "input": "§100-0005 “Œ‹ž“sç‘ã“c‹æŠÛ‚Ì“à“ñ’š–Ú",
@@ -1737,7 +1737,7 @@
       "lossy": false
     },
     {
-      "id": "address-euc_as_1252-04",
+      "id": "address-euc_as_1252-0bd4f115",
       "category": "address",
       "mistake": "euc_as_1252",
       "input": "¢©100-0005 ÅìµþÅÔÀéÂåÅÄ¶è´Ý¤ÎÆâÆóÃúÌÜ",
@@ -1745,7 +1745,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_euc-04",
+      "id": "address-sjis_as_euc-0bd4f115",
       "category": "address",
       "mistake": "sjis_as_euc",
       "input": "�100-0005 s��c������",
@@ -1753,7 +1753,7 @@
       "lossy": true
     },
     {
-      "id": "address-percent_utf8-04",
+      "id": "address-percent_utf8-0bd4f115",
       "category": "address",
       "mistake": "percent_utf8",
       "input": "%E3%80%92100-0005 %E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%85%E4%BA%8C%E4%B8%81%E7%9B%AE",
@@ -1761,7 +1761,7 @@
       "lossy": false
     },
     {
-      "id": "address-html_entity-04",
+      "id": "address-html_entity-0bd4f115",
       "category": "address",
       "mistake": "html_entity",
       "input": "&#12306;100-0005 &#26481;&#20140;&#37117;&#21315;&#20195;&#30000;&#21306;&#20024;&#12398;&#20869;&#20108;&#19969;&#30446;",
@@ -1769,7 +1769,7 @@
       "lossy": false
     },
     {
-      "id": "address-utf8_as_sjis-05",
+      "id": "address-utf8_as_sjis-051b348e",
       "category": "address",
       "mistake": "utf8_as_sjis",
       "input": "逾槫･亥ｷ晉恁讓ｪ豬懷ｸり･ｿ蛹ｺ縺ｿ縺ｪ縺ｨ縺ｿ繧峨＞",
@@ -1777,7 +1777,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_utf8-05",
+      "id": "address-sjis_as_utf8-051b348e",
       "category": "address",
       "mistake": "sjis_as_utf8",
       "input": "�_�ސ쌧���l�s����݂ȂƂ݂炢",
@@ -1785,7 +1785,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_euc-05",
+      "id": "address-utf8_as_euc-051b348e",
       "category": "address",
       "mistake": "utf8_as_euc",
       "input": "腑絅綏�罔��絽茱水冴帥��帥�",
@@ -1793,7 +1793,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_1252-05",
+      "id": "address-utf8_as_1252-051b348e",
       "category": "address",
       "mistake": "utf8_as_1252",
       "input": "ç¥žå¥ˆå·çœŒæ¨ªæµœå¸‚è¥¿åŒºã¿ãªã¨ã¿ã‚‰ã„",
@@ -1801,7 +1801,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_1252-05",
+      "id": "address-sjis_as_1252-051b348e",
       "category": "address",
       "mistake": "sjis_as_1252",
       "input": "_“ÞìŒ§‰¡•lŽs¼‹æ‚Ý‚È‚Æ‚Ý‚ç‚¢",
@@ -1809,7 +1809,7 @@
       "lossy": false
     },
     {
-      "id": "address-euc_as_1252-05",
+      "id": "address-euc_as_1252-051b348e",
       "category": "address",
       "mistake": "euc_as_1252",
       "input": "¿ÀÆàÀî¸©²£ÉÍ»ÔÀ¾¶è¤ß¤Ê¤È¤ß¤é¤¤",
@@ -1817,7 +1817,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_euc-05",
+      "id": "address-sjis_as_euc-051b348e",
       "category": "address",
       "mistake": "sjis_as_euc",
       "input": "_����l�s��������",
@@ -1825,7 +1825,7 @@
       "lossy": true
     },
     {
-      "id": "address-percent_utf8-05",
+      "id": "address-percent_utf8-051b348e",
       "category": "address",
       "mistake": "percent_utf8",
       "input": "%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84",
@@ -1833,7 +1833,7 @@
       "lossy": false
     },
     {
-      "id": "address-html_entity-05",
+      "id": "address-html_entity-051b348e",
       "category": "address",
       "mistake": "html_entity",
       "input": "&#31070;&#22856;&#24029;&#30476;&#27178;&#27996;&#24066;&#35199;&#21306;&#12415;&#12394;&#12392;&#12415;&#12425;&#12356;",
@@ -1841,7 +1841,7 @@
       "lossy": false
     },
     {
-      "id": "address-utf8_as_sjis-06",
+      "id": "address-utf8_as_sjis-5349a14e",
       "category": "address",
       "mistake": "utf8_as_sjis",
       "input": "遖丞ｲ｡逵檎ｦ丞ｲ｡蟶ょ忽螟壼玄蜊壼､夐ｧ�燕",
@@ -1849,7 +1849,7 @@
       "lossy": true
     },
     {
-      "id": "address-sjis_as_utf8-06",
+      "id": "address-sjis_as_utf8-5349a14e",
       "category": "address",
       "mistake": "sjis_as_utf8",
       "input": "�����������s�����攎���w�O",
@@ -1857,7 +1857,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_euc-06",
+      "id": "address-utf8_as_euc-5349a14e",
       "category": "address",
       "mistake": "utf8_as_euc",
       "input": "胼鎣∞胼鎣≦��紊�阪紊薈�",
@@ -1865,7 +1865,7 @@
       "lossy": true
     },
     {
-      "id": "address-utf8_as_1252-06",
+      "id": "address-utf8_as_1252-5349a14e",
       "category": "address",
       "mistake": "utf8_as_1252",
       "input": "ç¦å²¡çœŒç¦å²¡å¸‚åšå¤šåŒºåšå¤šé§…å‰",
@@ -1873,7 +1873,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_1252-06",
+      "id": "address-sjis_as_1252-5349a14e",
       "category": "address",
       "mistake": "sjis_as_1252",
       "input": "•Ÿ‰ªŒ§•Ÿ‰ªŽs”Ž‘½‹æ”Ž‘½‰w‘O",
@@ -1881,7 +1881,7 @@
       "lossy": false
     },
     {
-      "id": "address-euc_as_1252-06",
+      "id": "address-euc_as_1252-5349a14e",
       "category": "address",
       "mistake": "euc_as_1252",
       "input": "Ê¡²¬¸©Ê¡²¬»ÔÇîÂ¿¶èÇîÂ¿±ØÁ°",
@@ -1889,7 +1889,7 @@
       "lossy": false
     },
     {
-      "id": "address-sjis_as_euc-06",
+      "id": "address-sjis_as_euc-5349a14e",
       "category": "address",
       "mistake": "sjis_as_euc",
       "input": "����s�����wO",
@@ -1897,7 +1897,7 @@
       "lossy": true
     },
     {
-      "id": "address-percent_utf8-06",
+      "id": "address-percent_utf8-5349a14e",
       "category": "address",
       "mistake": "percent_utf8",
       "input": "%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%89%8D",
@@ -1905,7 +1905,7 @@
       "lossy": false
     },
     {
-      "id": "address-html_entity-06",
+      "id": "address-html_entity-5349a14e",
       "category": "address",
       "mistake": "html_entity",
       "input": "&#31119;&#23713;&#30476;&#31119;&#23713;&#24066;&#21338;&#22810;&#21306;&#21338;&#22810;&#39365;&#21069;",
@@ -1913,7 +1913,7 @@
       "lossy": false
     },
     {
-      "id": "bank-utf8_as_sjis-01",
+      "id": "bank-utf8_as_sjis-dcef0b40",
       "category": "bank",
       "mistake": "utf8_as_sjis",
       "input": "�鯉ｾ假ｽｺ�� �費ｾ擾ｾ��� ���幢ｽｳ",
@@ -1921,7 +1921,7 @@
       "lossy": true
     },
     {
-      "id": "bank-sjis_as_utf8-01",
+      "id": "bank-sjis_as_utf8-dcef0b40",
       "category": "bank",
       "mistake": "sjis_as_utf8",
       "input": "�غ� ���� �۳",
@@ -1929,7 +1929,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_euc-01",
+      "id": "bank-utf8_as_euc-dcef0b40",
       "category": "bank",
       "mistake": "utf8_as_euc",
       "input": "鐓鐓鐔削� 鐓鐓�鐓 鐓鐓鐔�",
@@ -1937,7 +1937,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_1252-01",
+      "id": "bank-utf8_as_1252-dcef0b40",
       "category": "bank",
       "mistake": "utf8_as_1252",
       "input": "ï¾Œï¾˜ï½ºï¾ ï¾”ï¾ï¾€ï¾ž ï¾€ï¾›ï½³",
@@ -1945,7 +1945,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_1252-01",
+      "id": "bank-sjis_as_1252-dcef0b40",
       "category": "bank",
       "mistake": "sjis_as_1252",
       "input": "ÌØºÐ ÔÏÀÞ ÀÛ³",
@@ -1953,7 +1953,7 @@
       "lossy": false
     },
     {
-      "id": "bank-euc_as_1252-01",
+      "id": "bank-euc_as_1252-dcef0b40",
       "category": "bank",
       "mistake": "euc_as_1252",
       "input": "ŽÌŽØŽºŽÐ ŽÔŽÏŽÀŽÞ ŽÀŽÛŽ³",
@@ -1961,7 +1961,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_euc-01",
+      "id": "bank-sjis_as_euc-dcef0b40",
       "category": "bank",
       "mistake": "sjis_as_euc",
       "input": "蒙歳 塹折 拙�",
@@ -1969,7 +1969,7 @@
       "lossy": true
     },
     {
-      "id": "bank-percent_utf8-01",
+      "id": "bank-percent_utf8-dcef0b40",
       "category": "bank",
       "mistake": "percent_utf8",
       "input": "%EF%BE%8C%EF%BE%98%EF%BD%BA%EF%BE%90 %EF%BE%94%EF%BE%8F%EF%BE%80%EF%BE%9E %EF%BE%80%EF%BE%9B%EF%BD%B3",
@@ -1977,7 +1977,7 @@
       "lossy": false
     },
     {
-      "id": "bank-html_entity-01",
+      "id": "bank-html_entity-dcef0b40",
       "category": "bank",
       "mistake": "html_entity",
       "input": "&#65420;&#65432;&#65402;&#65424; &#65428;&#65423;&#65408;&#65438; &#65408;&#65435;&#65395;",
@@ -1985,7 +1985,7 @@
       "lossy": false
     },
     {
-      "id": "bank-utf8_as_sjis-02",
+      "id": "bank-utf8_as_sjis-09852414",
       "category": "bank",
       "mistake": "utf8_as_sjis",
       "input": "�ｶ)�ｻ�晢ｾ鯉ｾ滂ｾ呻ｽｼ�ｮ�ｳ�ｼ��",
@@ -1993,7 +1993,7 @@
       "lossy": true
     },
     {
-      "id": "bank-sjis_as_utf8-02",
+      "id": "bank-sjis_as_utf8-09852414",
       "category": "bank",
       "mistake": "sjis_as_utf8",
       "input": "�)����ټ����",
@@ -2001,7 +2001,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_euc-02",
+      "id": "bank-utf8_as_euc-09852414",
       "category": "bank",
       "mistake": "utf8_as_euc",
       "input": "鐔�)鐔誌�鐓鐓鐓鐔種舟鐔鰹充鐓",
@@ -2009,7 +2009,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_1252-02",
+      "id": "bank-utf8_as_1252-09852414",
       "category": "bank",
       "mistake": "utf8_as_1252",
       "input": "ï½¶)ï½»ï¾ï¾Œï¾Ÿï¾™ï½¼ï½®ï½³ï½¼ï¾ž",
@@ -2017,7 +2017,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_1252-02",
+      "id": "bank-sjis_as_1252-09852414",
       "category": "bank",
       "mistake": "sjis_as_1252",
       "input": "¶)»ÝÌßÙ¼®³¼Þ",
@@ -2025,7 +2025,7 @@
       "lossy": false
     },
     {
-      "id": "bank-euc_as_1252-02",
+      "id": "bank-euc_as_1252-09852414",
       "category": "bank",
       "mistake": "euc_as_1252",
       "input": "Ž¶)Ž»ŽÝŽÌŽßŽÙŽ¼Ž®Ž³Ž¼ŽÞ",
@@ -2033,7 +2033,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_euc-02",
+      "id": "bank-sjis_as_euc-09852414",
       "category": "bank",
       "mistake": "sjis_as_euc",
       "input": "�)旨餅拏�灼",
@@ -2041,7 +2041,7 @@
       "lossy": true
     },
     {
-      "id": "bank-percent_utf8-02",
+      "id": "bank-percent_utf8-09852414",
       "category": "bank",
       "mistake": "percent_utf8",
       "input": "%EF%BD%B6)%EF%BD%BB%EF%BE%9D%EF%BE%8C%EF%BE%9F%EF%BE%99%EF%BD%BC%EF%BD%AE%EF%BD%B3%EF%BD%BC%EF%BE%9E",
@@ -2049,7 +2049,7 @@
       "lossy": false
     },
     {
-      "id": "bank-html_entity-02",
+      "id": "bank-html_entity-09852414",
       "category": "bank",
       "mistake": "html_entity",
       "input": "&#65398;)&#65403;&#65437;&#65420;&#65439;&#65433;&#65404;&#65390;&#65395;&#65404;&#65438;",
@@ -2057,7 +2057,7 @@
       "lossy": false
     },
     {
-      "id": "bank-utf8_as_sjis-03",
+      "id": "bank-utf8_as_sjis-dc9941b3",
       "category": "bank",
       "mistake": "utf8_as_sjis",
       "input": "��ｽｽ�� �奇ｾ�ｽｺ",
@@ -2065,7 +2065,7 @@
       "lossy": true
     },
     {
-      "id": "bank-sjis_as_utf8-03",
+      "id": "bank-sjis_as_utf8-dc9941b3",
       "category": "bank",
       "mistake": "sjis_as_utf8",
       "input": "ý� �ź",
@@ -2073,7 +2073,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_euc-03",
+      "id": "bank-utf8_as_euc-dc9941b3",
       "category": "bank",
       "mistake": "utf8_as_euc",
       "input": "鐓鐔緒� 鐓鐓鐔�",
@@ -2081,7 +2081,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_1252-03",
+      "id": "bank-utf8_as_1252-dc9941b3",
       "category": "bank",
       "mistake": "utf8_as_1252",
       "input": "ï¾ƒï½½ï¾„ ï¾Šï¾…ï½º",
@@ -2089,7 +2089,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_1252-03",
+      "id": "bank-sjis_as_1252-dc9941b3",
       "category": "bank",
       "mistake": "sjis_as_1252",
       "input": "Ã½Ä ÊÅº",
@@ -2097,7 +2097,7 @@
       "lossy": false
     },
     {
-      "id": "bank-euc_as_1252-03",
+      "id": "bank-euc_as_1252-dc9941b3",
       "category": "bank",
       "mistake": "euc_as_1252",
       "input": "ŽÃŽ½ŽÄ ŽÊŽÅŽº",
@@ -2105,7 +2105,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_euc-03",
+      "id": "bank-sjis_as_euc-dc9941b3",
       "category": "bank",
       "mistake": "sjis_as_euc",
       "input": "箪� 陛�",
@@ -2113,7 +2113,7 @@
       "lossy": true
     },
     {
-      "id": "bank-percent_utf8-03",
+      "id": "bank-percent_utf8-dc9941b3",
       "category": "bank",
       "mistake": "percent_utf8",
       "input": "%EF%BE%83%EF%BD%BD%EF%BE%84 %EF%BE%8A%EF%BE%85%EF%BD%BA",
@@ -2121,7 +2121,7 @@
       "lossy": false
     },
     {
-      "id": "bank-html_entity-03",
+      "id": "bank-html_entity-dc9941b3",
       "category": "bank",
       "mistake": "html_entity",
       "input": "&#65411;&#65405;&#65412; &#65418;&#65413;&#65402;",
@@ -2129,7 +2129,7 @@
       "lossy": false
     },
     {
-      "id": "bank-utf8_as_sjis-04",
+      "id": "bank-utf8_as_sjis-e4a76d67",
       "category": "bank",
       "mistake": "utf8_as_sjis",
       "input": "�ｷ�ｭ�ｳ�� �ｶ�鯉ｾ橸ｽｼ�ｷ�ｶ�橸ｽｲ�ｼ�ｬ",
@@ -2137,7 +2137,7 @@
       "lossy": true
     },
     {
-      "id": "bank-sjis_as_utf8-04",
+      "id": "bank-sjis_as_utf8-e4a76d67",
       "category": "bank",
       "mistake": "sjis_as_utf8",
       "input": "���� ��޼��޲��",
@@ -2145,7 +2145,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_euc-04",
+      "id": "bank-utf8_as_euc-e4a76d67",
       "category": "bank",
       "mistake": "utf8_as_euc",
       "input": "鐔件臭鐔鰹� 鐔駈�鐓鐔種酬鐔駈�鐔駕充鐔�",
@@ -2153,7 +2153,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_1252-04",
+      "id": "bank-utf8_as_1252-e4a76d67",
       "category": "bank",
       "mistake": "utf8_as_1252",
       "input": "ï½·ï½­ï½³ï¾– ï½¶ï¾Œï¾žï½¼ï½·ï½¶ï¾žï½²ï½¼ï½¬",
@@ -2161,7 +2161,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_1252-04",
+      "id": "bank-sjis_as_1252-e4a76d67",
       "category": "bank",
       "mistake": "sjis_as_1252",
       "input": "·­³Ö ¶ÌÞ¼·¶Þ²¼¬",
@@ -2169,7 +2169,7 @@
       "lossy": false
     },
     {
-      "id": "bank-euc_as_1252-04",
+      "id": "bank-euc_as_1252-e4a76d67",
       "category": "bank",
       "mistake": "euc_as_1252",
       "input": "Ž·Ž­Ž³ŽÖ Ž¶ŽÌŽÞŽ¼Ž·Ž¶ŽÞŽ²Ž¼Ž¬",
@@ -2177,7 +2177,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_euc-04",
+      "id": "bank-sjis_as_euc-e4a76d67",
       "category": "bank",
       "mistake": "sjis_as_euc",
       "input": "鍬隔 玉渕袈涓蒔",
@@ -2185,7 +2185,7 @@
       "lossy": false
     },
     {
-      "id": "bank-percent_utf8-04",
+      "id": "bank-percent_utf8-e4a76d67",
       "category": "bank",
       "mistake": "percent_utf8",
       "input": "%EF%BD%B7%EF%BD%AD%EF%BD%B3%EF%BE%96 %EF%BD%B6%EF%BE%8C%EF%BE%9E%EF%BD%BC%EF%BD%B7%EF%BD%B6%EF%BE%9E%EF%BD%B2%EF%BD%BC%EF%BD%AC",
@@ -2193,7 +2193,7 @@
       "lossy": false
     },
     {
-      "id": "bank-html_entity-04",
+      "id": "bank-html_entity-e4a76d67",
       "category": "bank",
       "mistake": "html_entity",
       "input": "&#65399;&#65389;&#65395;&#65430; &#65398;&#65420;&#65438;&#65404;&#65399;&#65398;&#65438;&#65394;&#65404;&#65388;",
@@ -2201,7 +2201,7 @@
       "lossy": false
     },
     {
-      "id": "bank-utf8_as_sjis-05",
+      "id": "bank-utf8_as_sjis-39546fd9",
       "category": "bank",
       "mistake": "utf8_as_sjis",
       "input": "ATM �具ｽｷ���橸ｽｼ",
@@ -2209,7 +2209,7 @@
       "lossy": true
     },
     {
-      "id": "bank-sjis_as_utf8-05",
+      "id": "bank-sjis_as_utf8-39546fd9",
       "category": "bank",
       "mistake": "sjis_as_utf8",
       "input": "ATM ˷�޼",
@@ -2217,7 +2217,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_euc-05",
+      "id": "bank-utf8_as_euc-39546fd9",
       "category": "bank",
       "mistake": "utf8_as_euc",
       "input": "ATM 鐓鐔件�鐓鐔�",
@@ -2225,7 +2225,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_1252-05",
+      "id": "bank-utf8_as_1252-39546fd9",
       "category": "bank",
       "mistake": "utf8_as_1252",
       "input": "ATM ï¾‹ï½·ï¾€ï¾žï½¼",
@@ -2233,7 +2233,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_1252-05",
+      "id": "bank-sjis_as_1252-39546fd9",
       "category": "bank",
       "mistake": "sjis_as_1252",
       "input": "ATM Ë·ÀÞ¼",
@@ -2241,7 +2241,7 @@
       "lossy": false
     },
     {
-      "id": "bank-euc_as_1252-05",
+      "id": "bank-euc_as_1252-39546fd9",
       "category": "bank",
       "mistake": "euc_as_1252",
       "input": "ATM ŽËŽ·ŽÀŽÞŽ¼",
@@ -2249,7 +2249,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_euc-05",
+      "id": "bank-sjis_as_euc-39546fd9",
       "category": "bank",
       "mistake": "sjis_as_euc",
       "input": "ATM 坊折�",
@@ -2257,7 +2257,7 @@
       "lossy": true
     },
     {
-      "id": "bank-percent_utf8-05",
+      "id": "bank-percent_utf8-39546fd9",
       "category": "bank",
       "mistake": "percent_utf8",
       "input": "ATM %EF%BE%8B%EF%BD%B7%EF%BE%80%EF%BE%9E%EF%BD%BC",
@@ -2265,7 +2265,7 @@
       "lossy": false
     },
     {
-      "id": "bank-html_entity-05",
+      "id": "bank-html_entity-39546fd9",
       "category": "bank",
       "mistake": "html_entity",
       "input": "ATM &#65419;&#65399;&#65408;&#65438;&#65404;",
@@ -2273,7 +2273,7 @@
       "lossy": false
     },
     {
-      "id": "bank-utf8_as_sjis-06",
+      "id": "bank-utf8_as_sjis-26265fc0",
       "category": "bank",
       "mistake": "utf8_as_sjis",
       "input": "��ｾ橸ｾ晢ｽｷ�假ｽｮ�ｳ�ｷ��",
@@ -2281,7 +2281,7 @@
       "lossy": true
     },
     {
-      "id": "bank-sjis_as_utf8-06",
+      "id": "bank-sjis_as_utf8-26265fc0",
       "category": "bank",
       "mistake": "sjis_as_utf8",
       "input": "��ݷخ���",
@@ -2289,7 +2289,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_euc-06",
+      "id": "bank-utf8_as_euc-26265fc0",
       "category": "bank",
       "mistake": "utf8_as_euc",
       "input": "鐓鐓鐓鐔件�鐔�蹴鐔件�",
@@ -2297,7 +2297,7 @@
       "lossy": true
     },
     {
-      "id": "bank-utf8_as_1252-06",
+      "id": "bank-utf8_as_1252-26265fc0",
       "category": "bank",
       "mistake": "utf8_as_1252",
       "input": "ï¾ƒï¾žï¾ï½·ï¾˜ï½®ï½³ï½·ï¾",
@@ -2305,7 +2305,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_1252-06",
+      "id": "bank-sjis_as_1252-26265fc0",
       "category": "bank",
       "mistake": "sjis_as_1252",
       "input": "ÃÞÝ·Ø®³·Ý",
@@ -2313,7 +2313,7 @@
       "lossy": false
     },
     {
-      "id": "bank-euc_as_1252-06",
+      "id": "bank-euc_as_1252-26265fc0",
       "category": "bank",
       "mistake": "euc_as_1252",
       "input": "ŽÃŽÞŽÝŽ·ŽØŽ®Ž³Ž·ŽÝ",
@@ -2321,7 +2321,7 @@
       "lossy": false
     },
     {
-      "id": "bank-sjis_as_euc-06",
+      "id": "bank-sjis_as_euc-26265fc0",
       "category": "bank",
       "mistake": "sjis_as_euc",
       "input": "筑欸悽碍�",
@@ -2329,7 +2329,7 @@
       "lossy": true
     },
     {
-      "id": "bank-percent_utf8-06",
+      "id": "bank-percent_utf8-26265fc0",
       "category": "bank",
       "mistake": "percent_utf8",
       "input": "%EF%BE%83%EF%BE%9E%EF%BE%9D%EF%BD%B7%EF%BE%98%EF%BD%AE%EF%BD%B3%EF%BD%B7%EF%BE%9D",
@@ -2337,7 +2337,7 @@
       "lossy": false
     },
     {
-      "id": "bank-html_entity-06",
+      "id": "bank-html_entity-26265fc0",
       "category": "bank",
       "mistake": "html_entity",
       "input": "&#65411;&#65438;&#65437;&#65399;&#65432;&#65390;&#65395;&#65399;&#65437;",
@@ -2345,7 +2345,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-01",
+      "id": "ui-utf8_as_sjis-38af9238",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "繝ｭ繧ｰ繧､繝ｳ縺ｫ螟ｱ謨励＠縺ｾ縺励◆",
@@ -2353,7 +2353,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_utf8-01",
+      "id": "ui-sjis_as_utf8-38af9238",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "���O�C���Ɏ��s���܂���",
@@ -2361,7 +2361,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-01",
+      "id": "ui-utf8_as_euc-38af9238",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "�㏍違ゃ潟�け���障�",
@@ -2369,7 +2369,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-01",
+      "id": "ui-utf8_as_1252-38af9238",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "ãƒ­ã‚°ã‚¤ãƒ³ã«å¤±æ•—ã—ã¾ã—ãŸ",
@@ -2377,7 +2377,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-01",
+      "id": "ui-sjis_as_1252-38af9238",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "ƒƒOƒCƒ“‚ÉŽ¸”s‚µ‚Ü‚µ‚½",
@@ -2385,7 +2385,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-01",
+      "id": "ui-euc_as_1252-38af9238",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "¥í¥°¥¤¥ó¤Ë¼ºÇÔ¤·¤Þ¤·¤¿",
@@ -2393,7 +2393,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-01",
+      "id": "ui-sjis_as_euc-38af9238",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "OC�ｸs����",
@@ -2401,7 +2401,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-01",
+      "id": "ui-percent_utf8-38af9238",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AB%E5%A4%B1%E6%95%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
@@ -2409,7 +2409,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-01",
+      "id": "ui-html_entity-38af9238",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#12525;&#12464;&#12452;&#12531;&#12395;&#22833;&#25943;&#12375;&#12414;&#12375;&#12383;",
@@ -2417,7 +2417,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-02",
+      "id": "ui-utf8_as_sjis-0e7b2de6",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "繝輔ぃ繧､繝ｫ縺碁幕縺代∪縺帙ｓ",
@@ -2425,7 +2425,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_utf8-02",
+      "id": "ui-sjis_as_utf8-0e7b2de6",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "�t�@�C�����J���܂���",
@@ -2433,7 +2433,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-02",
+      "id": "ui-utf8_as_euc-0e7b2de6",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "��＜ゃ����障�",
@@ -2441,7 +2441,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-02",
+      "id": "ui-utf8_as_1252-0e7b2de6",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "ãƒ•ã‚¡ã‚¤ãƒ«ãŒé–‹ã‘ã¾ã›ã‚“",
@@ -2449,7 +2449,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-02",
+      "id": "ui-sjis_as_1252-0e7b2de6",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "ƒtƒ@ƒCƒ‹‚ªŠJ‚¯‚Ü‚¹‚ñ",
@@ -2457,7 +2457,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-02",
+      "id": "ui-euc_as_1252-0e7b2de6",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "¥Õ¥¡¥¤¥ë¤¬³«¤±¤Þ¤»¤ó",
@@ -2465,7 +2465,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-02",
+      "id": "ui-sjis_as_euc-0e7b2de6",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "t@C�J����",
@@ -2473,7 +2473,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-02",
+      "id": "ui-percent_utf8-0e7b2de6",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8C%E9%96%8B%E3%81%91%E3%81%BE%E3%81%9B%E3%82%93",
@@ -2481,7 +2481,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-02",
+      "id": "ui-html_entity-0e7b2de6",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#12501;&#12449;&#12452;&#12523;&#12364;&#38283;&#12369;&#12414;&#12379;&#12435;",
@@ -2489,7 +2489,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-03",
+      "id": "ui-utf8_as_sjis-c60689fd",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "譁�ｭ怜喧縺代ｒ逶ｴ縺励◆縺�",
@@ -2497,7 +2497,7 @@
       "lossy": true
     },
     {
-      "id": "ui-sjis_as_utf8-03",
+      "id": "ui-sjis_as_utf8-c60689fd",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "���������𒼂�����",
@@ -2505,7 +2505,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-03",
+      "id": "ui-utf8_as_euc-c60689fd",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "�絖����眼��",
@@ -2513,7 +2513,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-03",
+      "id": "ui-utf8_as_1252-c60689fd",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "æ–‡å­—åŒ–ã‘ã‚’ç›´ã—ãŸã„",
@@ -2521,7 +2521,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-03",
+      "id": "ui-sjis_as_1252-c60689fd",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "•¶Žš‰»‚¯‚ð’¼‚µ‚½‚¢",
@@ -2529,7 +2529,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-03",
+      "id": "ui-euc_as_1252-c60689fd",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "Ê¸»ú²½¤±¤òÄ¾¤·¤¿¤¤",
@@ -2537,7 +2537,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-03",
+      "id": "ui-sjis_as_euc-c60689fd",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "���������",
@@ -2545,7 +2545,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-03",
+      "id": "ui-percent_utf8-c60689fd",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91%E3%82%92%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84",
@@ -2553,7 +2553,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-03",
+      "id": "ui-html_entity-c60689fd",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#25991;&#23383;&#21270;&#12369;&#12434;&#30452;&#12375;&#12383;&#12356;",
@@ -2561,7 +2561,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-04",
+      "id": "ui-utf8_as_sjis-b8040ab1",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "CSV繝輔ぃ繧､繝ｫ繧脱xcel縺ｧ髢九￥縺ｨ譁�ｭ怜喧縺代＠縺ｾ縺�",
@@ -2569,7 +2569,7 @@
       "lossy": true
     },
     {
-      "id": "ui-sjis_as_utf8-04",
+      "id": "ui-sjis_as_utf8-b8040ab1",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "CSV�t�@�C����Excel�ŊJ���ƕ����������܂�",
@@ -2577,7 +2577,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-04",
+      "id": "ui-utf8_as_euc-b8040ab1",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "CSV��＜ゃ�Excel�ч����絖����障",
@@ -2585,7 +2585,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-04",
+      "id": "ui-utf8_as_1252-b8040ab1",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "CSVãƒ•ã‚¡ã‚¤ãƒ«ã‚’Excelã§é–‹ãã¨æ–‡å­—åŒ–ã‘ã—ã¾ã™",
@@ -2593,7 +2593,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-04",
+      "id": "ui-sjis_as_1252-b8040ab1",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "CSVƒtƒ@ƒCƒ‹‚ðExcel‚ÅŠJ‚­‚Æ•¶Žš‰»‚¯‚µ‚Ü‚·",
@@ -2601,7 +2601,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-04",
+      "id": "ui-euc_as_1252-b8040ab1",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "CSV¥Õ¥¡¥¤¥ë¤òExcel¤Ç³«¤¯¤ÈÊ¸»ú²½¤±¤·¤Þ¤¹",
@@ -2609,7 +2609,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-04",
+      "id": "ui-sjis_as_euc-b8040ab1",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "CSVt@C�Excel�J���������",
@@ -2617,7 +2617,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-04",
+      "id": "ui-percent_utf8-b8040ab1",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "CSV%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92Excel%E3%81%A7%E9%96%8B%E3%81%8F%E3%81%A8%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91%E3%81%97%E3%81%BE%E3%81%99",
@@ -2625,7 +2625,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-04",
+      "id": "ui-html_entity-b8040ab1",
       "category": "ui",
       "mistake": "html_entity",
       "input": "CSV&#12501;&#12449;&#12452;&#12523;&#12434;Excel&#12391;&#38283;&#12367;&#12392;&#25991;&#23383;&#21270;&#12369;&#12375;&#12414;&#12377;",
@@ -2633,7 +2633,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-05",
+      "id": "ui-utf8_as_sjis-02ffd175",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "菫晏ｭ倥＠縺ｾ縺吶°��",
@@ -2641,7 +2641,7 @@
       "lossy": true
     },
     {
-      "id": "ui-sjis_as_utf8-05",
+      "id": "ui-sjis_as_utf8-02ffd175",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "�ۑ����܂����H",
@@ -2649,7 +2649,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-05",
+      "id": "ui-utf8_as_euc-02ffd175",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "篆絖��障�鐚",
@@ -2657,7 +2657,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-05",
+      "id": "ui-utf8_as_1252-02ffd175",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "ä¿å­˜ã—ã¾ã™ã‹ï¼Ÿ",
@@ -2665,7 +2665,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-05",
+      "id": "ui-sjis_as_1252-02ffd175",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "•Û‘¶‚µ‚Ü‚·‚©H",
@@ -2673,7 +2673,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-05",
+      "id": "ui-euc_as_1252-02ffd175",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "ÊÝÂ¸¤·¤Þ¤¹¤«¡©",
@@ -2681,7 +2681,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-05",
+      "id": "ui-sjis_as_euc-02ffd175",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "������H",
@@ -2689,7 +2689,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-05",
+      "id": "ui-percent_utf8-02ffd175",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E4%BF%9D%E5%AD%98%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F",
@@ -2697,7 +2697,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-05",
+      "id": "ui-html_entity-02ffd175",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#20445;&#23384;&#12375;&#12414;&#12377;&#12363;&#65311;",
@@ -2705,7 +2705,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-06",
+      "id": "ui-utf8_as_sjis-e513d715",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "險ｭ螳壹ｒ螟画峩縺励∪縺励◆",
@@ -2713,7 +2713,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_utf8-06",
+      "id": "ui-sjis_as_utf8-e513d715",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "�ݒ��ύX���܂���",
@@ -2721,7 +2721,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-06",
+      "id": "ui-utf8_as_euc-e513d715",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "荐㊤��紊�眼�障�",
@@ -2729,7 +2729,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-06",
+      "id": "ui-utf8_as_1252-e513d715",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "è¨­å®šã‚’å¤‰æ›´ã—ã¾ã—ãŸ",
@@ -2737,7 +2737,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-06",
+      "id": "ui-sjis_as_1252-e513d715",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "Ý’è‚ð•ÏX‚µ‚Ü‚µ‚½",
@@ -2745,7 +2745,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-06",
+      "id": "ui-euc_as_1252-e513d715",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "ÀßÄê¤òÊÑ¹¹¤·¤Þ¤·¤¿",
@@ -2753,7 +2753,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-06",
+      "id": "ui-sjis_as_euc-e513d715",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "����X����",
@@ -2761,7 +2761,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-06",
+      "id": "ui-percent_utf8-e513d715",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E8%A8%AD%E5%AE%9A%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
@@ -2769,7 +2769,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-06",
+      "id": "ui-html_entity-e513d715",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#35373;&#23450;&#12434;&#22793;&#26356;&#12375;&#12414;&#12375;&#12383;",
@@ -2777,7 +2777,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-07",
+      "id": "ui-utf8_as_sjis-59108f7e",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "繧ｨ繝ｩ繝ｼ縺檎匱逕溘＠縺ｾ縺励◆縲ゅｂ縺�ｸ�蠎ｦ縺願ｩｦ縺励￥縺�縺輔＞縲�",
@@ -2785,7 +2785,7 @@
       "lossy": true
     },
     {
-      "id": "ui-sjis_as_utf8-07",
+      "id": "ui-sjis_as_utf8-59108f7e",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "�G���[���������܂����B������x���������������B",
@@ -2793,7 +2793,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-07",
+      "id": "ui-utf8_as_euc-59108f7e",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "���若�榊��障����筝綺�荅��������",
@@ -2801,7 +2801,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-07",
+      "id": "ui-utf8_as_1252-59108f7e",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "ã‚¨ãƒ©ãƒ¼ãŒç™ºç”Ÿã—ã¾ã—ãŸã€‚ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚",
@@ -2809,7 +2809,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-07",
+      "id": "ui-sjis_as_1252-59108f7e",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "ƒGƒ‰[‚ª”­¶‚µ‚Ü‚µ‚½B‚à‚¤ˆê“x‚¨ŽŽ‚µ‚­‚¾‚³‚¢B",
@@ -2817,7 +2817,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-07",
+      "id": "ui-euc_as_1252-59108f7e",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "¥¨¥é¡¼¤¬È¯À¸¤·¤Þ¤·¤¿¡£¤â¤¦°ìÅÙ¤ª»î¤·¤¯¤À¤µ¤¤¡£",
@@ -2825,7 +2825,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-07",
+      "id": "ui-sjis_as_euc-59108f7e",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "G[�������B���x��������B",
@@ -2833,7 +2833,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-07",
+      "id": "ui-percent_utf8-59108f7e",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%8C%E7%99%BA%E7%94%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6%E3%81%8A%E8%A9%A6%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82",
@@ -2841,7 +2841,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-07",
+      "id": "ui-html_entity-59108f7e",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#12456;&#12521;&#12540;&#12364;&#30330;&#29983;&#12375;&#12414;&#12375;&#12383;&#12290;&#12418;&#12358;&#19968;&#24230;&#12362;&#35430;&#12375;&#12367;&#12384;&#12373;&#12356;&#12290;",
@@ -2849,7 +2849,7 @@
       "lossy": false
     },
     {
-      "id": "ui-utf8_as_sjis-08",
+      "id": "ui-utf8_as_sjis-fb56b5c3",
       "category": "ui",
       "mistake": "utf8_as_sjis",
       "input": "繝｡繝ｼ繝ｫ縺ｮ莉ｶ蜷�",
@@ -2857,7 +2857,7 @@
       "lossy": true
     },
     {
-      "id": "ui-sjis_as_utf8-08",
+      "id": "ui-sjis_as_utf8-fb56b5c3",
       "category": "ui",
       "mistake": "sjis_as_utf8",
       "input": "���[���̌���",
@@ -2865,7 +2865,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_euc-08",
+      "id": "ui-utf8_as_euc-fb56b5c3",
       "category": "ui",
       "mistake": "utf8_as_euc",
       "input": "�＜若��散�",
@@ -2873,7 +2873,7 @@
       "lossy": true
     },
     {
-      "id": "ui-utf8_as_1252-08",
+      "id": "ui-utf8_as_1252-fb56b5c3",
       "category": "ui",
       "mistake": "utf8_as_1252",
       "input": "ãƒ¡ãƒ¼ãƒ«ã®ä»¶å",
@@ -2881,7 +2881,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_1252-08",
+      "id": "ui-sjis_as_1252-fb56b5c3",
       "category": "ui",
       "mistake": "sjis_as_1252",
       "input": "ƒ[ƒ‹‚ÌŒ–¼",
@@ -2889,7 +2889,7 @@
       "lossy": false
     },
     {
-      "id": "ui-euc_as_1252-08",
+      "id": "ui-euc_as_1252-fb56b5c3",
       "category": "ui",
       "mistake": "euc_as_1252",
       "input": "¥á¡¼¥ë¤Î·ïÌ¾",
@@ -2897,7 +2897,7 @@
       "lossy": false
     },
     {
-      "id": "ui-sjis_as_euc-08",
+      "id": "ui-sjis_as_euc-fb56b5c3",
       "category": "ui",
       "mistake": "sjis_as_euc",
       "input": "[���",
@@ -2905,7 +2905,7 @@
       "lossy": true
     },
     {
-      "id": "ui-percent_utf8-08",
+      "id": "ui-percent_utf8-fb56b5c3",
       "category": "ui",
       "mistake": "percent_utf8",
       "input": "%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AE%E4%BB%B6%E5%90%8D",
@@ -2913,7 +2913,7 @@
       "lossy": false
     },
     {
-      "id": "ui-html_entity-08",
+      "id": "ui-html_entity-fb56b5c3",
       "category": "ui",
       "mistake": "html_entity",
       "input": "&#12513;&#12540;&#12523;&#12398;&#20214;&#21517;",
@@ -2921,7 +2921,7 @@
       "lossy": false
     },
     {
-      "id": "literature-utf8_as_sjis-01",
+      "id": "literature-utf8_as_sjis-c3c32be6",
       "category": "literature",
       "mistake": "utf8_as_sjis",
       "input": "蜷ｾ霈ｩ縺ｯ迪ｫ縺ｧ縺ゅｋ縲ょ錐蜑阪�縺ｾ縺�辟｡縺���",
@@ -2929,7 +2929,7 @@
       "lossy": true
     },
     {
-      "id": "literature-sjis_as_utf8-01",
+      "id": "literature-sjis_as_utf8-c3c32be6",
       "category": "literature",
       "mistake": "sjis_as_utf8",
       "input": "��y�͔L�ł���B���O�͂܂������B",
@@ -2937,7 +2937,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_euc-01",
+      "id": "literature-utf8_as_euc-c3c32be6",
       "category": "literature",
       "mistake": "utf8_as_euc",
       "input": "�乗而���с������障��＜�",
@@ -2945,7 +2945,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_1252-01",
+      "id": "literature-utf8_as_1252-c3c32be6",
       "category": "literature",
       "mistake": "utf8_as_1252",
       "input": "å¾è¼©ã¯çŒ«ã§ã‚ã‚‹ã€‚åå‰ã¯ã¾ã ç„¡ã„ã€‚",
@@ -2953,7 +2953,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_1252-01",
+      "id": "literature-sjis_as_1252-c3c32be6",
       "category": "literature",
       "mistake": "sjis_as_1252",
       "input": "Œá”y‚Í”L‚Å‚ ‚éB–¼‘O‚Í‚Ü‚¾–³‚¢B",
@@ -2961,7 +2961,7 @@
       "lossy": false
     },
     {
-      "id": "literature-euc_as_1252-01",
+      "id": "literature-euc_as_1252-c3c32be6",
       "category": "literature",
       "mistake": "euc_as_1252",
       "input": "¸ãÇÚ¤ÏÇ­¤Ç¤¢¤ë¡£Ì¾Á°¤Ï¤Þ¤ÀÌµ¤¤¡£",
@@ -2969,7 +2969,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_euc-01",
+      "id": "literature-sjis_as_euc-c3c32be6",
       "category": "literature",
       "mistake": "sjis_as_euc",
       "input": "�y�L���B�O�����B",
@@ -2977,7 +2977,7 @@
       "lossy": true
     },
     {
-      "id": "literature-percent_utf8-01",
+      "id": "literature-percent_utf8-c3c32be6",
       "category": "literature",
       "mistake": "percent_utf8",
       "input": "%E5%90%BE%E8%BC%A9%E3%81%AF%E7%8C%AB%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82%E5%90%8D%E5%89%8D%E3%81%AF%E3%81%BE%E3%81%A0%E7%84%A1%E3%81%84%E3%80%82",
@@ -2985,7 +2985,7 @@
       "lossy": false
     },
     {
-      "id": "literature-html_entity-01",
+      "id": "literature-html_entity-c3c32be6",
       "category": "literature",
       "mistake": "html_entity",
       "input": "&#21566;&#36649;&#12399;&#29483;&#12391;&#12354;&#12427;&#12290;&#21517;&#21069;&#12399;&#12414;&#12384;&#28961;&#12356;&#12290;",
@@ -2993,7 +2993,7 @@
       "lossy": false
     },
     {
-      "id": "literature-utf8_as_sjis-02",
+      "id": "literature-utf8_as_sjis-91174d96",
       "category": "literature",
       "mistake": "utf8_as_sjis",
       "input": "隕ｪ隴ｲ繧翫�辟｡驩��ｲ縺ｧ蟆丈ｾ帙�譎ゅ°繧画錐縺ｰ縺九ｊ縺励※縺�ｋ縲�",
@@ -3001,7 +3001,7 @@
       "lossy": true
     },
     {
-      "id": "literature-sjis_as_utf8-02",
+      "id": "literature-sjis_as_utf8-91174d96",
       "category": "literature",
       "mistake": "sjis_as_utf8",
       "input": "�e����̖��S�C�ŏ����̎����瑹�΂��肵�Ă���B",
@@ -3009,7 +3009,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_euc-02",
+      "id": "literature-utf8_as_euc-91174d96",
       "category": "literature",
       "mistake": "utf8_as_euc",
       "input": "荀�⑱���♂�蚊у�鋐������違������",
@@ -3017,7 +3017,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_1252-02",
+      "id": "literature-utf8_as_1252-91174d96",
       "category": "literature",
       "mistake": "utf8_as_1252",
       "input": "è¦ªè­²ã‚Šã®ç„¡é‰„ç ²ã§å°ä¾›ã®æ™‚ã‹ã‚‰æã°ã‹ã‚Šã—ã¦ã„ã‚‹ã€‚",
@@ -3025,7 +3025,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_1252-02",
+      "id": "literature-sjis_as_1252-91174d96",
       "category": "literature",
       "mistake": "sjis_as_1252",
       "input": "e÷‚è‚Ì–³“S–C‚Å¬‹Ÿ‚ÌŽž‚©‚ç‘¹‚Î‚©‚è‚µ‚Ä‚¢‚éB",
@@ -3033,7 +3033,7 @@
       "lossy": false
     },
     {
-      "id": "literature-euc_as_1252-02",
+      "id": "literature-euc_as_1252-91174d96",
       "category": "literature",
       "mistake": "euc_as_1252",
       "input": "¿Æ¾ù¤ê¤ÎÌµÅ´Ë¤¤Ç¾®¶¡¤Î»þ¤«¤éÂ»¤Ð¤«¤ê¤·¤Æ¤¤¤ë¡£",
@@ -3041,7 +3041,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_euc-02",
+      "id": "literature-sjis_as_euc-91174d96",
       "category": "literature",
       "mistake": "sjis_as_euc",
       "input": "e�����SC���������������B",
@@ -3049,7 +3049,7 @@
       "lossy": true
     },
     {
-      "id": "literature-percent_utf8-02",
+      "id": "literature-percent_utf8-91174d96",
       "category": "literature",
       "mistake": "percent_utf8",
       "input": "%E8%A6%AA%E8%AD%B2%E3%82%8A%E3%81%AE%E7%84%A1%E9%89%84%E7%A0%B2%E3%81%A7%E5%B0%8F%E4%BE%9B%E3%81%AE%E6%99%82%E3%81%8B%E3%82%89%E6%90%8D%E3%81%B0%E3%81%8B%E3%82%8A%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82",
@@ -3057,7 +3057,7 @@
       "lossy": false
     },
     {
-      "id": "literature-html_entity-02",
+      "id": "literature-html_entity-91174d96",
       "category": "literature",
       "mistake": "html_entity",
       "input": "&#35242;&#35698;&#12426;&#12398;&#28961;&#37444;&#30770;&#12391;&#23567;&#20379;&#12398;&#26178;&#12363;&#12425;&#25613;&#12400;&#12363;&#12426;&#12375;&#12390;&#12356;&#12427;&#12290;",
@@ -3065,7 +3065,7 @@
       "lossy": false
     },
     {
-      "id": "literature-utf8_as_sjis-03",
+      "id": "literature-utf8_as_sjis-a00129be",
       "category": "literature",
       "mistake": "utf8_as_sjis",
       "input": "縺ゅｋ譌･縺ｮ證ｮ譁ｹ縺ｮ莠九〒縺ゅｋ縲ゆｸ�莠ｺ縺ｮ荳倶ｺｺ縺後�∫ｾ�函髢�縺ｮ荳九〒髮ｨ繧�∩繧貞ｾ�▲縺ｦ縺�◆縲�",
@@ -3073,7 +3073,7 @@
       "lossy": true
     },
     {
-      "id": "literature-sjis_as_utf8-03",
+      "id": "literature-sjis_as_utf8-a00129be",
       "category": "literature",
       "mistake": "sjis_as_utf8",
       "input": "������̕���̎��ł���B��l�̉��l���A������̉��ŉJ��݂�҂��Ă����B",
@@ -3081,7 +3081,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_euc-03",
+      "id": "literature-utf8_as_euc-a00129be",
       "category": "literature",
       "mistake": "utf8_as_euc",
       "input": "���ャ��鴻���с��筝篋冴��篋冴�臂������ч��帥緇�ｃ���",
@@ -3089,7 +3089,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_1252-03",
+      "id": "literature-utf8_as_1252-a00129be",
       "category": "literature",
       "mistake": "utf8_as_1252",
       "input": "ã‚ã‚‹æ—¥ã®æš®æ–¹ã®äº‹ã§ã‚ã‚‹ã€‚ä¸€äººã®ä¸‹äººãŒã€ç¾…ç”Ÿé–€ã®ä¸‹ã§é›¨ã‚„ã¿ã‚’å¾…ã£ã¦ã„ãŸã€‚",
@@ -3097,7 +3097,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_1252-03",
+      "id": "literature-sjis_as_1252-a00129be",
       "category": "literature",
       "mistake": "sjis_as_1252",
       "input": "‚ ‚é“ú‚Ì•é•û‚ÌŽ–‚Å‚ ‚éBˆêl‚Ì‰ºl‚ªA—…¶–å‚Ì‰º‚Å‰J‚â‚Ý‚ð‘Ò‚Á‚Ä‚¢‚½B",
@@ -3105,7 +3105,7 @@
       "lossy": false
     },
     {
-      "id": "literature-euc_as_1252-03",
+      "id": "literature-euc_as_1252-a00129be",
       "category": "literature",
       "mistake": "euc_as_1252",
       "input": "¤¢¤ëÆü¤ÎÊëÊý¤Î»ö¤Ç¤¢¤ë¡£°ì¿Í¤Î²¼¿Í¤¬¡¢ÍåÀ¸Ìç¤Î²¼¤Ç±«¤ä¤ß¤òÂÔ¤Ã¤Æ¤¤¤¿¡£",
@@ -3113,7 +3113,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_euc-03",
+      "id": "literature-sjis_as_euc-a00129be",
       "category": "literature",
       "mistake": "sjis_as_euc",
       "input": "�����������B�l��l�A�����J��������B",
@@ -3121,7 +3121,7 @@
       "lossy": true
     },
     {
-      "id": "literature-percent_utf8-03",
+      "id": "literature-percent_utf8-a00129be",
       "category": "literature",
       "mistake": "percent_utf8",
       "input": "%E3%81%82%E3%82%8B%E6%97%A5%E3%81%AE%E6%9A%AE%E6%96%B9%E3%81%AE%E4%BA%8B%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82%E4%B8%80%E4%BA%BA%E3%81%AE%E4%B8%8B%E4%BA%BA%E3%81%8C%E3%80%81%E7%BE%85%E7%94%9F%E9%96%80%E3%81%AE%E4%B8%8B%E3%81%A7%E9%9B%A8%E3%82%84%E3%81%BF%E3%82%92%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%80%82",
@@ -3129,7 +3129,7 @@
       "lossy": false
     },
     {
-      "id": "literature-html_entity-03",
+      "id": "literature-html_entity-a00129be",
       "category": "literature",
       "mistake": "html_entity",
       "input": "&#12354;&#12427;&#26085;&#12398;&#26286;&#26041;&#12398;&#20107;&#12391;&#12354;&#12427;&#12290;&#19968;&#20154;&#12398;&#19979;&#20154;&#12364;&#12289;&#32645;&#29983;&#38272;&#12398;&#19979;&#12391;&#38632;&#12420;&#12415;&#12434;&#24453;&#12387;&#12390;&#12356;&#12383;&#12290;",
@@ -3137,7 +3137,7 @@
       "lossy": false
     },
     {
-      "id": "literature-utf8_as_sjis-04",
+      "id": "literature-utf8_as_sjis-8646e933",
       "category": "literature",
       "mistake": "utf8_as_sjis",
       "input": "髮ｨ繝九Δ繝槭こ繧ｺ鬚ｨ繝九Δ繝槭こ繧ｺ",
@@ -3145,7 +3145,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_utf8-04",
+      "id": "literature-sjis_as_utf8-8646e933",
       "category": "literature",
       "mistake": "sjis_as_utf8",
       "input": "�J�j���}�P�Y���j���}�P�Y",
@@ -3153,7 +3153,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_euc-04",
+      "id": "literature-utf8_as_euc-8646e933",
       "category": "literature",
       "mistake": "utf8_as_euc",
       "input": "���≪�宴咲※��≪�宴�",
@@ -3161,7 +3161,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_1252-04",
+      "id": "literature-utf8_as_1252-8646e933",
       "category": "literature",
       "mistake": "utf8_as_1252",
       "input": "é›¨ãƒ‹ãƒ¢ãƒžã‚±ã‚ºé¢¨ãƒ‹ãƒ¢ãƒžã‚±ã‚º",
@@ -3169,7 +3169,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_1252-04",
+      "id": "literature-sjis_as_1252-8646e933",
       "category": "literature",
       "mistake": "sjis_as_1252",
       "input": "‰Jƒjƒ‚ƒ}ƒPƒY•—ƒjƒ‚ƒ}ƒPƒY",
@@ -3177,7 +3177,7 @@
       "lossy": false
     },
     {
-      "id": "literature-euc_as_1252-04",
+      "id": "literature-euc_as_1252-8646e933",
       "category": "literature",
       "mistake": "euc_as_1252",
       "input": "±«¥Ë¥â¥Þ¥±¥ºÉ÷¥Ë¥â¥Þ¥±¥º",
@@ -3185,7 +3185,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_euc-04",
+      "id": "literature-sjis_as_euc-8646e933",
       "category": "literature",
       "mistake": "sjis_as_euc",
       "input": "Jj}PYj}PY",
@@ -3193,7 +3193,7 @@
       "lossy": false
     },
     {
-      "id": "literature-percent_utf8-04",
+      "id": "literature-percent_utf8-8646e933",
       "category": "literature",
       "mistake": "percent_utf8",
       "input": "%E9%9B%A8%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA%E9%A2%A8%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA",
@@ -3201,7 +3201,7 @@
       "lossy": false
     },
     {
-      "id": "literature-html_entity-04",
+      "id": "literature-html_entity-8646e933",
       "category": "literature",
       "mistake": "html_entity",
       "input": "&#38632;&#12491;&#12514;&#12510;&#12465;&#12474;&#39080;&#12491;&#12514;&#12510;&#12465;&#12474;",
@@ -3209,7 +3209,7 @@
       "lossy": false
     },
     {
-      "id": "literature-utf8_as_sjis-05",
+      "id": "literature-utf8_as_sjis-5dc65e67",
       "category": "literature",
       "mistake": "utf8_as_sjis",
       "input": "螻ｱ霍ｯ繧堤匳繧翫↑縺後ｉ縲√％縺���∴縺溘��",
@@ -3217,7 +3217,7 @@
       "lossy": true
     },
     {
-      "id": "literature-sjis_as_utf8-05",
+      "id": "literature-sjis_as_utf8-5dc65e67",
       "category": "literature",
       "mistake": "sjis_as_utf8",
       "input": "�R�H��o��Ȃ���A�����l�����B",
@@ -3225,7 +3225,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_euc-05",
+      "id": "literature-utf8_as_euc-5dc65e67",
       "category": "literature",
       "mistake": "utf8_as_euc",
       "input": "絮沿君��祉����������",
@@ -3233,7 +3233,7 @@
       "lossy": true
     },
     {
-      "id": "literature-utf8_as_1252-05",
+      "id": "literature-utf8_as_1252-5dc65e67",
       "category": "literature",
       "mistake": "utf8_as_1252",
       "input": "å±±è·¯ã‚’ç™»ã‚ŠãªãŒã‚‰ã€ã“ã†è€ƒãˆãŸã€‚",
@@ -3241,7 +3241,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_1252-05",
+      "id": "literature-sjis_as_1252-5dc65e67",
       "category": "literature",
       "mistake": "sjis_as_1252",
       "input": "ŽR˜H‚ð“o‚è‚È‚ª‚çA‚±‚¤l‚¦‚½B",
@@ -3249,7 +3249,7 @@
       "lossy": false
     },
     {
-      "id": "literature-euc_as_1252-05",
+      "id": "literature-euc_as_1252-5dc65e67",
       "category": "literature",
       "mistake": "euc_as_1252",
       "input": "»³Ï©¤òÅÐ¤ê¤Ê¤¬¤é¡¢¤³¤¦¹Í¤¨¤¿¡£",
@@ -3257,7 +3257,7 @@
       "lossy": false
     },
     {
-      "id": "literature-sjis_as_euc-05",
+      "id": "literature-sjis_as_euc-5dc65e67",
       "category": "literature",
       "mistake": "sjis_as_euc",
       "input": "�RH�o����A��l��B",
@@ -3265,7 +3265,7 @@
       "lossy": true
     },
     {
-      "id": "literature-percent_utf8-05",
+      "id": "literature-percent_utf8-5dc65e67",
       "category": "literature",
       "mistake": "percent_utf8",
       "input": "%E5%B1%B1%E8%B7%AF%E3%82%92%E7%99%BB%E3%82%8A%E3%81%AA%E3%81%8C%E3%82%89%E3%80%81%E3%81%93%E3%81%86%E8%80%83%E3%81%88%E3%81%9F%E3%80%82",
@@ -3273,7 +3273,7 @@
       "lossy": false
     },
     {
-      "id": "literature-html_entity-05",
+      "id": "literature-html_entity-5dc65e67",
       "category": "literature",
       "mistake": "html_entity",
       "input": "&#23665;&#36335;&#12434;&#30331;&#12426;&#12394;&#12364;&#12425;&#12289;&#12371;&#12358;&#32771;&#12360;&#12383;&#12290;",
@@ -3281,7 +3281,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-01",
+      "id": "mixed-utf8_as_sjis-c496e276",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "2026蟷ｴ10譛�22譌･�域惠��",
@@ -3289,7 +3289,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-sjis_as_utf8-01",
+      "id": "mixed-sjis_as_utf8-c496e276",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "2026�N10��22���i�؁j",
@@ -3297,7 +3297,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-01",
+      "id": "mixed-utf8_as_euc-c496e276",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "2026綛�10�22�ワ����",
@@ -3305,7 +3305,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-01",
+      "id": "mixed-utf8_as_1252-c496e276",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "2026å¹´10æœˆ22æ—¥ï¼ˆæœ¨ï¼‰",
@@ -3313,7 +3313,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-01",
+      "id": "mixed-sjis_as_1252-c496e276",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "2026”N10ŒŽ22“úi–Øj",
@@ -3321,7 +3321,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-01",
+      "id": "mixed-euc_as_1252-c496e276",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "2026Ç¯10·î22Æü¡ÊÌÚ¡Ë",
@@ -3329,7 +3329,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-01",
+      "id": "mixed-sjis_as_euc-c496e276",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "2026N10�22�i�j",
@@ -3337,7 +3337,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-01",
+      "id": "mixed-percent_utf8-c496e276",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "2026%E5%B9%B410%E6%9C%8822%E6%97%A5%EF%BC%88%E6%9C%A8%EF%BC%89",
@@ -3345,7 +3345,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-01",
+      "id": "mixed-html_entity-c496e276",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "2026&#24180;10&#26376;22&#26085;&#65288;&#26408;&#65289;",
@@ -3353,7 +3353,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-02",
+      "id": "mixed-utf8_as_sjis-9f7cc9d6",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "蜷郁ｨ磯≡鬘阪�ﾂ･12,800縺ｧ縺�",
@@ -3361,7 +3361,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-02",
+      "id": "mixed-utf8_as_euc-9f7cc9d6",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "�荐�蕁���12,800�с",
@@ -3369,7 +3369,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-02",
+      "id": "mixed-utf8_as_1252-9f7cc9d6",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "åˆè¨ˆé‡‘é¡ã¯Â¥12,800ã§ã™",
@@ -3377,7 +3377,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-percent_utf8-02",
+      "id": "mixed-percent_utf8-9f7cc9d6",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "%E5%90%88%E8%A8%88%E9%87%91%E9%A1%8D%E3%81%AF%C2%A512,800%E3%81%A7%E3%81%99",
@@ -3385,7 +3385,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-02",
+      "id": "mixed-html_entity-9f7cc9d6",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "&#21512;&#35336;&#37329;&#38989;&#12399;&#165;12,800&#12391;&#12377;",
@@ -3393,7 +3393,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-03",
+      "id": "mixed-utf8_as_sjis-8c4a17fc",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "隧ｳ縺励￥縺ｯ https://example.com/help 繧偵＃隕ｧ縺上□縺輔＞",
@@ -3401,7 +3401,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_utf8-02",
+      "id": "mixed-sjis_as_utf8-8c4a17fc",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "�ڂ����� https://example.com/help ��������������",
@@ -3409,7 +3409,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-03",
+      "id": "mixed-utf8_as_euc-8c4a17fc",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "荅潟���� https://example.com/help ��荀с�����",
@@ -3417,7 +3417,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-03",
+      "id": "mixed-utf8_as_1252-8c4a17fc",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "è©³ã—ãã¯ https://example.com/help ã‚’ã”è¦§ãã ã•ã„",
@@ -3425,7 +3425,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-02",
+      "id": "mixed-sjis_as_1252-8c4a17fc",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "Ú‚µ‚­‚Í https://example.com/help ‚ð‚²——‚­‚¾‚³‚¢",
@@ -3433,7 +3433,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-02",
+      "id": "mixed-euc_as_1252-8c4a17fc",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "¾Ü¤·¤¯¤Ï https://example.com/help ¤ò¤´Í÷¤¯¤À¤µ¤¤",
@@ -3441,7 +3441,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-02",
+      "id": "mixed-sjis_as_euc-8c4a17fc",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "����� https://example.com/help ������",
@@ -3449,7 +3449,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-03",
+      "id": "mixed-percent_utf8-8c4a17fc",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF https://example.com/help %E3%82%92%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
@@ -3457,7 +3457,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-03",
+      "id": "mixed-html_entity-8c4a17fc",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "&#35443;&#12375;&#12367;&#12399; https://example.com/help &#12434;&#12372;&#35239;&#12367;&#12384;&#12373;&#12356;",
@@ -3465,7 +3465,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-04",
+      "id": "mixed-utf8_as_sjis-bae7d959",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "莉頑律縺ｯ縺�＞螟ｩ豌励〒縺吶��",
@@ -3473,7 +3473,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-04",
+      "id": "mixed-utf8_as_euc-bae7d959",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "篁�ャ��紊���с�≒",
@@ -3481,7 +3481,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-04",
+      "id": "mixed-utf8_as_1252-bae7d959",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "ä»Šæ—¥ã¯ã„ã„å¤©æ°—ã§ã™ã­ðŸ˜Š",
@@ -3489,7 +3489,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-percent_utf8-04",
+      "id": "mixed-percent_utf8-bae7d959",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "%E4%BB%8A%E6%97%A5%E3%81%AF%E3%81%84%E3%81%84%E5%A4%A9%E6%B0%97%E3%81%A7%E3%81%99%E3%81%AD%F0%9F%98%8A",
@@ -3497,7 +3497,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-04",
+      "id": "mixed-html_entity-bae7d959",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "&#20170;&#26085;&#12399;&#12356;&#12356;&#22825;&#27671;&#12391;&#12377;&#12397;&#128522;",
@@ -3505,7 +3505,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-05",
+      "id": "mixed-utf8_as_sjis-ac44a87c",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "隨ｬ3蝗帛濠譛溘�螢ｲ荳翫�蜑榊ｹｴ豈�120%縺ｧ縺励◆",
@@ -3513,7 +3513,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-sjis_as_utf8-03",
+      "id": "mixed-sjis_as_utf8-ac44a87c",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "��3�l�����̔���͑O�N��120%�ł���",
@@ -3521,7 +3521,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-05",
+      "id": "mixed-utf8_as_euc-ac44a87c",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "膃�3�����２筝��綛贋�120%�с�",
@@ -3529,7 +3529,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-05",
+      "id": "mixed-utf8_as_1252-ac44a87c",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "ç¬¬3å››åŠæœŸã®å£²ä¸Šã¯å‰å¹´æ¯”120%ã§ã—ãŸ",
@@ -3537,7 +3537,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-03",
+      "id": "mixed-sjis_as_1252-ac44a87c",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "‘æ3Žl”¼Šú‚Ì”„ã‚Í‘O”N”ä120%‚Å‚µ‚½",
@@ -3545,7 +3545,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-03",
+      "id": "mixed-euc_as_1252-ac44a87c",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "Âè3»ÍÈ¾´ü¤ÎÇä¾å¤ÏÁ°Ç¯Èæ120%¤Ç¤·¤¿",
@@ -3553,7 +3553,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-03",
+      "id": "mixed-sjis_as_euc-ac44a87c",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "�3�l������ON�120%���",
@@ -3561,7 +3561,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-05",
+      "id": "mixed-percent_utf8-ac44a87c",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "%E7%AC%AC3%E5%9B%9B%E5%8D%8A%E6%9C%9F%E3%81%AE%E5%A3%B2%E4%B8%8A%E3%81%AF%E5%89%8D%E5%B9%B4%E6%AF%94120%%E3%81%A7%E3%81%97%E3%81%9F",
@@ -3569,7 +3569,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-05",
+      "id": "mixed-html_entity-ac44a87c",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "&#31532;3&#22235;&#21322;&#26399;&#12398;&#22770;&#19978;&#12399;&#21069;&#24180;&#27604;120%&#12391;&#12375;&#12383;",
@@ -3577,7 +3577,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-06",
+      "id": "mixed-utf8_as_sjis-ac98d6d5",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "ID: abc-123 縺ｮ縺雁ｮ｢讒�",
@@ -3585,7 +3585,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-sjis_as_utf8-04",
+      "id": "mixed-sjis_as_utf8-ac98d6d5",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "ID: abc-123 �̂��q�l",
@@ -3593,7 +3593,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-06",
+      "id": "mixed-utf8_as_euc-ac98d6d5",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "ID: abc-123 ��絎∽�",
@@ -3601,7 +3601,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-06",
+      "id": "mixed-utf8_as_1252-ac98d6d5",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "ID: abc-123 ã®ãŠå®¢æ§˜",
@@ -3609,7 +3609,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-04",
+      "id": "mixed-sjis_as_1252-ac98d6d5",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "ID: abc-123 ‚Ì‚¨‹q—l",
@@ -3617,7 +3617,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-04",
+      "id": "mixed-euc_as_1252-ac98d6d5",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "ID: abc-123 ¤Î¤ªµÒÍÍ",
@@ -3625,7 +3625,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-04",
+      "id": "mixed-sjis_as_euc-ac98d6d5",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "ID: abc-123 ��ql",
@@ -3633,7 +3633,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-06",
+      "id": "mixed-percent_utf8-ac98d6d5",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "ID: abc-123 %E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98",
@@ -3641,7 +3641,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-06",
+      "id": "mixed-html_entity-ac98d6d5",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "ID: abc-123 &#12398;&#12362;&#23458;&#27096;",
@@ -3649,7 +3649,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-07",
+      "id": "mixed-utf8_as_sjis-41a553ce",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "蜷榊燕 = 繝�せ繝�",
@@ -3657,7 +3657,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-sjis_as_utf8-05",
+      "id": "mixed-sjis_as_utf8-41a553ce",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "���O = �e�X�g",
@@ -3665,7 +3665,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-07",
+      "id": "mixed-utf8_as_euc-41a553ce",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "�� = ��鴻",
@@ -3673,7 +3673,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-07",
+      "id": "mixed-utf8_as_1252-41a553ce",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "åå‰ = ãƒ†ã‚¹ãƒˆ",
@@ -3681,7 +3681,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-05",
+      "id": "mixed-sjis_as_1252-41a553ce",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "–¼‘O = ƒeƒXƒg",
@@ -3689,7 +3689,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-05",
+      "id": "mixed-euc_as_1252-41a553ce",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "Ì¾Á° = ¥Æ¥¹¥È",
@@ -3697,7 +3697,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-05",
+      "id": "mixed-sjis_as_euc-41a553ce",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "�O = eXg",
@@ -3705,7 +3705,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-07",
+      "id": "mixed-percent_utf8-41a553ce",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "%E5%90%8D%E5%89%8D = %E3%83%86%E3%82%B9%E3%83%88",
@@ -3713,7 +3713,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-07",
+      "id": "mixed-html_entity-41a553ce",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "&#21517;&#21069; = &#12486;&#12473;&#12488;",
@@ -3721,7 +3721,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-08",
+      "id": "mixed-utf8_as_sjis-52e73a78",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "繧ｿ繧､繝医Ν: 莨夊ｭｰ繝｡繝｢",
@@ -3729,7 +3729,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_utf8-06",
+      "id": "mixed-sjis_as_utf8-52e73a78",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "�^�C�g��: ��c����",
@@ -3737,7 +3737,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-08",
+      "id": "mixed-utf8_as_euc-52e73a78",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "�帥ゃ��: 篌茘違＜�",
@@ -3745,7 +3745,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-08",
+      "id": "mixed-utf8_as_1252-52e73a78",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "ã‚¿ã‚¤ãƒˆãƒ«: ä¼šè­°ãƒ¡ãƒ¢",
@@ -3753,7 +3753,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-06",
+      "id": "mixed-sjis_as_1252-52e73a78",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "ƒ^ƒCƒgƒ‹: ‰ï‹cƒƒ‚",
@@ -3761,7 +3761,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-06",
+      "id": "mixed-euc_as_1252-52e73a78",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "¥¿¥¤¥È¥ë: ²ñµÄ¥á¥â",
@@ -3769,7 +3769,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-06",
+      "id": "mixed-sjis_as_euc-52e73a78",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "^Cg: �c",
@@ -3777,7 +3777,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-08",
+      "id": "mixed-percent_utf8-52e73a78",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB: %E4%BC%9A%E8%AD%B0%E3%83%A1%E3%83%A2",
@@ -3785,7 +3785,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-08",
+      "id": "mixed-html_entity-52e73a78",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "&#12479;&#12452;&#12488;&#12523;: &#20250;&#35696;&#12513;&#12514;",
@@ -3793,7 +3793,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-utf8_as_sjis-09",
+      "id": "mixed-utf8_as_sjis-443d1eec",
       "category": "mixed",
       "mistake": "utf8_as_sjis",
       "input": "user = 螻ｱ逕ｰ闃ｱ蟄�",
@@ -3801,7 +3801,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-sjis_as_utf8-07",
+      "id": "mixed-sjis_as_utf8-443d1eec",
       "category": "mixed",
       "mistake": "sjis_as_utf8",
       "input": "user = �R�c�Ԏq",
@@ -3809,7 +3809,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_euc-09",
+      "id": "mixed-utf8_as_euc-443d1eec",
       "category": "mixed",
       "mistake": "utf8_as_euc",
       "input": "user = 絮援域怨�",
@@ -3817,7 +3817,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-utf8_as_1252-09",
+      "id": "mixed-utf8_as_1252-443d1eec",
       "category": "mixed",
       "mistake": "utf8_as_1252",
       "input": "user = å±±ç”°èŠ±å­",
@@ -3825,7 +3825,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_1252-07",
+      "id": "mixed-sjis_as_1252-443d1eec",
       "category": "mixed",
       "mistake": "sjis_as_1252",
       "input": "user = ŽR“c‰ÔŽq",
@@ -3833,7 +3833,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-euc_as_1252-07",
+      "id": "mixed-euc_as_1252-443d1eec",
       "category": "mixed",
       "mistake": "euc_as_1252",
       "input": "user = »³ÅÄ²Ö»Ò",
@@ -3841,7 +3841,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-sjis_as_euc-07",
+      "id": "mixed-sjis_as_euc-443d1eec",
       "category": "mixed",
       "mistake": "sjis_as_euc",
       "input": "user = �Rc��q",
@@ -3849,7 +3849,7 @@
       "lossy": true
     },
     {
-      "id": "mixed-percent_utf8-09",
+      "id": "mixed-percent_utf8-443d1eec",
       "category": "mixed",
       "mistake": "percent_utf8",
       "input": "user = %E5%B1%B1%E7%94%B0%E8%8A%B1%E5%AD%90",
@@ -3857,7 +3857,7 @@
       "lossy": false
     },
     {
-      "id": "mixed-html_entity-09",
+      "id": "mixed-html_entity-443d1eec",
       "category": "mixed",
       "mistake": "html_entity",
       "input": "user = &#23665;&#30000;&#33457;&#23376;",

@@ -17,7 +17,7 @@ A dataset of garbled Japanese text (mojibake) paired with the original text, for
 
 | 列 | 意味 |
 |---|---|
-| `id` | `<カテゴリ>-<文字化けの種類>-<連番>` |
+| `id` | `<カテゴリ>-<文字化けの種類>-<元の文章の SHA-256 先頭 8 桁>`。内容だけで決まるので、版を重ねても同じケースの ID は変わりません |
 | `category` | 元の文章の場面：`mail` メール、`csv` CSV、`address` 住所、`bank` 銀行明細の半角カナ、`ui` 画面の文言、`literature` 著作権の切れた文学作品、`mixed` 英数字や記号の混在 |
 | `mistake` | どの文字コードをどれとして読み違えたか（下表） |
 | `lossy` | 読み違えでバイトが失われたか。`true` のケースは入力だけからは元の文章を完全には決められません |
@@ -43,6 +43,12 @@ A dataset of garbled Japanese text (mojibake) paired with the original text, for
 ツールの出力の第一候補が `expected` と一字一句同じなら正解、とするのがいちばん単純です。
 `lossy` が `true` のケースは情報が失われているため、失われた部分を推測で補うツールでは「推測した文字を除いて一致」などの基準を別に決めてください。
 `sjis_as_utf8` や `utf8_as_euc` は大部分のバイトが失われるので、理論上ほとんど復元できません。
+
+## 版 / Versions
+
+データは GitHub のリリース（`v1.0` など）ごとに版を付けます。スコアを報告するときは版も書いてください。ケースの ID は版をまたいで変わりません。
+
+Each GitHub release (`v1.0`, …) is a version of the data. Please state the version with any score; case ids stay the same across versions.
 
 ## 元の文章について / About the texts
 
