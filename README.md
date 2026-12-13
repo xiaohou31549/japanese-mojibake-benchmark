@@ -44,6 +44,37 @@ A dataset of garbled Japanese text (mojibake) paired with the original text, for
 `lossy` が `true` のケースは情報が失われているため、失われた部分を推測で補うツールでは「推測した文字を除いて一致」などの基準を別に決めてください。
 `sjis_as_utf8` や `utf8_as_euc` は大部分のバイトが失われるので、理論上ほとんど復元できません。
 
+## ベースライン / Baseline
+
+既存のツールを v1.0 にかけた結果です。出力が `expected` と一字一句同じケースだけを正解として数えています。
+
+Results of an existing tool on v1.0. A case counts as solved only when the output equals `expected` exactly.
+
+| `mistake` | ケース数 / Cases | [ftfy](https://github.com/rspeer/python-ftfy) 6.3.1 |
+|---|---:|---:|
+| `utf8_as_sjis` | 54 | 0 |
+| `sjis_as_utf8` | 52 | 0 |
+| `utf8_as_euc` | 54 | 0 |
+| `sjis_as_euc` | 52 | 0 |
+| `utf8_as_1252` | 54 | 46 |
+| `sjis_as_1252` | 52 | 0 |
+| `euc_as_1252` | 52 | 0 |
+| `percent_utf8` | 54 | 0 |
+| `html_entity` | 54 | 46 |
+| 合計 / Total | 478 | 92 (19%) |
+
+ftfy は主に UTF-8 を Windows-1252 などとして読んだ文字化けを直すライブラリで、Shift_JIS や EUC-JP がからむ文字化けは対象にしていません。
+
+ftfy mainly fixes UTF-8 decoded as Windows-1252 and similar encodings; mojibake involving Shift_JIS or EUC-JP is outside its scope.
+
+```python
+import json, ftfy  # pip install ftfy==6.3.1
+
+cases = json.load(open("data/cases.json", encoding="utf-8"))["cases"]
+solved = sum(ftfy.fix_text(c["input"]) == c["expected"] for c in cases)
+print(solved, len(cases))  # 92 478
+```
+
 ## 版 / Versions
 
 データは GitHub のリリース（`v1.0` など）ごとに版を付けます。スコアを報告するときは版も書いてください。ケースの ID は版をまたいで変わりません。
